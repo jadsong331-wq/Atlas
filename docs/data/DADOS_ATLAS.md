@@ -298,7 +298,7 @@ MERCADO COMPLETO — FIIs
 | ALZC11 | FII Papel | 6,40 | 0,74 | 18,55% | 2 | R$ 0,2 bi | - |
 | ALZR11 | FII Híbrido | 9,89 | 0,92 | 10,18% | 12 | R$ 1,8 bi | Baroni |
 | APTO11 | FII Híbrido | 4,93 | 0,50 | 18,05% | 12 | R$ 0,0 bi | Baroni |
-| APXM11 | FII Shopping | 48,00 | 0,38 | 3,68% | 12 | R$ 0,4 bi | - |
+| APXM11 | FII Shopping | 48,00 | 0,38 | 3,89% | 12 | R$ 0,4 bi | - |
 | ARRI11 | FII Papel | 3,00 | 0,36 | 25,67% | 11 | R$ 0,2 bi | - |
 | ARTE11 | FII Papel | 5,72 | 0,56 | 20,55% | 0 | R$ 0,1 bi | - |
 | ARXD11 | FII Papel | 6,62 | 0,72 | 15,26% | 12 | R$ 0,1 bi | Baroni |
@@ -314,7 +314,7 @@ MERCADO COMPLETO — FIIs
 | BNFS11 | FII Outros | 32,79 | 0,48 | 17,69% | 12 | R$ 0,0 bi | Baroni |
 | BPML11 | FII Shopping | 84,11 | 0,71 | 13,13% | 12 | R$ 0,9 bi | Baroni |
 | BRCO11 | FII Logístico | 108,30 | 0,95 | 9,39% | 11 | R$ 2,1 bi | - |
-| BRCR11 | FII Híbrido | 40,00 | 0,49 | 12,30% | 12 | R$ 2,2 bi | Baroni |
+| BRCR11 | FII Híbrido | 40,00 | 0,51 | 12,30% | 12 | R$ 2,1 bi | Baroni |
 | BROF11 | FII Lajes | 54,86 | 0,51 | 12,29% | 12 | R$ 1,3 bi | Baroni |
 | BTCI11 | FII Papel | 8,44 | 0,85 | 13,76% | 0 | R$ 1,0 bi | - |
 | BTHF11 | FII Híbrido | 8,24 | 0,89 | 14,66% | 5 | R$ 1,9 bi | - |
@@ -360,7 +360,7 @@ MERCADO COMPLETO — FIIs
 | GAME11 | FII Híbrido | 8,50 | 0,91 | 14,00% | 11 | R$ 0,3 bi | - |
 | GARE11 | FII Híbrido | 8,29 | 0,92 | 11,01% | 11 | R$ 2,6 bi | - |
 | GCRI11 | FII Papel | 62,09 | 0,67 | 16,48% | 2 | R$ 0,1 bi | - |
-| GGRC11 | FII Híbrido | 8,58 | 0,79 | 13,99% | 8 | R$ 3,8 bi | - |
+| GGRC11 | FII Híbrido | 8,58 | 0,76 | 13,99% | 8 | R$ 3,9 bi | - |
 | GLPF11 | FII Híbrido | 111,04 | 1,10 | 8,15% | 11 | R$ 0,2 bi | - |
 | GRUL11 | FII Logístico | 7,90 | 0,81 | 11,14% | 12 | R$ 0,2 bi | Baroni |
 | GSFI11 | FII Shopping | 11,40 | 0,72 | 1,93% | 0 | R$ 1,7 bi | - |
