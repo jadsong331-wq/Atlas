@@ -1,6 +1,6 @@
 DADOS ATLAS — BASE QUANTITATIVA (FONTES OFICIAIS)
 
-GERADO EM: 28/11/2026 | PREGÃO: 27/11/2026 | BALANÇOS COLETADOS EM: 24/11/2026
+GERADO EM: 30/11/2026 | PREGÃO: 27/11/2026 | BALANÇOS COLETADOS EM: 24/11/2026
 Gerado automaticamente pelo coletor ATLAS, sem IA e sem estimativas. "n/d" = não disponível na fonte.
 
 FONTES: B3 (COTAHIST), CVM Dados Abertos (DFP, ITR, FCA, informe mensal de FII), Banco Central (SGS, Focus).
@@ -12,22 +12,22 @@ P/L lucro médio 5a = valor de mercado ÷ lucro médio dos 5 últimos anos (Grah
 
 MACRO
 
-- Meta Selic (% a.a.): 13,75 (28/11/2026)
+- Meta Selic (% a.a.): 13,75 (30/11/2026)
 - IPCA acumulado 12 meses (%): 4,63 (01/10/2026)
 - IPCA do mês (%): 0,14 (01/10/2026)
-- Dólar comercial venda (R$): 5,5430 (27/11/2026)
+- Dólar comercial venda (R$): 5,5501 (30/11/2026)
 - Tendência recente da Selic: queda
 - Juro real aproximado (Selic vs IPCA 12m): 8,72%
 
-Boletim Focus de 19/11/2026 (medianas):
+Boletim Focus de 27/11/2026 (medianas):
 | Indicador | 2026 | 2027 |
 | --- | --- | --- |
-| IPCA | 5,15% | 5,12% |
+| IPCA | 5,17% | 5,19% |
 | Selic fim de ano | 13,75% | 13,00% |
-| PIB | 1,70% | 1,00% |
-| Câmbio | 5,55 | 5,50 |
+| PIB | 1,70% | 0,90% |
+| Câmbio | 5,60 | 5,50 |
 
-UNIVERSO: 31 ativos da lista curada (Universo ATLAS) + 421 do mercado com volume médio diário acima de R$ 20.000 (ações) e R$ 20.000 (FIIs) nos últimos 63 pregões.
+UNIVERSO: 31 ativos da lista curada (Universo ATLAS) + 420 do mercado com volume médio diário acima de R$ 20.000 (ações) e R$ 20.000 (FIIs) nos últimos 63 pregões.
 
 ---
 
@@ -229,7 +229,7 @@ MERCADO COMPLETO — AÇÕES (seleção automática por liquidez; perfis sugerid
 | PTBL3 | Construção e imóveis | 1,66 | prejuízo | n/d | 0,00% | n/d | n/d | 4,56 | n/d | - |
 | QUAL3 | Bancos e financeiro | 2,02 | prejuízo | 0,43 | 0,44% | n/d | -1,91% | 1,44 | -51,37% | - |
 | RADL3 | Consumo e varejo | 16,98 | 22,90 | 3,93 | 2,67% | 61,19% | 17,17% | 0,56 | 21,77% | Lynch, Bartunek |
-| RAIZ4 | Consumo e varejo | 0,30 | n/d | n/d | 0,00% | n/d | n/d | n/d | n/d | - |
+| RAIZ4 | Consumo e varejo | n/d | n/d | n/d | n/d | n/d | n/d | n/d | n/d | - |
 | RANI3 | Indústria | 8,18 | 12,93 | 1,27 | 5,12% | 66,19% | 9,82% | 1,74 | 21,15% | Graham, Lynch |
 | RAPT4 | Indústria | 4,45 | prejuízo | 0,61 | 0,00% | n/d | -11,53% | 3,56 | n/d | - |
 | RCSL4 | Indústria | 0,54 | prejuízo | n/d | 0,00% | n/d | n/d | n/d | n/d | - |
@@ -298,7 +298,6 @@ MERCADO COMPLETO — FIIs
 | ALZC11 | FII Papel | 6,40 | 0,74 | 18,55% | 2 | R$ 0,2 bi | - |
 | ALZR11 | FII Híbrido | 9,89 | 0,92 | 10,18% | 12 | R$ 1,8 bi | Baroni |
 | APTO11 | FII Híbrido | 4,93 | 0,50 | 18,05% | 12 | R$ 0,0 bi | Baroni |
-| APXM11 | FII Shopping | 48,00 | 0,38 | 3,89% | 12 | R$ 0,4 bi | - |
 | ARRI11 | FII Papel | 3,00 | 0,36 | 25,67% | 11 | R$ 0,2 bi | - |
 | ARTE11 | FII Papel | 5,72 | 0,56 | 20,55% | 0 | R$ 0,1 bi | - |
 | ARXD11 | FII Papel | 6,62 | 0,72 | 15,26% | 12 | R$ 0,1 bi | Baroni |
