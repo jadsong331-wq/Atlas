@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-01T06:25:01",
+ "gerado_em": "2026-12-01T16:38:09",
  "itens": [
   {
    "fonte": "Cotações (B3)",
@@ -19,8 +19,8 @@
   },
   {
    "fonte": "Selic (Banco Central)",
-   "referencia": "09/12/2026",
-   "dias": -8,
+   "referencia": "01/12/2026",
+   "dias": 0,
    "limite_dias": 10,
    "situacao": "em dia",
    "essencial": true
@@ -35,8 +35,8 @@
   },
   {
    "fonte": "Tesouro IPCA+ (Tesouro Transparente)",
-   "referencia": "26/11/2026",
-   "dias": 5,
+   "referencia": "30/11/2026",
+   "dias": 1,
    "limite_dias": 10,
    "situacao": "em dia",
    "essencial": false
@@ -128,5 +128,5 @@
   "TRNT11:dy_recorrente=-0.1632"
  ],
  "problemas": [],
- "aviso_macro": "Uma fonte oficial (Banco Central ou Tesouro) não respondeu nesta coleta; selic_tendencia, selic_anterior, juro_real_tesouro repetem a coleta de 27/11/2026."
+ "aviso_macro": null
 }
