@@ -20,8 +20,8 @@
   },
   "dolar": {
    "nome": "Dólar comercial venda (R$)",
-   "valor": 5.5686,
-   "data": "01/12/2026",
+   "valor": 5.5912,
+   "data": "02/12/2026",
    "serie_sgs": 1
   }
  },
@@ -56,5 +56,5 @@
   "data": "01/12/2026",
   "fonte": "Tesouro Transparente - taxas dos títulos ofertados pelo Tesouro Direto"
  },
- "_coletado_em": "2026-12-02T13:17:34"
+ "_coletado_em": "2026-12-02T22:00:29"
 }
