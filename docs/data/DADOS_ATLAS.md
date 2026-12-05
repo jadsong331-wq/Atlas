@@ -319,7 +319,7 @@ MERCADO COMPLETO — FIIs
 | BTCI11 | FII Papel | 8,02 | 0,81 | 13,28% | 0 | R$ 1,0 bi | - |
 | BTHF11 | FII Híbrido | 8,02 | 0,87 | 13,92% | 5 | R$ 1,9 bi | - |
 | BTHI11 | FII Outros | 43,49 | 0,67 | 10,40% | 2 | R$ 0,6 bi | - |
-| BTRU11 | FII Outros | 85,50 | 1,02 | 3,98% | 8 | R$ 0,7 bi | - |
+| BTRU11 | FII Outros | 85,50 | 1,01 | 3,98% | 8 | R$ 0,8 bi | - |
 | CACR11 | FII Papel | 9,03 | 0,10 | n/d | 7 | R$ 0,4 bi | - |
 | CBOP11 | FII Lajes | 26,50 | 0,37 | 8,53% | 12 | R$ 0,1 bi | Baroni |
 | CCME11 | FII Papel | 8,76 | 0,83 | 11,83% | 5 | R$ 0,7 bi | - |
@@ -363,7 +363,7 @@ MERCADO COMPLETO — FIIs
 | GGRC11 | FII Híbrido | 8,08 | 0,71 | 13,61% | 8 | R$ 3,9 bi | - |
 | GLPF11 | FII Híbrido | 111,29 | 1,10 | 7,40% | 11 | R$ 0,2 bi | - |
 | GRUL11 | FII Logístico | 7,74 | 0,80 | 11,37% | 12 | R$ 0,2 bi | Baroni |
-| GSFI11 | FII Shopping | 11,00 | 0,70 | 2,00% | 0 | R$ 1,7 bi | - |
+| GSFI11 | FII Shopping | 11,00 | 0,86 | 2,00% | 0 | R$ 1,3 bi | - |
 | GSRF11 | FII Outros | 122,20 | 1,12 | 0,00% | 0 | R$ 0,1 bi | - |
 | GTWR11 | FII Lajes | 75,82 | 0,75 | 13,06% | 11 | R$ 1,2 bi | - |
 | GZIT11 | FII Shopping | 32,73 | 0,38 | 16,87% | 12 | R$ 2,0 bi | Baroni |
