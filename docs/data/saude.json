@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-12-05T22:30:00",
+ "gerado_em": "2026-12-07T22:52:37",
  "itens": [
   {
    "fonte": "Cotações (B3)",
    "referencia": "2026-12-04",
-   "dias": 1,
+   "dias": 3,
    "limite_dias": 5,
    "situacao": "em dia",
    "essencial": true
@@ -12,14 +12,14 @@
   {
    "fonte": "Balanços (CVM, DFP e ITR)",
    "referencia": "2026-12-01",
-   "dias": 4,
+   "dias": 6,
    "limite_dias": 10,
    "situacao": "em dia",
    "essencial": true
   },
   {
    "fonte": "Selic (Banco Central)",
-   "referencia": "05/12/2026",
+   "referencia": "07/12/2026",
    "dias": 0,
    "limite_dias": 10,
    "situacao": "em dia",
@@ -28,7 +28,7 @@
   {
    "fonte": "IPCA (Banco Central)",
    "referencia": "01/10/2026",
-   "dias": 65,
+   "dias": 67,
    "limite_dias": 75,
    "situacao": "em dia",
    "essencial": false
@@ -36,15 +36,15 @@
   {
    "fonte": "Tesouro IPCA+ (Tesouro Transparente)",
    "referencia": "04/12/2026",
-   "dias": 1,
+   "dias": 3,
    "limite_dias": 10,
    "situacao": "em dia",
    "essencial": false
   },
   {
    "fonte": "Boletim Focus (Banco Central)",
-   "referencia": "2026-11-27",
-   "dias": 8,
+   "referencia": "2026-12-04",
+   "dias": 3,
    "limite_dias": 14,
    "situacao": "em dia",
    "essencial": false
@@ -52,7 +52,7 @@
   {
    "fonte": "Informe mensal de FIIs (CVM)",
    "referencia": "2026-10-01",
-   "dias": 65,
+   "dias": 67,
    "limite_dias": 75,
    "situacao": "em dia",
    "essencial": true
@@ -60,7 +60,7 @@
   {
    "fonte": "Proventos (B3)",
    "referencia": "2026-12-01",
-   "dias": 4,
+   "dias": 6,
    "limite_dias": 10,
    "situacao": "em dia",
    "essencial": false
@@ -68,14 +68,14 @@
   {
    "fonte": "Bancos (IF.data, Banco Central)",
    "referencia": "2026-06",
-   "dias": 187,
+   "dias": 189,
    "limite_dias": 200,
    "situacao": "em dia",
    "essencial": false
   },
   {
    "fonte": "Ofertas públicas (CVM)",
-   "referencia": "2026-12-05",
+   "referencia": "2026-12-07",
    "dias": 0,
    "limite_dias": 5,
    "situacao": "em dia",
@@ -121,7 +121,6 @@
   "VIUR11:vp_var_12m=-58.39",
   "VVRI11:p_vp",
   "VVRI11:vp_var_12m=-90.37",
-  "JPPA11:alavancagem=-0.008596",
   "ZAVI11:p_vp",
   "ZAVI11:vp_var_12m=-90.17",
   "TRNT11:dy=-0.1632",

@@ -1,6 +1,6 @@
 DADOS ATLAS — BASE QUANTITATIVA (FONTES OFICIAIS)
 
-GERADO EM: 05/12/2026 | PREGÃO: 04/12/2026 | BALANÇOS COLETADOS EM: 01/12/2026
+GERADO EM: 07/12/2026 | PREGÃO: 04/12/2026 | BALANÇOS COLETADOS EM: 01/12/2026
 Gerado automaticamente pelo coletor ATLAS, sem IA e sem estimativas. "n/d" = não disponível na fonte.
 
 FONTES: B3 (COTAHIST), CVM Dados Abertos (DFP, ITR, FCA, informe mensal de FII), Banco Central (SGS, Focus).
@@ -12,22 +12,22 @@ P/L lucro médio 5a = valor de mercado ÷ lucro médio dos 5 últimos anos (Grah
 
 MACRO
 
-- Meta Selic (% a.a.): 13,75 (05/12/2026)
+- Meta Selic (% a.a.): 13,75 (07/12/2026)
 - IPCA acumulado 12 meses (%): 4,63 (01/10/2026)
 - IPCA do mês (%): 0,14 (01/10/2026)
-- Dólar comercial venda (R$): 5,6934 (04/12/2026)
+- Dólar comercial venda (R$): 5,6706 (07/12/2026)
 - Tendência recente da Selic: queda
 - Juro real aproximado (Selic vs IPCA 12m): 8,72%
 
-Boletim Focus de 27/11/2026 (medianas):
+Boletim Focus de 04/12/2026 (medianas):
 | Indicador | 2026 | 2027 |
 | --- | --- | --- |
-| IPCA | 5,17% | 5,19% |
+| IPCA | 5,18% | 5,32% |
 | Selic fim de ano | 13,75% | 13,00% |
-| PIB | 1,70% | 0,90% |
+| PIB | 1,70% | 0,71% |
 | Câmbio | 5,60 | 5,50 |
 
-UNIVERSO: 31 ativos da lista curada (Universo ATLAS) + 422 do mercado com volume médio diário acima de R$ 20.000 (ações) e R$ 20.000 (FIIs) nos últimos 63 pregões.
+UNIVERSO: 31 ativos da lista curada (Universo ATLAS) + 418 do mercado com volume médio diário acima de R$ 20.000 (ações) e R$ 20.000 (FIIs) nos últimos 63 pregões.
 
 ---
 
@@ -393,7 +393,6 @@ MERCADO COMPLETO — FIIs
 | ITRI11 | FII Híbrido | 67,77 | 0,82 | 14,09% | 12 | R$ 0,5 bi | Baroni |
 | JCCJ11 | FII Híbrido | 137,99 | 0,70 | 15,39% | 12 | R$ 1,0 bi | Baroni |
 | JFLL11 | FII Híbrido | 43,00 | 0,41 | 6,98% | 12 | R$ 0,2 bi | - |
-| JPPA11 | FII Papel | 77,65 | 0,77 | 14,41% | 12 | R$ 0,1 bi | Baroni |
 | JSAF11 | FII Híbrido | 6,50 | 0,75 | 13,54% | 12 | R$ 0,7 bi | Baroni |
 | JSCR11 | FII Híbrido | 7,82 | 0,83 | 13,77% | 12 | R$ 0,2 bi | Baroni |
 | JSRE11 | FII Híbrido | 58,25 | 0,57 | 9,20% | 12 | R$ 2,1 bi | Baroni |
@@ -436,7 +435,6 @@ MERCADO COMPLETO — FIIs
 | RBRD11 | FII Híbrido | 37,08 | 0,52 | 16,69% | 11 | R$ 0,1 bi | - |
 | RBRL11 | FII Híbrido | 69,55 | 0,75 | 10,35% | 10 | R$ 0,6 bi | - |
 | RBRP11 | FII Outros | 48,60 | 0,62 | 8,64% | 11 | R$ 1,0 bi | - |
-| RBRR11 | FII Papel | 63,00 | 0,68 | 15,48% | 0 | R$ 1,5 bi | - |
 | RBRS11 | FII Outros | 46,00 | 0,48 | 3,83% | 12 | R$ 0,1 bi | - |
 | RBRX11 | FII Híbrido | 6,50 | 0,71 | 16,46% | 5 | R$ 1,3 bi | - |
 | RBRY11 | FII Papel | 75,40 | 0,76 | 16,98% | 0 | R$ 1,3 bi | - |
@@ -449,7 +447,6 @@ MERCADO COMPLETO — FIIs
 | RENV11 | FII Híbrido | 5,78 | 0,40 | 15,22% | 12 | R$ 0,0 bi | Baroni |
 | RINV11 | FII Híbrido | 97,80 | 1,02 | 13,85% | 2 | R$ 0,5 bi | - |
 | RNGO11 | FII Lajes | 54,20 | 0,64 | 9,82% | 12 | R$ 0,2 bi | Baroni |
-| RPRI11 | FII Papel | 68,00 | 0,69 | 15,07% | 10 | R$ 0,3 bi | - |
 | RZAK11 | FII Papel | 67,99 | 0,77 | 18,90% | 5 | R$ 0,8 bi | - |
 | RZAT11 | FII Híbrido | 77,80 | 0,77 | 18,32% | 11 | R$ 0,4 bi | - |
 | RZLC11 | FII Híbrido | 1.012,16 | 0,99 | 13,12% | 5 | R$ 0,2 bi | - |
@@ -478,7 +475,6 @@ MERCADO COMPLETO — FIIs
 | TRXY11 | FII Híbrido | 6,46 | 0,75 | 19,35% | 12 | R$ 0,3 bi | Baroni |
 | URHF11 | FII Papel | 60,56 | 0,63 | 18,23% | 10 | R$ 0,0 bi | - |
 | URPR11 | FII Papel | 15,92 | 0,19 | 21,92% | 12 | R$ 1,0 bi | Baroni |
-| VCJR11 | FII Papel | 63,00 | 0,66 | 16,52% | 11 | R$ 1,4 bi | - |
 | VCRI11 | FII Papel | 6,45 | 0,68 | 15,74% | 12 | R$ 0,2 bi | Baroni |
 | VCRR11 | FII Logístico | 52,00 | 0,50 | 9,29% | 12 | R$ 0,2 bi | Baroni |
 | VGHF11 | FII Híbrido | 4,00 | 0,51 | 18,00% | 12 | R$ 1,3 bi | Baroni |
