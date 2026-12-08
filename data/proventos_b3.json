@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-01T06:17:27",
+ "gerado_em": "2026-12-08T04:43:20",
  "empresas": {
   "ABCB": {
    "dinheiro": [
@@ -515,6 +515,26 @@
      "tipo": "BONIFICACAO",
      "data_com": "2015-08-25",
      "fator": 10.0,
+     "obs": ""
+    }
+   ],
+   "segmento": "NM"
+  },
+  "AMER": {
+   "dinheiro": [],
+   "acoes": [
+    {
+     "isin": "BRAMERACNOR6",
+     "tipo": "GRUPAMENTO",
+     "data_com": "2024-08-26",
+     "fator": 0.01,
+     "obs": ""
+    },
+    {
+     "isin": "BRAMERN01OR0",
+     "tipo": "GRUPAMENTO",
+     "data_com": "2024-08-26",
+     "fator": 0.01,
      "obs": ""
     }
    ],
@@ -1223,60 +1243,6 @@
      "aprovado": "2026-02-10",
      "valor": 0.00518759764,
      "ref": "4º Trimestre/2025"
-    },
-    {
-     "isin": "BRBBASA04OR8",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-12-02",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-10",
-     "valor": 0.04583263233,
-     "ref": "4º Trimestre/2025"
-    },
-    {
-     "isin": "BRBBASA05OR5",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-12-02",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-10",
-     "valor": 0.04583263233,
-     "ref": "4º Trimestre/2025"
-    },
-    {
-     "isin": "BRBBASACNOR3",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-12-02",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-10",
-     "valor": 0.04583263233,
-     "ref": "4º Trimestre/2025"
-    },
-    {
-     "isin": "BRBBASA04OR8",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-12-01",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-10",
-     "valor": 0.07192713139,
-     "ref": "3º Trimestre/2025"
-    },
-    {
-     "isin": "BRBBASA05OR5",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-12-01",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-10",
-     "valor": 0.07192713139,
-     "ref": "3º Trimestre/2025"
-    },
-    {
-     "isin": "BRBBASACNOR3",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-12-01",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-10",
-     "valor": 0.07192713139,
-     "ref": "3º Trimestre/2025"
     }
    ],
    "acoes": [
@@ -1411,6 +1377,24 @@
   },
   "BBDC": {
    "dinheiro": [
+    {
+     "isin": "BRBBDCACNOR1",
+     "tipo": "JRS CAP PROPRIO",
+     "data_com": "2026-12-01",
+     "pagamento": "2027-01-04",
+     "aprovado": "2025-12-18",
+     "valor": 0.017249826,
+     "ref": "Mensal/2026"
+    },
+    {
+     "isin": "BRBBDCACNPR8",
+     "tipo": "JRS CAP PROPRIO",
+     "data_com": "2026-12-01",
+     "pagamento": "2027-01-04",
+     "aprovado": "2025-12-18",
+     "valor": 0.018974809,
+     "ref": "Mensal/2026"
+    },
     {
      "isin": "BRBBDCACNOR1",
      "tipo": "JRS CAP PROPRIO",
@@ -1680,24 +1664,6 @@
      "aprovado": "2025-12-18",
      "valor": 0.386309823,
      "ref": "Complementar/2025"
-    },
-    {
-     "isin": "BRBBDCACNOR1",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-12-01",
-     "pagamento": "2026-01-02",
-     "aprovado": "2024-12-05",
-     "valor": 0.017249826,
-     "ref": "Mensal/2025"
-    },
-    {
-     "isin": "BRBBDCACNPR8",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-12-01",
-     "pagamento": "2026-01-02",
-     "aprovado": "2024-12-05",
-     "valor": 0.018974809,
-     "ref": "Mensal/2025"
     }
    ],
    "acoes": [
@@ -1841,6 +1807,42 @@
   },
   "BEES": {
    "dinheiro": [
+    {
+     "isin": "BRBEESACNOR9",
+     "tipo": "JRS CAP PROPRIO",
+     "data_com": "2026-12-03",
+     "pagamento": "2026-12-21",
+     "aprovado": "2026-11-30",
+     "valor": 0.07653609261,
+     "ref": "4º Trimestre/2026"
+    },
+    {
+     "isin": "BRBEESACNPR6",
+     "tipo": "JRS CAP PROPRIO",
+     "data_com": "2026-12-03",
+     "pagamento": "2026-12-21",
+     "aprovado": "2026-11-30",
+     "valor": 0.07653609261,
+     "ref": "4º Trimestre/2026"
+    },
+    {
+     "isin": "BRBEESACNOR9",
+     "tipo": "JRS CAP PROPRIO",
+     "data_com": "2026-12-01",
+     "pagamento": "2027-01-04",
+     "aprovado": "2025-12-15",
+     "valor": 0.02877663509,
+     "ref": "Mensal/2026"
+    },
+    {
+     "isin": "BRBEESACNPR6",
+     "tipo": "JRS CAP PROPRIO",
+     "data_com": "2026-12-01",
+     "pagamento": "2027-01-04",
+     "aprovado": "2025-12-15",
+     "valor": 0.02877663509,
+     "ref": "Mensal/2026"
+    },
     {
      "isin": "BRBEESACNOR9",
      "tipo": "JRS CAP PROPRIO",
@@ -2128,24 +2130,6 @@
      "aprovado": "2025-12-15",
      "valor": 0.22110605535,
      "ref": "2º Semestre/2025"
-    },
-    {
-     "isin": "BRBEESACNOR9",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-12-01",
-     "pagamento": "2026-01-02",
-     "aprovado": "2024-12-17",
-     "valor": 0.0237407239,
-     "ref": "Mensal/2025"
-    },
-    {
-     "isin": "BRBEESACNPR6",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-12-01",
-     "pagamento": "2026-01-02",
-     "aprovado": "2024-12-17",
-     "valor": 0.0237407239,
-     "ref": "Mensal/2025"
     }
    ],
    "acoes": [
@@ -2321,15 +2305,6 @@
      "aprovado": "2025-12-15",
      "valor": 0.56280720444,
      "ref": "Complementar/2025"
-    },
-    {
-     "isin": "BRBLAUACNOR8",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-12-04",
-     "pagamento": "2025-12-16",
-     "aprovado": "2025-12-01",
-     "valor": 0.11256144089,
-     "ref": "4º Trimestre/2025"
     }
    ],
    "acoes": [
@@ -3466,6 +3441,15 @@
     {
      "isin": "BRCAMLACNOR3",
      "tipo": "DIVIDENDO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-08",
+     "aprovado": "2025-12-16",
+     "valor": 0.19057602607,
+     "ref": "3º Trimestre/2025"
+    },
+    {
+     "isin": "BRCAMLACNOR3",
+     "tipo": "DIVIDENDO",
      "data_com": "2026-08-31",
      "pagamento": "2026-09-09",
      "aprovado": "2025-12-16",
@@ -3489,24 +3473,6 @@
      "aprovado": "2025-12-16",
      "valor": 0.07329847156,
      "ref": "3º Trimestre/2025"
-    },
-    {
-     "isin": "BRCAMLACNOR3",
-     "tipo": "DIVIDENDO",
-     "data_com": "2025-12-04",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-27",
-     "valor": 0.017591633,
-     "ref": "2º Trimestre/2025"
-    },
-    {
-     "isin": "BRCAMLACNOR3",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-12-04",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-27",
-     "valor": 0.055706838,
-     "ref": "2º Trimestre/2025"
     }
    ],
    "acoes": [],
@@ -4741,6 +4707,24 @@
     {
      "isin": "BRCPLEACNOR8",
      "tipo": "JRS CAP PROPRIO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-23",
+     "aprovado": "2026-11-18",
+     "valor": 0.16834337873,
+     "ref": "1º Semestre/2026"
+    },
+    {
+     "isin": "BRCPLEACNOR8",
+     "tipo": "JRS CAP PROPRIO",
+     "data_com": "2026-11-30",
+     "pagamento": "9999-12-31",
+     "aprovado": "2026-11-18",
+     "valor": 0.12491078702,
+     "ref": "1º Semestre/2026"
+    },
+    {
+     "isin": "BRCPLEACNOR8",
+     "tipo": "JRS CAP PROPRIO",
      "data_com": "2026-04-29",
      "pagamento": "2026-09-30",
      "aprovado": "2026-04-15",
@@ -5622,6 +5606,11 @@
    ],
    "segmento": "BOLSA"
   },
+  "ECOM": {
+   "dinheiro": [],
+   "acoes": [],
+   "segmento": "NM"
+  },
   "ECOR": {
    "dinheiro": [
     {
@@ -6032,6 +6021,15 @@
     {
      "isin": "BREQTLACNOR0",
      "tipo": "JRS CAP PROPRIO",
+     "data_com": "2026-12-03",
+     "pagamento": "2027-12-29",
+     "aprovado": "2026-11-30",
+     "valor": 0.23,
+     "ref": "Anual/2026"
+    },
+    {
+     "isin": "BREQTLACNOR0",
+     "tipo": "JRS CAP PROPRIO",
      "data_com": "2025-12-29",
      "pagamento": "2026-12-30",
      "aprovado": "2025-12-22",
@@ -6432,47 +6430,20 @@
     {
      "isin": "BRFLRYACNOR5",
      "tipo": "JRS CAP PROPRIO",
+     "data_com": "2026-12-03",
+     "pagamento": "2027-03-31",
+     "aprovado": "2026-11-30",
+     "valor": 0.32050693833,
+     "ref": "Anual/2026"
+    },
+    {
+     "isin": "BRFLRYACNOR5",
+     "tipo": "JRS CAP PROPRIO",
      "data_com": "2026-08-11",
      "pagamento": "2026-09-28",
      "aprovado": "2026-08-06",
      "valor": 0.40073265756,
      "ref": "Anual/2026"
-    },
-    {
-     "isin": "BRFLRYACNOR5",
-     "tipo": "DIVIDENDO",
-     "data_com": "2025-12-02",
-     "pagamento": "2026-05-05",
-     "aprovado": "2025-11-27",
-     "valor": 0.40365826606,
-     "ref": "Anual/2025"
-    },
-    {
-     "isin": "BRFLRYACNOR5",
-     "tipo": "DIVIDENDO",
-     "data_com": "2025-12-02",
-     "pagamento": "2026-09-02",
-     "aprovado": "2025-11-27",
-     "valor": 0.13027153132,
-     "ref": "Anual/2025"
-    },
-    {
-     "isin": "BRFLRYACNOR5",
-     "tipo": "DIVIDENDO",
-     "data_com": "2025-12-02",
-     "pagamento": "2027-09-02",
-     "aprovado": "2025-11-27",
-     "valor": 0.13027153132,
-     "ref": "Anual/2025"
-    },
-    {
-     "isin": "BRFLRYACNOR5",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-12-02",
-     "pagamento": "2025-12-19",
-     "aprovado": "2025-11-27",
-     "valor": 0.23485747618,
-     "ref": "Anual/2025"
     }
    ],
    "acoes": [
@@ -7761,6 +7732,24 @@
     {
      "isin": "BRITSAACNOR0",
      "tipo": "JRS CAP PROPRIO",
+     "data_com": "2026-11-30",
+     "pagamento": "2027-01-04",
+     "aprovado": "2026-02-09",
+     "valor": 0.0242425,
+     "ref": "4º Trimestre/2026"
+    },
+    {
+     "isin": "BRITSAACNPR7",
+     "tipo": "JRS CAP PROPRIO",
+     "data_com": "2026-11-30",
+     "pagamento": "2027-01-04",
+     "aprovado": "2026-02-09",
+     "valor": 0.0242425,
+     "ref": "4º Trimestre/2026"
+    },
+    {
+     "isin": "BRITSAACNOR0",
+     "tipo": "JRS CAP PROPRIO",
      "data_com": "2026-08-31",
      "pagamento": "2026-10-01",
      "aprovado": "2026-02-09",
@@ -7883,24 +7872,6 @@
      "aprovado": "2025-12-01",
      "valor": 0.0182,
      "ref": "Anual/2025"
-    },
-    {
-     "isin": "BRITSAACNOR0",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-11-28",
-     "pagamento": "2026-01-02",
-     "aprovado": "2025-02-10",
-     "valor": 0.0235295,
-     "ref": "4º Trimestre/2025"
-    },
-    {
-     "isin": "BRITSAACNPR7",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-11-28",
-     "pagamento": "2026-01-02",
-     "aprovado": "2025-02-10",
-     "valor": 0.0235295,
-     "ref": "4º Trimestre/2025"
     }
    ],
    "acoes": [
@@ -7940,6 +7911,24 @@
     {
      "isin": "BRITUBACNOR4",
      "tipo": "JRS CAP PROPRIO",
+     "data_com": "2026-11-30",
+     "pagamento": "2027-01-04",
+     "aprovado": "2025-12-09",
+     "valor": 0.018182,
+     "ref": "Mensal/2026"
+    },
+    {
+     "isin": "BRITUBACNPR1",
+     "tipo": "JRS CAP PROPRIO",
+     "data_com": "2026-11-30",
+     "pagamento": "2027-01-04",
+     "aprovado": "2025-12-09",
+     "valor": 0.018182,
+     "ref": "Mensal/2026"
+    },
+    {
+     "isin": "BRITUBACNOR4",
+     "tipo": "JRS CAP PROPRIO",
      "data_com": "2026-10-30",
      "pagamento": "2026-12-01",
      "aprovado": "2025-12-09",
@@ -8206,24 +8195,6 @@
      "aprovado": "2025-11-27",
      "valor": 0.36975,
      "ref": "2º Semestre/2025"
-    },
-    {
-     "isin": "BRITUBACNOR4",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-11-28",
-     "pagamento": "2026-01-02",
-     "aprovado": "2024-12-19",
-     "valor": 0.01765,
-     "ref": "Mensal/2025"
-    },
-    {
-     "isin": "BRITUBACNPR1",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-11-28",
-     "pagamento": "2026-01-02",
-     "aprovado": "2024-12-19",
-     "valor": 0.01765,
-     "ref": "Mensal/2025"
     }
    ],
    "acoes": [
@@ -8317,6 +8288,15 @@
   },
   "JHSF": {
    "dinheiro": [
+    {
+     "isin": "BRJHSFACNOR2",
+     "tipo": "DIVIDENDO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-09",
+     "aprovado": "2025-12-19",
+     "valor": 0.0691563396,
+     "ref": "Anual/2025"
+    },
     {
      "isin": "BRJHSFACNOR2",
      "tipo": "DIVIDENDO",
@@ -8415,15 +8395,6 @@
      "aprovado": "2025-12-19",
      "valor": 0.0685438793,
      "ref": "Anual/2025"
-    },
-    {
-     "isin": "BRJHSFACNOR2",
-     "tipo": "DIVIDENDO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-09",
-     "aprovado": "2025-03-31",
-     "valor": 0.0312681917,
-     "ref": "Anual/2024"
     }
    ],
    "acoes": [],
@@ -9666,24 +9637,6 @@
      "aprovado": "2025-12-11",
      "valor": 1.65,
      "ref": "Anual/2024"
-    },
-    {
-     "isin": "BRMTSAACNOR2",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-12-01",
-     "pagamento": "2026-03-31",
-     "aprovado": "2025-11-24",
-     "valor": 1.1,
-     "ref": "Anual/2025"
-    },
-    {
-     "isin": "BRMTSAACNPR9",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-12-01",
-     "pagamento": "2026-03-31",
-     "aprovado": "2025-11-24",
-     "valor": 1.21,
-     "ref": "Anual/2025"
     }
    ],
    "acoes": [
@@ -10329,15 +10282,6 @@
      "pagamento": "2026-01-15",
      "aprovado": "2025-10-28",
      "valor": 0.31808023603,
-     "ref": "3º Trimestre/2025"
-    },
-    {
-     "isin": "BRPFRMACNOR1",
-     "tipo": "DIVIDENDO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-23",
-     "aprovado": "2025-10-28",
-     "valor": 0.16311806976,
      "ref": "3º Trimestre/2025"
     }
    ],
@@ -11205,7 +11149,7 @@
      "isin": "BRRDORACNOR8",
      "tipo": "DIVIDENDO",
      "data_com": "2025-12-18",
-     "pagamento": "2026-12-30",
+     "pagamento": "2026-12-09",
      "aprovado": "2025-12-12",
      "valor": 0.95171731666,
      "ref": "2º Semestre/2025"
@@ -11356,6 +11300,48 @@
      "obs": ""
     }
    ],
+   "segmento": "NM"
+  },
+  "RIAA": {
+   "dinheiro": [
+    {
+     "isin": "BRRIAAACNOR2",
+     "tipo": "JRS CAP PROPRIO",
+     "data_com": "2026-09-30",
+     "pagamento": "9999-12-31",
+     "aprovado": "2026-09-25",
+     "valor": 0.0596886783,
+     "ref": "3º Trimestre/2026"
+    },
+    {
+     "isin": "BRRIAAACNOR2",
+     "tipo": "JRS CAP PROPRIO",
+     "data_com": "2026-06-30",
+     "pagamento": "9999-12-31",
+     "aprovado": "2026-06-25",
+     "valor": 0.09958908766,
+     "ref": "2º Trimestre/2026"
+    },
+    {
+     "isin": "BRRIAAACNOR2",
+     "tipo": "JRS CAP PROPRIO",
+     "data_com": "2026-05-13",
+     "pagamento": "2026-12-28",
+     "aprovado": "2026-05-08",
+     "valor": 0.07967127013,
+     "ref": "Complementar/2026"
+    },
+    {
+     "isin": "BRRIAAACNOR2",
+     "tipo": "JRS CAP PROPRIO",
+     "data_com": "2026-04-06",
+     "pagamento": "9999-12-31",
+     "aprovado": "2026-03-31",
+     "valor": 0.09964280525,
+     "ref": "1º Trimestre/2026"
+    }
+   ],
+   "acoes": [],
    "segmento": "NM"
   },
   "RNEW": {
@@ -11899,17 +11885,7 @@
    "segmento": "NM"
   },
   "SCAR": {
-   "dinheiro": [
-    {
-     "isin": "BRSCARACNOR7",
-     "tipo": "DIVIDENDO",
-     "data_com": "2025-12-02",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-27",
-     "valor": 7.100797,
-     "ref": "Anual/2024"
-    }
-   ],
+   "dinheiro": [],
    "acoes": [
     {
      "isin": "BRSCARACNOR7",
@@ -11999,13 +11975,6 @@
      "tipo": "GRUPAMENTO",
      "data_com": "2026-10-30",
      "fator": 0.00666666667,
-     "obs": ""
-    },
-    {
-     "isin": "BRSEQLACNOR2",
-     "tipo": "GRUPAMENTO",
-     "data_com": "2025-12-01",
-     "fator": 0.1,
      "obs": ""
     },
     {
@@ -12264,6 +12233,15 @@
   },
   "SMFT": {
    "dinheiro": [
+    {
+     "isin": "BRSMFTACNOR1",
+     "tipo": "JRS CAP PROPRIO",
+     "data_com": "2026-12-01",
+     "pagamento": "2027-01-14",
+     "aprovado": "2026-11-25",
+     "valor": 0.89039734725,
+     "ref": "4º Trimestre/2026"
+    },
     {
      "isin": "BRSMFTACNOR1",
      "tipo": "JRS CAP PROPRIO",
@@ -13074,15 +13052,6 @@
      "aprovado": "2026-08-03",
      "valor": 0.29,
      "ref": "1º Semestre/2026"
-    },
-    {
-     "isin": "BRTGMAACNOR7",
-     "tipo": "DIVIDENDO",
-     "data_com": "2025-12-02",
-     "pagamento": "2025-12-29",
-     "aprovado": "2025-11-27",
-     "valor": 1.52,
-     "ref": "Complementar/2025"
     }
    ],
    "acoes": [],
@@ -13903,7 +13872,7 @@
      "isin": "BRVIVTACNOR0",
      "tipo": "JRS CAP PROPRIO",
      "data_com": "2026-03-25",
-     "pagamento": "2027-04-30",
+     "pagamento": "2026-12-15",
      "aprovado": "2026-03-13",
      "valor": 0.06258593142,
      "ref": "1º Trimestre/2026"
@@ -13973,42 +13942,6 @@
      "aprovado": "2026-05-06",
      "valor": 0.18022897485,
      "ref": "1º Trimestre/2026"
-    },
-    {
-     "isin": "BRVLIDACNOR5",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-11-28",
-     "pagamento": "2026-12-18",
-     "aprovado": "2025-11-18",
-     "valor": 0.37646831702,
-     "ref": "Anual/2025"
-    },
-    {
-     "isin": "BRVLIDACNOR5",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-11-28",
-     "pagamento": "2026-09-30",
-     "aprovado": "2025-11-18",
-     "valor": 0.37646831702,
-     "ref": "Anual/2025"
-    },
-    {
-     "isin": "BRVLIDACNOR5",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-11-28",
-     "pagamento": "2026-06-30",
-     "aprovado": "2025-11-18",
-     "valor": 0.37646831702,
-     "ref": "Anual/2025"
-    },
-    {
-     "isin": "BRVLIDACNOR5",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-11-28",
-     "pagamento": "2026-03-31",
-     "aprovado": "2025-11-18",
-     "valor": 0.37646831702,
-     "ref": "Anual/2025"
     }
    ],
    "acoes": [
@@ -14170,24 +14103,6 @@
      "aprovado": "2025-12-19",
      "valor": 0.412831673,
      "ref": "1º Semestre/2025"
-    },
-    {
-     "isin": "BRWEGEACNOR0",
-     "tipo": "DIVIDENDO",
-     "data_com": "2025-12-03",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.3417,
-     "ref": "4º Trimestre/2025"
-    },
-    {
-     "isin": "BRWEGEACNOR0",
-     "tipo": "JRS CAP PROPRIO",
-     "data_com": "2025-12-03",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.111294118,
-     "ref": "4º Trimestre/2025"
     }
    ],
    "acoes": [
@@ -14451,6 +14366,15 @@
     {
      "isin": "BRAAZQCTF001",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.05,
+     "ref": "11/2026/2026"
+    },
+    {
+     "isin": "BRAAZQCTF001",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-08-31",
      "pagamento": "2026-09-15",
      "aprovado": "2026-08-31",
@@ -14528,15 +14452,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.1325,
      "ref": "12/2025/2025"
-    },
-    {
-     "isin": "BRAAZQCTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.12,
-     "ref": "11/2025/2025"
     }
    ],
    "acoes": [],
@@ -14544,6 +14459,15 @@
   },
   "ABCP": {
    "dinheiro": [
+    {
+     "isin": "BRABCPCTF000",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 0.55,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRABCPCTF000",
      "tipo": "RENDIMENTO",
@@ -14642,15 +14566,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.65,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRABCPCTF000",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.65,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [
@@ -15176,6 +15091,15 @@
     {
      "isin": "BRAIECCTF009",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-08",
+     "aprovado": "2026-11-30",
+     "valor": 0.38,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRAIECCTF009",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-09",
      "aprovado": "2026-10-30",
@@ -15271,15 +15195,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.34,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRAIECCTF009",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-08",
-     "aprovado": "2025-11-28",
-     "valor": 0.34,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [
@@ -15475,6 +15390,15 @@
     {
      "isin": "BRALMICTF003",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-11",
+     "aprovado": "2026-11-30",
+     "valor": 8.331234787,
+     "ref": "Outubro-2026/2026"
+    },
+    {
+     "isin": "BRALMICTF003",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-13",
      "aprovado": "2026-10-30",
@@ -15570,15 +15494,6 @@
      "aprovado": "2025-12-30",
      "valor": 4.8,
      "ref": "Dezembro-2025/2025"
-    },
-    {
-     "isin": "BRALMICTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 4.815105552,
-     "ref": "Novembro-2025/2025"
     }
    ],
    "acoes": [],
@@ -16072,6 +15987,15 @@
     {
      "isin": "BRAPTOCTF007",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-18",
+     "aprovado": "2026-11-30",
+     "valor": 0.135,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRAPTOCTF007",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-23",
      "aprovado": "2026-10-30",
@@ -16167,15 +16091,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.09,
      "ref": "12/2025"
-    },
-    {
-     "isin": "BRAPTOCTF007",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-18",
-     "aprovado": "2025-11-28",
-     "valor": 0.09,
-     "ref": "11/2025"
     }
    ],
    "acoes": [],
@@ -16188,6 +16103,15 @@
   },
   "ARRI": {
    "dinheiro": [
+    {
+     "isin": "BRARRICTF009",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 0.05,
+     "ref": "NOVEMBRO/2026"
+    },
     {
      "isin": "BRARRICTF009",
      "tipo": "RENDIMENTO",
@@ -16286,15 +16210,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.09,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRARRICTF009",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.09,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [
@@ -16578,6 +16493,15 @@
     {
      "isin": "BRARXDCTF008",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.09,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRARXDCTF008",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -16673,15 +16597,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.09,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRARXDCTF008",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.09,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [
@@ -16942,6 +16857,15 @@
     {
      "isin": "BRAZPLCTF000",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.075,
+     "ref": "NOVEMBRO/2026"
+    },
+    {
+     "isin": "BRAZPLCTF000",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -17037,15 +16961,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.075,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRAZPLCTF000",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.075,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [],
@@ -17053,6 +16968,15 @@
   },
   "BBFO": {
    "dinheiro": [
+    {
+     "isin": "BRBBFOCTF004",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.67,
+     "ref": "NOV/2026/2026"
+    },
     {
      "isin": "BRBBFOCTF004",
      "tipo": "RENDIMENTO",
@@ -17151,15 +17075,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.71,
      "ref": "DEZ/2025/2025"
-    },
-    {
-     "isin": "BRBBFOCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.7,
-     "ref": "NOV/2025/2025"
     }
    ],
    "acoes": [],
@@ -17167,6 +17082,15 @@
   },
   "BBIG": {
    "dinheiro": [
+    {
+     "isin": "BRBBIGCTF004",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-15",
+     "aprovado": "2026-11-30",
+     "valor": 0.04,
+     "ref": "NOV/2026/2026"
+    },
     {
      "isin": "BRBBIGCTF004",
      "tipo": "RENDIMENTO",
@@ -17265,15 +17189,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.085,
      "ref": "DEZ/2025/2025"
-    },
-    {
-     "isin": "BRBBIGCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-15",
-     "aprovado": "2025-11-28",
-     "valor": 0.08,
-     "ref": "NOV/2025/2025"
     }
    ],
    "acoes": [],
@@ -17291,6 +17206,15 @@
   },
   "BBRC": {
    "dinheiro": [
+    {
+     "isin": "BRBBRCCTF004",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 1.05,
+     "ref": "NOVEMBRO/2026"
+    },
     {
      "isin": "BRBBRCCTF004",
      "tipo": "RENDIMENTO",
@@ -17389,15 +17313,6 @@
      "aprovado": "2025-12-30",
      "valor": 2.1,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRBBRCCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.05,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -17452,6 +17367,15 @@
   },
   "BCIA": {
    "dinheiro": [
+    {
+     "isin": "BRBCIACTF005",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-29",
+     "aprovado": "2026-11-30",
+     "valor": 0.86,
+     "ref": "NOVEMBRO/2026"
+    },
     {
      "isin": "BRBCIACTF005",
      "tipo": "RENDIMENTO",
@@ -17550,15 +17474,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.86,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRBCIACTF005",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-29",
-     "aprovado": "2025-11-28",
-     "valor": 0.86,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [],
@@ -17571,6 +17486,15 @@
   },
   "BCRI": {
    "dinheiro": [
+    {
+     "isin": "BRBCRICTF009",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-15",
+     "aprovado": "2026-11-30",
+     "valor": 0.63,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRBCRICTF009",
      "tipo": "RENDIMENTO",
@@ -17669,15 +17593,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.91,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRBCRICTF009",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-15",
-     "aprovado": "2025-11-28",
-     "valor": 0.85,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -17863,6 +17778,15 @@
     {
      "isin": "BRBESTCTF000",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-12-01",
+     "pagamento": "2026-12-08",
+     "aprovado": "2026-11-26",
+     "valor": 0.212563,
+     "ref": "Dezembro-2026/2026"
+    },
+    {
+     "isin": "BRBESTCTF000",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-11-03",
      "pagamento": "2026-11-10",
      "aprovado": "2026-10-28",
@@ -17958,15 +17882,6 @@
      "aprovado": "2026-01-02",
      "valor": 0.821041,
      "ref": "Janeiro-2026/2026"
-    },
-    {
-     "isin": "BRBESTCTF000",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-12-01",
-     "pagamento": "2025-12-08",
-     "aprovado": "2025-11-26",
-     "valor": 0.370721,
-     "ref": "Novembro-2025/2025"
     }
    ],
    "acoes": [],
@@ -17974,6 +17889,15 @@
   },
   "BIDB": {
    "dinheiro": [
+    {
+     "isin": "BRBIDBCTF001",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRBIDBCTF001",
      "tipo": "RENDIMENTO",
@@ -18072,15 +17996,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.0,
      "ref": "12/2025/2025"
-    },
-    {
-     "isin": "BRBIDBCTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.0,
-     "ref": "11/2025/2025"
     }
    ],
    "acoes": [],
@@ -18088,6 +18003,15 @@
   },
   "BINC": {
    "dinheiro": [
+    {
+     "isin": "BRBINCCTF008",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 0.2,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRBINCCTF008",
      "tipo": "RENDIMENTO",
@@ -18186,15 +18110,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.4,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRBINCCTF008",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 1.25,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [],
@@ -18626,6 +18541,15 @@
     {
      "isin": "BRBNFSCTF000",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.4,
+     "ref": "NOVEMBRO/2026"
+    },
+    {
+     "isin": "BRBNFSCTF000",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -18721,15 +18645,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.75,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRBNFSCTF000",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.8,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [],
@@ -18742,6 +18657,15 @@
   },
   "BODB": {
    "dinheiro": [
+    {
+     "isin": "BRBODBCTF009",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 0.09,
+     "ref": "Novembro/2026/2026"
+    },
     {
      "isin": "BRBODBCTF009",
      "tipo": "RENDIMENTO",
@@ -18840,15 +18764,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.1,
      "ref": "dezembro/25/2025"
-    },
-    {
-     "isin": "BRBODBCTF009",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.09,
-     "ref": "Novembro/25/2025"
     }
    ],
    "acoes": [],
@@ -18856,6 +18771,24 @@
   },
   "BODI": {
    "dinheiro": [
+    {
+     "isin": "BRBODIR01M10",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-12-02",
+     "pagamento": "2026-12-09",
+     "aprovado": "2026-12-02",
+     "valor": 0.0645364,
+     "ref": "Novembro/2026/2026"
+    },
+    {
+     "isin": "BRBODICTF004",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 0.12,
+     "ref": "Novembro/2026/2026"
+    },
     {
      "isin": "BRBODICTF004",
      "tipo": "RENDIMENTO",
@@ -19081,6 +19014,15 @@
     {
      "isin": "BRBRCOCTF007",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.91,
+     "ref": "NOVEMBRO/2026"
+    },
+    {
+     "isin": "BRBRCOCTF007",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -19185,15 +19127,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.87,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRBRCOCTF007",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.87,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [
@@ -19426,15 +19359,6 @@
      "aprovado": "2026-01-05",
      "valor": 1.21,
      "ref": "Dezembro-2025/2026"
-    },
-    {
-     "isin": "BRBRFTCTF009",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-12-03",
-     "pagamento": "2025-12-10",
-     "aprovado": "2025-12-03",
-     "valor": 1.14,
-     "ref": "Novembro-2025/2025"
     }
    ],
    "acoes": [],
@@ -19569,6 +19493,15 @@
     {
      "isin": "BRBRZPCTF005",
      "tipo": "AMORTIZACAO RF",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-09",
+     "aprovado": "2026-11-30",
+     "valor": 1.2,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRBRZPCTF005",
+     "tipo": "AMORTIZACAO RF",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-09",
      "aprovado": "2026-10-30",
@@ -19664,15 +19597,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.92,
      "ref": "Dezembro/2025/2025"
-    },
-    {
-     "isin": "BRBRZPCTF005",
-     "tipo": "AMORTIZACAO RF",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-09",
-     "aprovado": "2025-11-28",
-     "valor": 0.92,
-     "ref": "NOVEMBRO/2025/2025"
     }
    ],
    "acoes": [
@@ -20279,6 +20203,15 @@
     {
      "isin": "BRBTHICTF004",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-12-03",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-12-03",
+     "valor": 0.45,
+     "ref": "Novembro-2026/2026"
+    },
+    {
+     "isin": "BRBTHICTF004",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-11-05",
      "pagamento": "2026-11-16",
      "aprovado": "2026-11-05",
@@ -20374,15 +20307,6 @@
      "aprovado": "2026-01-06",
      "valor": 0.31,
      "ref": "Dezembro-2025/2026"
-    },
-    {
-     "isin": "BRBTHICTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-12-03",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-12-03",
-     "valor": 0.40573176,
-     "ref": "Novembro-2025/2025"
     }
    ],
    "acoes": [],
@@ -20790,15 +20714,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.35,
      "ref": "dezembro/2025/2025"
-    },
-    {
-     "isin": "BRCACRCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-08",
-     "aprovado": "2025-11-28",
-     "valor": 1.31,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -21019,128 +20934,6 @@
    "acoes": [],
    "segmento": "BOLSA"
   },
-  "CBOP": {
-   "dinheiro": [
-    {
-     "isin": "BRCBOPCTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-10-30",
-     "pagamento": "2026-11-16",
-     "aprovado": "2026-10-30",
-     "valor": 0.2,
-     "ref": "OUTUBRO/2026"
-    },
-    {
-     "isin": "BRCBOPCTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-09-30",
-     "pagamento": "2026-10-15",
-     "aprovado": "2026-09-30",
-     "valor": 0.2,
-     "ref": "Setembro/2026"
-    },
-    {
-     "isin": "BRCBOPCTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-08-31",
-     "pagamento": "2026-09-15",
-     "aprovado": "2026-08-31",
-     "valor": 0.2,
-     "ref": "Agosto/2026"
-    },
-    {
-     "isin": "BRCBOPCTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-07-31",
-     "pagamento": "2026-08-14",
-     "aprovado": "2026-07-31",
-     "valor": 0.2,
-     "ref": "Julho/2026"
-    },
-    {
-     "isin": "BRCBOPCTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-06-30",
-     "pagamento": "2026-07-14",
-     "aprovado": "2026-06-30",
-     "valor": 0.16,
-     "ref": "Junho/2026"
-    },
-    {
-     "isin": "BRCBOPCTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-05-29",
-     "pagamento": "2026-06-15",
-     "aprovado": "2026-05-29",
-     "valor": 0.16,
-     "ref": "Maio/2026"
-    },
-    {
-     "isin": "BRCBOPCTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-04-30",
-     "pagamento": "2026-05-15",
-     "aprovado": "2026-04-30",
-     "valor": 0.16,
-     "ref": "ABRIL/2026"
-    },
-    {
-     "isin": "BRCBOPCTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-03-31",
-     "pagamento": "2026-04-15",
-     "aprovado": "2026-03-31",
-     "valor": 0.16,
-     "ref": "MARÇO/2026"
-    },
-    {
-     "isin": "BRCBOPCTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-02-27",
-     "pagamento": "2026-03-13",
-     "aprovado": "2026-02-27",
-     "valor": 0.16,
-     "ref": "FEVEREIRO/2026"
-    },
-    {
-     "isin": "BRCBOPCTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-01-30",
-     "pagamento": "2026-02-13",
-     "aprovado": "2026-01-30",
-     "valor": 0.16,
-     "ref": "JANEIRO/2026"
-    },
-    {
-     "isin": "BRCBOPCTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-12-30",
-     "pagamento": "2026-01-15",
-     "aprovado": "2025-12-30",
-     "valor": 0.5,
-     "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRCBOPCTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.1,
-     "ref": "NOVEMBRO/2025"
-    }
-   ],
-   "acoes": [
-    {
-     "isin": "BRCBOPCTF001",
-     "tipo": "DESDOBRAMENTO",
-     "data_com": "2018-04-16",
-     "fator": 900.0,
-     "obs": ""
-    }
-   ],
-   "segmento": "BOLSA"
-  },
   "CCME": {
    "dinheiro": [
     {
@@ -21268,6 +21061,15 @@
     {
      "isin": "BRCDIICTF012",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "Novembro/26/2026"
+    },
+    {
+     "isin": "BRCDIICTF012",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -21381,24 +21183,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.52,
      "ref": "DEZEMBRO/25/2025"
-    },
-    {
-     "isin": "BRCDIICTF012",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.39,
-     "ref": "novembro/2025/2025"
-    },
-    {
-     "isin": "BRCDIIR11M15",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.45924374,
-     "ref": "novembro/2025/2025"
     }
    ],
    "acoes": [],
@@ -21837,6 +21621,15 @@
     {
      "isin": "BRCOPNCTF006",
      "tipo": "AMORTIZACAO RF",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.7,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRCOPNCTF006",
+     "tipo": "AMORTIZACAO RF",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -21932,15 +21725,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.7,
      "ref": "dezembro/2025"
-    },
-    {
-     "isin": "BRCOPNCTF006",
-     "tipo": "AMORTIZACAO RF",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.7,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [],
@@ -22382,6 +22166,15 @@
     {
      "isin": "BRCPTICTF005",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 1.1,
+     "ref": "Novembro/26/2026"
+    },
+    {
+     "isin": "BRCPTICTF005",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -22477,15 +22270,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.0,
      "ref": "Dezembro/25/2025"
-    },
-    {
-     "isin": "BRCPTICTF005",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.0,
-     "ref": "Novembro/25/2025"
     }
    ],
    "acoes": [],
@@ -23082,6 +22866,15 @@
     {
      "isin": "BRCXAGCTF003",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-16",
+     "aprovado": "2026-11-30",
+     "valor": 0.75,
+     "ref": "NOVEMBRO/2026"
+    },
+    {
+     "isin": "BRCXAGCTF003",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-18",
      "aprovado": "2026-10-30",
@@ -23177,15 +22970,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.86,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRCXAGCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-16",
-     "aprovado": "2025-11-28",
-     "valor": 0.72,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [],
@@ -23193,6 +22977,15 @@
   },
   "CXCE": {
    "dinheiro": [
+    {
+     "isin": "BRCXCECTF004",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-15",
+     "aprovado": "2026-11-30",
+     "valor": 0.49936334431,
+     "ref": "11/2026/2026"
+    },
     {
      "isin": "BRCXCECTF004",
      "tipo": "RENDIMENTO",
@@ -23291,15 +23084,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.4779333956,
      "ref": "12/2025/2025"
-    },
-    {
-     "isin": "BRCXCECTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-15",
-     "aprovado": "2025-11-28",
-     "valor": 0.47387566478,
-     "ref": "11/2025/2025"
     }
    ],
    "acoes": [
@@ -23432,6 +23216,15 @@
     {
      "isin": "BRCXCOCTF003",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.75,
+     "ref": "11-2026/2026"
+    },
+    {
+     "isin": "BRCXCOCTF003",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -23527,15 +23320,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.91,
      "ref": "12-2025/2025"
-    },
-    {
-     "isin": "BRCXCOCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.7,
-     "ref": "11-2025/2025"
     }
    ],
    "acoes": [],
@@ -23543,6 +23327,15 @@
   },
   "CXRI": {
    "dinheiro": [
+    {
+     "isin": "BRCXRICTF003",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-12-01",
+     "pagamento": "2026-12-10",
+     "aprovado": "2026-12-01",
+     "valor": 0.65,
+     "ref": "11/2026/2026"
+    },
     {
      "isin": "BRCXRICTF003",
      "tipo": "RENDIMENTO",
@@ -23641,15 +23434,6 @@
      "aprovado": "2026-01-02",
      "valor": 0.6,
      "ref": "12/2025/2026"
-    },
-    {
-     "isin": "BRCXRICTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-12-01",
-     "pagamento": "2025-12-10",
-     "aprovado": "2025-12-01",
-     "valor": 0.59,
-     "ref": "11/2025/2025"
     }
    ],
    "acoes": [
@@ -23663,119 +23447,17 @@
    ],
    "segmento": "BOLSA"
   },
-  "CXTL": {
-   "dinheiro": [
-    {
-     "isin": "BRCXTLCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-08-31",
-     "pagamento": "2026-09-15",
-     "aprovado": "2026-08-31",
-     "valor": 2.31160270164,
-     "ref": "08/2026/2026"
-    },
-    {
-     "isin": "BRCXTLCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-07-31",
-     "pagamento": "2026-08-14",
-     "aprovado": "2026-07-31",
-     "valor": 0.98941377315,
-     "ref": "07/2026/2026"
-    },
-    {
-     "isin": "BRCXTLCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-06-30",
-     "pagamento": "2026-07-15",
-     "aprovado": "2026-06-30",
-     "valor": 0.94386532828,
-     "ref": "06/2026/2026"
-    },
-    {
-     "isin": "BRCXTLCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-05-29",
-     "pagamento": "2026-06-15",
-     "aprovado": "2026-05-29",
-     "valor": 0.76361232904,
-     "ref": "05/2026/2026"
-    },
-    {
-     "isin": "BRCXTLCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-04-30",
-     "pagamento": "2026-05-15",
-     "aprovado": "2026-04-30",
-     "valor": 0.35169188573,
-     "ref": "04/2026/2026"
-    },
-    {
-     "isin": "BRCXTLCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-03-31",
-     "pagamento": "2026-04-15",
-     "aprovado": "2026-03-31",
-     "valor": 0.9257790548,
-     "ref": "03/2026/2026"
-    },
-    {
-     "isin": "BRCXTLCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-02-27",
-     "pagamento": "2026-03-13",
-     "aprovado": "2026-02-27",
-     "valor": 1.1029527772,
-     "ref": "02/2026/2026"
-    },
-    {
-     "isin": "BRCXTLCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-01-30",
-     "pagamento": "2026-02-13",
-     "aprovado": "2026-01-30",
-     "valor": 0.61655838946,
-     "ref": "01/2026/2026"
-    },
-    {
-     "isin": "BRCXTLCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-12-30",
-     "pagamento": "2026-01-15",
-     "aprovado": "2025-12-30",
-     "valor": 0.18394481034,
-     "ref": "12/2025/2025"
-    },
-    {
-     "isin": "BRCXTLCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-15",
-     "aprovado": "2025-11-28",
-     "valor": 0.16014758288,
-     "ref": "11/2025/2025"
-    }
-   ],
-   "acoes": [
-    {
-     "isin": "BRCXTLR02M14",
-     "tipo": "RESG TOTAL RV",
-     "data_com": "2019-07-02",
-     "fator": 100.0,
-     "obs": ""
-    },
-    {
-     "isin": "BRCXTLR03M13",
-     "tipo": "RESG TOTAL RV",
-     "data_com": "2019-07-02",
-     "fator": 100.0,
-     "obs": ""
-    }
-   ],
-   "segmento": "BOLSA"
-  },
   "CYCR": {
    "dinheiro": [
+    {
+     "isin": "BRCYCRCTF004",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.106,
+     "ref": "novembro/2026"
+    },
     {
      "isin": "BRCYCRCTF004",
      "tipo": "RENDIMENTO",
@@ -23874,15 +23556,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.106,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRCYCRCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.106,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [
@@ -24020,6 +23693,15 @@
     {
      "isin": "BRDIGYCTF002",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-12-02",
+     "pagamento": "2026-12-09",
+     "aprovado": "2026-12-02",
+     "valor": 0.14,
+     "ref": "NOVEMBRO/2026"
+    },
+    {
+     "isin": "BRDIGYCTF002",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-11-04",
      "pagamento": "2026-11-11",
      "aprovado": "2026-11-04",
@@ -24041,6 +23723,15 @@
   },
   "DIVD": {
    "dinheiro": [
+    {
+     "isin": "BRDIVDCTF005",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-12-04",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-12-04",
+     "valor": 0.2467,
+     "ref": "NOVEMBRO 2026/2026"
+    },
     {
      "isin": "BRDIVDCTF005",
      "tipo": "RENDIMENTO",
@@ -24139,15 +23830,6 @@
      "aprovado": "2026-01-07",
      "valor": 1.629,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRDIVDCTF005",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-12-04",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-12-04",
-     "valor": 0.4254,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [],
@@ -24160,6 +23842,15 @@
   },
   "DIVS": {
    "dinheiro": [
+    {
+     "isin": "BRDIVSCTF003",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 1.2,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRDIVSCTF003",
      "tipo": "RENDIMENTO",
@@ -24276,15 +23967,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.2,
      "ref": "dezembro/25/2025"
-    },
-    {
-     "isin": "BRDIVSCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.2,
-     "ref": "Novembro/2025/2025"
     }
    ],
    "acoes": [],
@@ -24552,6 +24234,15 @@
     {
      "isin": "BREGAFCTF006",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-12-02",
+     "pagamento": "2026-12-09",
+     "aprovado": "2026-12-02",
+     "valor": 1.13,
+     "ref": "11-2026/2026"
+    },
+    {
+     "isin": "BREGAFCTF006",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-11-04",
      "pagamento": "2026-11-11",
      "aprovado": "2026-11-04",
@@ -24647,15 +24338,6 @@
      "aprovado": "2026-01-05",
      "valor": 1.49,
      "ref": "12-2025/2025"
-    },
-    {
-     "isin": "BREGAFCTF006",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-12-02",
-     "pagamento": "2025-12-09",
-     "aprovado": "2025-12-02",
-     "valor": 1.3,
-     "ref": "11-2025/2025"
     }
    ],
    "acoes": [],
@@ -25363,6 +25045,15 @@
     {
      "isin": "BREUROCTF011",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 2.25,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BREUROCTF011",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -25476,15 +25167,6 @@
      "aprovado": "2025-12-30",
      "valor": 2.08,
      "ref": "dezembro/2025"
-    },
-    {
-     "isin": "BREUROCTF011",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 2.08,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -25736,6 +25418,24 @@
     {
      "isin": "BRFATNCTF000",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-12-04",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-12-04",
+     "valor": 0.8,
+     "ref": "novembro/2026/2026"
+    },
+    {
+     "isin": "BRFATNR07M11",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-12-04",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-12-04",
+     "valor": 0.8,
+     "ref": "novembro/2026/2026"
+    },
+    {
+     "isin": "BRFATNCTF000",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-11-06",
      "pagamento": "2026-11-16",
      "aprovado": "2026-11-06",
@@ -25912,15 +25612,6 @@
      "aprovado": "2026-01-07",
      "valor": 0.8,
      "ref": "dezembro/2025/2026"
-    },
-    {
-     "isin": "BRFATNCTF000",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-12-04",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-12-04",
-     "valor": 0.8,
-     "ref": "novembro/2025/2025"
     }
    ],
    "acoes": [],
@@ -26167,6 +25858,15 @@
     {
      "isin": "BRFIGSCTF009",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.48,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRFIGSCTF009",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -26262,15 +25962,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.48,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRFIGSCTF009",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.48,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -26278,6 +25969,15 @@
   },
   "FIIB": {
    "dinheiro": [
+    {
+     "isin": "BRFIIBCTF001",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-10",
+     "aprovado": "2026-11-30",
+     "valor": 3.6,
+     "ref": "Outubro/2026"
+    },
     {
      "isin": "BRFIIBCTF001",
      "tipo": "RENDIMENTO",
@@ -26376,15 +26076,6 @@
      "aprovado": "2025-12-30",
      "valor": 3.58,
      "ref": "Novembro/2025"
-    },
-    {
-     "isin": "BRFIIBCTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-10",
-     "aprovado": "2025-11-28",
-     "valor": 3.58,
-     "ref": "Outubro/2025"
     }
    ],
    "acoes": [],
@@ -26392,6 +26083,15 @@
   },
   "FIIP": {
    "dinheiro": [
+    {
+     "isin": "BRFIIPCTF001",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 1.44,
+     "ref": "NOVEMBRO/2026"
+    },
     {
      "isin": "BRFIIPCTF001",
      "tipo": "RENDIMENTO",
@@ -26490,15 +26190,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.4,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRFIIPCTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.4,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [],
@@ -26633,6 +26324,15 @@
     {
      "isin": "BRFLMACTF009",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-12-04",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-12-04",
+     "valor": 1.31,
+     "ref": "novembro/2026/2026"
+    },
+    {
+     "isin": "BRFLMACTF009",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-11-06",
      "pagamento": "2026-11-16",
      "aprovado": "2026-11-06",
@@ -26728,15 +26428,6 @@
      "aprovado": "2026-01-07",
      "valor": 1.17,
      "ref": "dezembro/2025/2026"
-    },
-    {
-     "isin": "BRFLMACTF009",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-12-04",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-12-04",
-     "valor": 1.23,
-     "ref": "novembro/2025/2025"
     }
    ],
    "acoes": [
@@ -26759,6 +26450,15 @@
   },
   "FVPQ": {
    "dinheiro": [
+    {
+     "isin": "BRFVPQCTF015",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.25,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRFVPQCTF015",
      "tipo": "RENDIMENTO",
@@ -26848,15 +26548,6 @@
      "aprovado": "2026-01-30",
      "valor": 0.4,
      "ref": "Janeiro/2026"
-    },
-    {
-     "isin": "BRFVPQCTF015",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.5,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -27166,6 +26857,15 @@
     {
      "isin": "BRGARECTF001",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 0.083,
+     "ref": "NOVEMBRO/2026"
+    },
+    {
+     "isin": "BRGARECTF001",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-09",
      "aprovado": "2026-10-30",
@@ -27342,69 +27042,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.003952,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRGARECTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.083,
-     "ref": "Novembro/2025"
-    },
-    {
-     "isin": "BRGARER03M17",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.083,
-     "ref": "Novembro/2025"
-    },
-    {
-     "isin": "BRGARER04M16",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.083,
-     "ref": "Novembro/2025"
-    },
-    {
-     "isin": "BRGARER05M15",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.083,
-     "ref": "Novembro/2025"
-    },
-    {
-     "isin": "BRGARER06M14",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.083,
-     "ref": "Novembro/2025"
-    },
-    {
-     "isin": "BRGARER07M13",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.083,
-     "ref": "Novembro/2025"
-    },
-    {
-     "isin": "BRGARER08M12",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.083,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -27648,6 +27285,15 @@
     {
      "isin": "BRGGRCCTF002",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-12-01",
+     "pagamento": "2026-12-08",
+     "aprovado": "2026-12-01",
+     "valor": 0.1,
+     "ref": "11-2026/2026"
+    },
+    {
+     "isin": "BRGGRCCTF002",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-11-03",
      "pagamento": "2026-11-10",
      "aprovado": "2026-11-03",
@@ -27770,15 +27416,6 @@
      "aprovado": "2026-01-02",
      "valor": 0.1,
      "ref": "DEZEMBRO/2026"
-    },
-    {
-     "isin": "BRGGRCCTF002",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-12-01",
-     "pagamento": "2025-12-08",
-     "aprovado": "2025-12-01",
-     "valor": 0.1,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [
@@ -27942,6 +27579,15 @@
     {
      "isin": "BRGRULCTF004",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-10",
+     "aprovado": "2026-11-30",
+     "valor": 0.08,
+     "ref": "NOVEMBRO/2026"
+    },
+    {
+     "isin": "BRGRULCTF004",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-12",
      "aprovado": "2026-10-30",
@@ -28037,15 +27683,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.08,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRGRULCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-10",
-     "aprovado": "2025-11-28",
-     "valor": 0.08,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -28053,6 +27690,15 @@
   },
   "GSFI": {
    "dinheiro": [
+    {
+     "isin": "BRGSFICTF009",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-15",
+     "aprovado": "2026-11-30",
+     "valor": 0.11,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRGSFICTF009",
      "tipo": "RENDIMENTO",
@@ -28091,6 +27737,15 @@
   },
   "GTWR": {
    "dinheiro": [
+    {
+     "isin": "BRGTWRCTF003",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.9,
+     "ref": "NOVEMBRO/2026"
+    },
     {
      "isin": "BRGTWRCTF003",
      "tipo": "RENDIMENTO",
@@ -28189,15 +27844,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.9,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRGTWRCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.9,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -28417,6 +28063,15 @@
     {
      "isin": "BRHABTCTF001",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-11",
+     "aprovado": "2026-11-30",
+     "valor": 0.95,
+     "ref": "11/2026/2026"
+    },
+    {
+     "isin": "BRHABTCTF001",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-12",
      "aprovado": "2026-10-30",
@@ -28512,15 +28167,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.95,
      "ref": "12-2025/2025"
-    },
-    {
-     "isin": "BRHABTCTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.95,
-     "ref": "11-2025/2025"
     }
    ],
    "acoes": [],
@@ -28784,6 +28430,15 @@
     {
      "isin": "BRHFOFCTF002",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.06,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRHFOFCTF002",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -28879,15 +28534,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.056,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRHFOFCTF002",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.056,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [
@@ -28903,6 +28549,15 @@
   },
   "HGBL": {
    "dinheiro": [
+    {
+     "isin": "BRHGBLCTF005",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.072,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRHGBLCTF005",
      "tipo": "RENDIMENTO",
@@ -29001,15 +28656,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.084,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRHGBLCTF005",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.072,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [
@@ -29032,6 +28678,15 @@
   },
   "HGBS": {
    "dinheiro": [
+    {
+     "isin": "BRHGBSCTF000",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.17,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRHGBSCTF000",
      "tipo": "RENDIMENTO",
@@ -29184,15 +28839,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.15,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRHGBSCTF000",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.15,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [
@@ -29208,6 +28854,15 @@
   },
   "HGCR": {
    "dinheiro": [
+    {
+     "isin": "BRHGCRCTF000",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRHGCRCTF000",
      "tipo": "RENDIMENTO",
@@ -29306,15 +28961,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.0,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRHGCRCTF000",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.0,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [
@@ -29330,6 +28976,24 @@
   },
   "HGLG": {
    "dinheiro": [
+    {
+     "isin": "BRHGLGCTF004",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 1.17,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRHGLGR26M17",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 1.17,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRHGLGCTF004",
      "tipo": "RENDIMENTO",
@@ -29464,51 +29128,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.1,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRHGLGCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.1,
-     "ref": "NOVEMBRO/2025"
-    },
-    {
-     "isin": "BRHGLGR19M16",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.03,
-     "ref": "NOVEMBRO/2025"
-    },
-    {
-     "isin": "BRHGLGR20M13",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.1,
-     "ref": "NOVEMBRO/2025"
-    },
-    {
-     "isin": "BRHGLGR21M12",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.1,
-     "ref": "NOVEMBRO/2025"
-    },
-    {
-     "isin": "BRHGLGR22M11",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.03,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [
@@ -29524,6 +29143,24 @@
   },
   "HGRE": {
    "dinheiro": [
+    {
+     "isin": "BRHGRECTF006",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.85,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRHGRER11M10",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.85,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRHGRECTF006",
      "tipo": "RENDIMENTO",
@@ -29640,15 +29277,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.5,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRHGRECTF006",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.85,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [
@@ -29664,6 +29292,24 @@
   },
   "HGRU": {
    "dinheiro": [
+    {
+     "isin": "BRHGRUCTF002",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.95,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRHGRUR16M15",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.95,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRHGRUCTF002",
      "tipo": "RENDIMENTO",
@@ -29798,15 +29444,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.45,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRHGRUCTF002",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.95,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [],
@@ -29819,6 +29456,15 @@
   },
   "HLOG": {
    "dinheiro": [
+    {
+     "isin": "BRHLOGCTF008",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.072,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRHLOGCTF008",
      "tipo": "RENDIMENTO",
@@ -29917,15 +29563,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.135,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRHLOGCTF008",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.07,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [
@@ -29956,6 +29593,15 @@
   },
   "HREC": {
    "dinheiro": [
+    {
+     "isin": "BRHRECCTF005",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.1,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRHRECCTF005",
      "tipo": "RENDIMENTO",
@@ -30054,15 +29700,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.08,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRHRECCTF005",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.08,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [
@@ -30078,6 +29715,15 @@
   },
   "HSAF": {
    "dinheiro": [
+    {
+     "isin": "BRHSAFCTF004",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 0.95,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRHSAFCTF004",
      "tipo": "RENDIMENTO",
@@ -30176,15 +29822,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.95,
      "ref": "dezembro/2025"
-    },
-    {
-     "isin": "BRHSAFCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.95,
-     "ref": "novembro/2025"
     }
    ],
    "acoes": [
@@ -30200,6 +29837,15 @@
   },
   "HSLG": {
    "dinheiro": [
+    {
+     "isin": "BRHSLGCTF009",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.65,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRHSLGCTF009",
      "tipo": "RENDIMENTO",
@@ -30298,15 +29944,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.72,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRHSLGCTF009",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.72,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -30314,6 +29951,15 @@
   },
   "HSML": {
    "dinheiro": [
+    {
+     "isin": "BRHSMLCTF007",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 0.75,
+     "ref": "Novembro/2026/2026"
+    },
     {
      "isin": "BRHSMLCTF007",
      "tipo": "RENDIMENTO",
@@ -30412,15 +30058,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.7,
      "ref": "Dezembro/2025/2025"
-    },
-    {
-     "isin": "BRHSMLCTF007",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.7,
-     "ref": "Novembro/2025/2025"
     }
    ],
    "acoes": [],
@@ -30433,6 +30070,15 @@
   },
   "HTMX": {
    "dinheiro": [
+    {
+     "isin": "BRHTMXCTF000",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 1.2,
+     "ref": "Novembro-2026/2026"
+    },
     {
      "isin": "BRHTMXCTF000",
      "tipo": "RENDIMENTO",
@@ -30531,15 +30177,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.25,
      "ref": "Dezembro-2025/2025"
-    },
-    {
-     "isin": "BRHTMXCTF000",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 1.8,
-     "ref": "Novembro-2025/2025"
     }
    ],
    "acoes": [],
@@ -30547,6 +30184,15 @@
   },
   "IBBP": {
    "dinheiro": [
+    {
+     "isin": "BRIBBPR03M19",
+     "tipo": "AMORTIZACAO RF",
+     "data_com": "2026-12-02",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-12-02",
+     "valor": 0.0206226386,
+     "ref": "12-2026/2026"
+    },
     {
      "isin": "BRIBBPCTF005",
      "tipo": "RENDIMENTO",
@@ -30917,6 +30563,15 @@
     {
      "isin": "BRICRICTF004",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-10",
+     "aprovado": "2026-11-30",
+     "valor": 1.05,
+     "ref": "NOVEMBRO 2026/2026"
+    },
+    {
+     "isin": "BRICRICTF004",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-12",
      "aprovado": "2026-10-30",
@@ -31012,15 +30667,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.95,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRICRICTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-10",
-     "aprovado": "2025-11-28",
-     "valor": 0.85,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [],
@@ -31028,6 +30674,15 @@
   },
   "IFRA": {
    "dinheiro": [
+    {
+     "isin": "BRIFRACTF004",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRIFRACTF004",
      "tipo": "RENDIMENTO",
@@ -31126,15 +30781,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.85,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRIFRACTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.83,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [],
@@ -31142,6 +30788,15 @@
   },
   "IFRI": {
    "dinheiro": [
+    {
+     "isin": "BRIFRICTF007",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRIFRICTF007",
      "tipo": "RENDIMENTO",
@@ -31447,15 +31102,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.4,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRIFRICTF007",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 1.4,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [],
@@ -31463,6 +31109,15 @@
   },
   "INHF": {
    "dinheiro": [
+    {
+     "isin": "BRINHFCTF008",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.2,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRINHFCTF008",
      "tipo": "RENDIMENTO",
@@ -31513,6 +31168,15 @@
   },
   "INLG": {
    "dinheiro": [
+    {
+     "isin": "BRINLGCTF008",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.6,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRINLGCTF008",
      "tipo": "RENDIMENTO",
@@ -31611,15 +31275,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.76,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRINLGCTF008",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.73,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -31792,6 +31447,15 @@
     {
      "isin": "BRITITCTF004",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.6,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRITITCTF004",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -31887,15 +31551,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.61,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRITITCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.6,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -31903,6 +31558,15 @@
   },
   "ITRI": {
    "dinheiro": [
+    {
+     "isin": "BRITRICTF008",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-10",
+     "aprovado": "2026-11-30",
+     "valor": 0.75,
+     "ref": "NOVEMBRO 2026/2026"
+    },
     {
      "isin": "BRITRICTF008",
      "tipo": "RENDIMENTO",
@@ -32001,15 +31665,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.3,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRITRICTF008",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-10",
-     "aprovado": "2025-11-28",
-     "valor": 0.82,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [],
@@ -32307,6 +31962,15 @@
     {
      "isin": "BRJFLLCTF002",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.15,
+     "ref": "11-2026/2026"
+    },
+    {
+     "isin": "BRJFLLCTF002",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -32411,15 +32075,6 @@
      "aprovado": "2025-12-10",
      "valor": 5.8310087,
      "ref": "12/2025/2025"
-    },
-    {
-     "isin": "BRJFLLCTF002",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.37,
-     "ref": "11-2025/2025"
     }
    ],
    "acoes": [],
@@ -32427,6 +32082,15 @@
   },
   "JMBI": {
    "dinheiro": [
+    {
+     "isin": "BRJMBICTF005",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-10",
+     "aprovado": "2026-11-30",
+     "valor": 0.97,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRJMBICTF005",
      "tipo": "RENDIMENTO",
@@ -32525,15 +32189,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.34,
      "ref": "dezembro/2025"
-    },
-    {
-     "isin": "BRJMBICTF005",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-10",
-     "aprovado": "2025-11-28",
-     "valor": 1.15,
-     "ref": "novembro/2025"
     }
    ],
    "acoes": [],
@@ -32546,6 +32201,15 @@
   },
   "JSAF": {
    "dinheiro": [
+    {
+     "isin": "BRJSAFCTF000",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.08,
+     "ref": "NOVEMBRO/2026"
+    },
     {
      "isin": "BRJSAFCTF000",
      "tipo": "RENDIMENTO",
@@ -32644,15 +32308,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.08,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRJSAFCTF000",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.08,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [
@@ -32668,6 +32323,15 @@
   },
   "JSCR": {
    "dinheiro": [
+    {
+     "isin": "BRJSCRCTF001",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.08,
+     "ref": "NOVEMBRO/2026"
+    },
     {
      "isin": "BRJSCRCTF001",
      "tipo": "RENDIMENTO",
@@ -32766,15 +32430,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.095,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRJSCRCTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.095,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [
@@ -32790,6 +32445,15 @@
   },
   "JSRE": {
    "dinheiro": [
+    {
+     "isin": "BRJSRECTF007",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.5,
+     "ref": "NOVEMBRO/2026"
+    },
     {
      "isin": "BRJSRECTF007",
      "tipo": "RENDIMENTO",
@@ -32888,15 +32552,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.48,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRJSRECTF007",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.48,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [
@@ -33001,15 +32656,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.0,
      "ref": "Dezembro/25/2025"
-    },
-    {
-     "isin": "BRJUROCTF002",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.0,
-     "ref": "novembro/2025/2025"
     }
    ],
    "acoes": [],
@@ -33017,6 +32663,15 @@
   },
   "KCRE": {
    "dinheiro": [
+    {
+     "isin": "BRKCRECTF009",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-11",
+     "aprovado": "2026-11-30",
+     "valor": 0.08,
+     "ref": "NOVEMBRO 2026/2026"
+    },
     {
      "isin": "BRKCRECTF009",
      "tipo": "RENDIMENTO",
@@ -33115,15 +32770,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.09,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKCRECTF009",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 0.08,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [
@@ -33139,6 +32785,15 @@
   },
   "KDIF": {
    "dinheiro": [
+    {
+     "isin": "BRKDIFCTF003",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 1.15,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRKDIFCTF003",
      "tipo": "RENDIMENTO",
@@ -33264,15 +32919,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.45,
      "ref": "dezembro 2025/2025"
-    },
-    {
-     "isin": "BRKDIFCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 1.15,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [],
@@ -33280,6 +32926,15 @@
   },
   "KDOL": {
    "dinheiro": [
+    {
+     "isin": "BRKDOLCTF009",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-11",
+     "aprovado": "2026-11-30",
+     "valor": 0.51,
+     "ref": "NOVEMBRO 2026/2026"
+    },
     {
      "isin": "BRKDOLCTF009",
      "tipo": "RENDIMENTO",
@@ -33378,15 +33033,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.4,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKDOLCTF009",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 0.5,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [],
@@ -33394,6 +33040,15 @@
   },
   "KFOF": {
    "dinheiro": [
+    {
+     "isin": "BRKFOFCTF006",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.8,
+     "ref": "NOVEMBRO 2026/2026"
+    },
     {
      "isin": "BRKFOFCTF006",
      "tipo": "RENDIMENTO",
@@ -33492,15 +33147,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.8,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKFOFCTF006",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.8,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [],
@@ -33508,6 +33154,15 @@
   },
   "KIVO": {
    "dinheiro": [
+    {
+     "isin": "BRKIVOCTF007",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-15",
+     "aprovado": "2026-11-30",
+     "valor": 0.92,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRKIVOCTF007",
      "tipo": "RENDIMENTO",
@@ -33606,15 +33261,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.87,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRKIVOCTF007",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-15",
-     "aprovado": "2025-11-28",
-     "valor": 0.85,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -33622,6 +33268,15 @@
   },
   "KNCA": {
    "dinheiro": [
+    {
+     "isin": "BRKNCACTF006",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-11",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "NOVEMBRO 2026/2026"
+    },
     {
      "isin": "BRKNCACTF006",
      "tipo": "RENDIMENTO",
@@ -33720,15 +33375,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.2,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNCACTF006",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 1.01,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [],
@@ -33736,6 +33382,96 @@
   },
   "KNCR": {
    "dinheiro": [
+    {
+     "isin": "BRKNCRCTF000",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-11",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "NOVEMBRO 2026/2026"
+    },
+    {
+     "isin": "BRKNCRR37M18",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-11",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "NOVEMBRO 2026/2026"
+    },
+    {
+     "isin": "BRKNCRR38M17",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-11",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "NOVEMBRO 2026/2026"
+    },
+    {
+     "isin": "BRKNCRR39M16",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-11",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "NOVEMBRO 2026/2026"
+    },
+    {
+     "isin": "BRKNCRR40M13",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-11",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "NOVEMBRO 2026/2026"
+    },
+    {
+     "isin": "BRKNCRR41M12",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-11",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "NOVEMBRO 2026/2026"
+    },
+    {
+     "isin": "BRKNCRR42M11",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-11",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "NOVEMBRO 2026/2026"
+    },
+    {
+     "isin": "BRKNCRR43M10",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-11",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "NOVEMBRO 2026/2026"
+    },
+    {
+     "isin": "BRKNCRR44M19",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-11",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "NOVEMBRO 2026/2026"
+    },
+    {
+     "isin": "BRKNCRR45M18",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-11",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "NOVEMBRO 2026/2026"
+    },
     {
      "isin": "BRKNCRCTF000",
      "tipo": "RENDIMENTO",
@@ -34095,96 +33831,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.3,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNCRCTF000",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 1.11,
-     "ref": "NOVEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNCRR28M19",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 1.11,
-     "ref": "NOVEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNCRR29M18",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 1.11,
-     "ref": "NOVEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNCRR30M15",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 1.11,
-     "ref": "NOVEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNCRR31M14",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 1.11,
-     "ref": "NOVEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNCRR32M13",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 1.11,
-     "ref": "NOVEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNCRR33M12",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 1.11,
-     "ref": "NOVEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNCRR34M11",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 1.11,
-     "ref": "NOVEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNCRR35M10",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 1.11,
-     "ref": "NOVEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNCRR36M19",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 1.11,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [
@@ -34200,6 +33846,15 @@
   },
   "KNDI": {
    "dinheiro": [
+    {
+     "isin": "BRKNDICTF015",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-10",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRKNDICTF015",
      "tipo": "RENDIMENTO",
@@ -34316,15 +33971,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.35,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNDICTF015",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-10",
-     "aprovado": "2025-11-28",
-     "valor": 1.2,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [
@@ -34340,6 +33986,15 @@
   },
   "KNHF": {
    "dinheiro": [
+    {
+     "isin": "BRKNHFCTF004",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-10",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "NOVEMBRO 2026/2026"
+    },
     {
      "isin": "BRKNHFCTF004",
      "tipo": "RENDIMENTO",
@@ -34438,15 +34093,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.0,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNHFCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-10",
-     "aprovado": "2025-11-28",
-     "valor": 1.0,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [],
@@ -34454,6 +34100,15 @@
   },
   "KNHY": {
    "dinheiro": [
+    {
+     "isin": "BRKNHYCTF005",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-11",
+     "aprovado": "2026-11-30",
+     "valor": 1.05,
+     "ref": "NOVEMBRO 2026/2026"
+    },
     {
      "isin": "BRKNHYCTF005",
      "tipo": "RENDIMENTO",
@@ -34552,69 +34207,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.0,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNHYCTF005",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 0.97,
-     "ref": "NOVEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNHYR14M11",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 0.97,
-     "ref": "NOVEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNHYR15M10",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 0.97,
-     "ref": "NOVEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNHYR16M19",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 0.97,
-     "ref": "NOVEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNHYR18M17",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 0.97,
-     "ref": "NOVEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNHYR19M16",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 0.97,
-     "ref": "NOVEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNHYR20M13",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 0.97,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [],
@@ -34622,6 +34214,15 @@
   },
   "KNIP": {
    "dinheiro": [
+    {
+     "isin": "BRKNIPCTF001",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-11",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "NOVEMBRO 2026/2026"
+    },
     {
      "isin": "BRKNIPCTF001",
      "tipo": "RENDIMENTO",
@@ -34720,15 +34321,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.7,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNIPCTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 0.72,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [],
@@ -34778,6 +34370,15 @@
   },
   "KNRI": {
    "dinheiro": [
+    {
+     "isin": "BRKNRICTF007",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 1.1,
+     "ref": "NOVEMBRO 2026/2026"
+    },
     {
      "isin": "BRKNRICTF007",
      "tipo": "RENDIMENTO",
@@ -34876,15 +34477,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.25,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNRICTF007",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.0,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [
@@ -34900,6 +34492,15 @@
   },
   "KNSC": {
    "dinheiro": [
+    {
+     "isin": "BRKNSCCTF008",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-11",
+     "aprovado": "2026-11-30",
+     "valor": 0.08,
+     "ref": "NOVEMBRO 2026/2026"
+    },
     {
      "isin": "BRKNSCCTF008",
      "tipo": "RENDIMENTO",
@@ -35088,15 +34689,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.09,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNSCCTF008",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 0.09,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [
@@ -35112,6 +34704,42 @@
   },
   "KNUQ": {
    "dinheiro": [
+    {
+     "isin": "BRKNUQCTF004",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-10",
+     "aprovado": "2026-11-30",
+     "valor": 1.06,
+     "ref": "NOVEMBRO 2026/2026"
+    },
+    {
+     "isin": "BRKNUQR25M11",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-10",
+     "aprovado": "2026-11-30",
+     "valor": 1.06,
+     "ref": "NOVEMBRO 2026/2026"
+    },
+    {
+     "isin": "BRKNUQR26M10",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-10",
+     "aprovado": "2026-11-30",
+     "valor": 1.06,
+     "ref": "NOVEMBRO 2026/2026"
+    },
+    {
+     "isin": "BRKNUQR32M12",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-10",
+     "aprovado": "2026-11-30",
+     "valor": 1.06,
+     "ref": "NOVEMBRO 2026/2026"
+    },
     {
      "isin": "BRKNUQCTF004",
      "tipo": "RENDIMENTO",
@@ -35255,15 +34883,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.35,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKNUQCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-10",
-     "aprovado": "2025-11-28",
-     "valor": 1.15,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [],
@@ -35487,6 +35106,15 @@
     {
      "isin": "BRKORECTF012",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.6,
+     "ref": "NOVEMBRO 2026/2026"
+    },
+    {
+     "isin": "BRKORECTF012",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -35582,15 +35210,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.25,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRKORECTF012",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.25,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [],
@@ -35598,6 +35217,15 @@
   },
   "LASC": {
    "dinheiro": [
+    {
+     "isin": "BRLASCCTF003",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 0.65,
+     "ref": "Novembro-2026/2026"
+    },
     {
      "isin": "BRLASCCTF003",
      "tipo": "RENDIMENTO",
@@ -35696,15 +35324,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.51,
      "ref": "Dezembro-2025/2025"
-    },
-    {
-     "isin": "BRLASCCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.64,
-     "ref": "Novembro-2025/2025"
     }
    ],
    "acoes": [],
@@ -35712,6 +35331,15 @@
   },
   "LIFE": {
    "dinheiro": [
+    {
+     "isin": "BRLIFECTF017",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 0.115,
+     "ref": "11/2026/2026"
+    },
     {
      "isin": "BRLIFECTF017",
      "tipo": "RENDIMENTO",
@@ -35810,15 +35438,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.12,
      "ref": "12/2025/2025"
-    },
-    {
-     "isin": "BRLIFECTF017",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.12,
-     "ref": "11/2025/2025"
     }
    ],
    "acoes": [],
@@ -35826,6 +35445,15 @@
   },
   "LVBI": {
    "dinheiro": [
+    {
+     "isin": "BRLVBICTF002",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "Outubro-2026/2026"
+    },
     {
      "isin": "BRLVBICTF002",
      "tipo": "RENDIMENTO",
@@ -35924,15 +35552,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.75,
      "ref": "Novembro-2025/2025"
-    },
-    {
-     "isin": "BRLVBICTF002",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.75,
-     "ref": "Outubro-2025/2025"
     }
    ],
    "acoes": [],
@@ -35945,6 +35564,15 @@
   },
   "MANA": {
    "dinheiro": [
+    {
+     "isin": "BRMANACTF006",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-21",
+     "aprovado": "2026-11-30",
+     "valor": 0.11,
+     "ref": "NOVEMBRO/2026"
+    },
     {
      "isin": "BRMANACTF006",
      "tipo": "RENDIMENTO",
@@ -36043,15 +35671,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.11,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRMANACTF006",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-19",
-     "aprovado": "2025-11-28",
-     "valor": 0.11,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [],
@@ -36303,6 +35922,15 @@
     {
      "isin": "BRMCLOCTF007",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-12-03",
+     "pagamento": "2026-12-10",
+     "aprovado": "2026-12-03",
+     "valor": 0.07,
+     "ref": "11/2026/2026"
+    },
+    {
+     "isin": "BRMCLOCTF007",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-11-05",
      "pagamento": "2026-11-12",
      "aprovado": "2026-11-05",
@@ -36389,15 +36017,6 @@
      "aprovado": "2026-01-06",
      "valor": 0.0948689896,
      "ref": "12/2025/2025"
-    },
-    {
-     "isin": "BRMCLOCTF007",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-12-03",
-     "pagamento": "2025-12-10",
-     "aprovado": "2025-12-03",
-     "valor": 0.09450969,
-     "ref": "11/2025/2025"
     }
    ],
    "acoes": [],
@@ -36531,6 +36150,15 @@
     {
      "isin": "BRMFIICTF008",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.3,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRMFIICTF008",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -36626,24 +36254,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.07,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRMFIICTF008",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.07,
-     "ref": "Novembro/2025"
-    },
-    {
-     "isin": "BRMFIIR45M11",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.78,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -36676,6 +36286,15 @@
   },
   "MXRF": {
    "dinheiro": [
+    {
+     "isin": "BRMXRFCTF008",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.095,
+     "ref": "Novembro-2026/2026"
+    },
     {
      "isin": "BRMXRFCTF008",
      "tipo": "RENDIMENTO",
@@ -36792,42 +36411,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.1,
      "ref": "Dezembro-2025/2025"
-    },
-    {
-     "isin": "BRMXRFCTF008",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.1,
-     "ref": "Novembro-2025/2025"
-    },
-    {
-     "isin": "BRMXRFR24M16",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.102042268,
-     "ref": "Novembro-2025/2025"
-    },
-    {
-     "isin": "BRMXRFR25M15",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.069235596,
-     "ref": "Novembro-2025/2025"
-    },
-    {
-     "isin": "BRMXRFR26M14",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.06105656,
-     "ref": "Novembro-2025/2025"
     }
    ],
    "acoes": [
@@ -36853,6 +36436,15 @@
   },
   "NCRI": {
    "dinheiro": [
+    {
+     "isin": "BRNCRICTF004",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-12-04",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-12-04",
+     "valor": 0.17,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRNCRICTF004",
      "tipo": "RENDIMENTO",
@@ -36951,15 +36543,6 @@
      "aprovado": "2026-01-07",
      "valor": 0.1,
      "ref": "12/2025"
-    },
-    {
-     "isin": "BRNCRICTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-12-04",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-12-04",
-     "valor": 0.1,
-     "ref": "10/2025"
     }
    ],
    "acoes": [],
@@ -37084,6 +36667,15 @@
     {
      "isin": "BRNEWLCTF004",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRNEWLCTF004",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -37179,15 +36771,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.08,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRNEWLCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.95,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -37195,6 +36778,15 @@
   },
   "NEWU": {
    "dinheiro": [
+    {
+     "isin": "BRNEWUCTF005",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.7,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRNEWUCTF005",
      "tipo": "RENDIMENTO",
@@ -37410,15 +37002,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.1,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRNEWUCTF005",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.25,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -37431,6 +37014,15 @@
   },
   "NSLU": {
    "dinheiro": [
+    {
+     "isin": "BRNSLUCTF008",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 1.809999999,
+     "ref": "Outubro-2026/2026"
+    },
     {
      "isin": "BRNSLUCTF008",
      "tipo": "RENDIMENTO",
@@ -37538,15 +37130,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.37,
      "ref": "Novembro-2025/2025"
-    },
-    {
-     "isin": "BRNSLUCTF008",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 10.16,
-     "ref": "Outubro-2025/2025"
     }
    ],
    "acoes": [],
@@ -37559,6 +37142,15 @@
   },
   "NUIF": {
    "dinheiro": [
+    {
+     "isin": "BRNUIFCTF001",
+     "tipo": "AMORTIZACAO RF",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "Novembro/26/2026"
+    },
     {
      "isin": "BRNUIFCTF001",
      "tipo": "RENDIMENTO",
@@ -37780,15 +37372,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.03,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BROUJPCTF006",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.0,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [],
@@ -37801,6 +37384,15 @@
   },
   "PATA": {
    "dinheiro": [
+    {
+     "isin": "BRPATACTF006",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 0.05582,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRPATACTF006",
      "tipo": "RENDIMENTO",
@@ -37899,15 +37491,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.08913,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRPATACTF006",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.09988,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -37915,6 +37498,15 @@
   },
   "PATC": {
    "dinheiro": [
+    {
+     "isin": "BRPATCCTF002",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-08",
+     "aprovado": "2026-11-30",
+     "valor": 0.09,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRPATCCTF002",
      "tipo": "RENDIMENTO",
@@ -38013,15 +37605,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.05,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRPATCCTF002",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-08",
-     "aprovado": "2025-11-28",
-     "valor": 0.05,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -38303,6 +37886,15 @@
     {
      "isin": "BRPLAGCTF000",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 0.68,
+     "ref": "Outubro-2026/2026"
+    },
+    {
+     "isin": "BRPLAGCTF000",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-09",
      "aprovado": "2026-10-30",
@@ -38416,24 +38008,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.48,
      "ref": "Novembro-2025/2025"
-    },
-    {
-     "isin": "BRPLAGCTF000",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.48,
-     "ref": "Outubro-2025/2025"
-    },
-    {
-     "isin": "BRPLAGR02M11",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.48,
-     "ref": "Outubro-2025/2025"
     }
    ],
    "acoes": [],
@@ -38441,6 +38015,15 @@
   },
   "PMIS": {
    "dinheiro": [
+    {
+     "isin": "BRPMISCTF006",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.092,
+     "ref": "11/2026/2026"
+    },
     {
      "isin": "BRPMISCTF006",
      "tipo": "RENDIMENTO",
@@ -38539,15 +38122,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.115,
      "ref": "12/2025/2025"
-    },
-    {
-     "isin": "BRPMISCTF006",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.092,
-     "ref": "11/2025/2025"
     }
    ],
    "acoes": [],
@@ -38555,6 +38129,15 @@
   },
   "PMLL": {
    "dinheiro": [
+    {
+     "isin": "BRPMLLCTF005",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRPMLLCTF005",
      "tipo": "RENDIMENTO",
@@ -38689,15 +38272,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.86,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRPMLLCTF005",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.86,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [],
@@ -38705,6 +38279,15 @@
   },
   "PORD": {
    "dinheiro": [
+    {
+     "isin": "BRPORDCTF005",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 0.094,
+     "ref": "NOVEMBRO/2026"
+    },
     {
      "isin": "BRPORDCTF005",
      "tipo": "RENDIMENTO",
@@ -38803,15 +38386,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.102,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRPORDCTF005",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.102,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [
@@ -38944,6 +38518,15 @@
     {
      "isin": "BRPQAGCTF009",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.51,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRPQAGCTF009",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -39039,15 +38622,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.48,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRPQAGCTF009",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.48,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [
@@ -39063,6 +38637,15 @@
   },
   "PQDP": {
    "dinheiro": [
+    {
+     "isin": "BRPQDPCTF004",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-18",
+     "aprovado": "2026-11-30",
+     "valor": 9.9,
+     "ref": "Outubro-2026/2026"
+    },
     {
      "isin": "BRPQDPCTF004",
      "tipo": "RENDIMENTO",
@@ -39161,33 +38744,6 @@
      "aprovado": "2025-12-30",
      "valor": 17.601842676,
      "ref": "Novembro-2025/2025"
-    },
-    {
-     "isin": "BRPQDPCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-19",
-     "aprovado": "2025-11-28",
-     "valor": 17.554758743,
-     "ref": "Novembro-2025/2025"
-    },
-    {
-     "isin": "BRPQDPR06M18",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-19",
-     "aprovado": "2025-11-28",
-     "valor": 17.554758743,
-     "ref": "Novembro-2025/2025"
-    },
-    {
-     "isin": "BRPQDPR07M17",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-19",
-     "aprovado": "2025-11-28",
-     "valor": 17.554758743,
-     "ref": "Novembro-2025/2025"
     }
    ],
    "acoes": [],
@@ -39195,6 +38751,15 @@
   },
   "PREE": {
    "dinheiro": [
+    {
+     "isin": "BRPREECTF012",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 1.2,
+     "ref": "Novembro/26/2026"
+    },
     {
      "isin": "BRPREECTF012",
      "tipo": "RENDIMENTO",
@@ -39399,6 +38964,15 @@
     {
      "isin": "BRPVBICTF003",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 0.37,
+     "ref": "Outubro-2026/2026"
+    },
+    {
+     "isin": "BRPVBICTF003",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-09",
      "aprovado": "2026-10-30",
@@ -39494,15 +39068,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.45,
      "ref": "Novembro-2025/2025"
-    },
-    {
-     "isin": "BRPVBICTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.45,
-     "ref": "Outubro-2025/2025"
     }
    ],
    "acoes": [],
@@ -39657,6 +39222,15 @@
     {
      "isin": "BRRBFMCTF004",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-15",
+     "aprovado": "2026-11-30",
+     "valor": 0.108,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRRBFMCTF004",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-13",
      "aprovado": "2026-10-30",
@@ -39750,6 +39324,15 @@
   },
   "RBHG": {
    "dinheiro": [
+    {
+     "isin": "BRRBHGCTF002",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.75,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRRBHGCTF002",
      "tipo": "RENDIMENTO",
@@ -39848,15 +39431,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.8,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRRBHGCTF002",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.8,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -39864,6 +39438,15 @@
   },
   "RBHY": {
    "dinheiro": [
+    {
+     "isin": "BRRBHYCTF005",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.88,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRRBHYCTF005",
      "tipo": "RENDIMENTO",
@@ -39962,15 +39545,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.05,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRRBHYCTF005",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.05,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [
@@ -39986,6 +39560,15 @@
   },
   "RBIF": {
    "dinheiro": [
+    {
+     "isin": "BRRBIFCTF002",
+     "tipo": "AMORTIZACAO RF",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-21",
+     "aprovado": "2026-11-30",
+     "valor": 0.82,
+     "ref": "Novembro/2026/2026"
+    },
     {
      "isin": "BRRBIFCTF002",
      "tipo": "AMORTIZACAO RF",
@@ -40111,15 +39694,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.8,
      "ref": "DEZEMBRO/2025/2025"
-    },
-    {
-     "isin": "BRRBIFCTF002",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-19",
-     "aprovado": "2025-11-28",
-     "valor": 0.95,
-     "ref": "NOVEMBRO/2025/2025"
     }
    ],
    "acoes": [],
@@ -40207,15 +39781,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.8177337,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRRBIRCTF007",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.19062027,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [],
@@ -40223,6 +39788,15 @@
   },
   "RBRD": {
    "dinheiro": [
+    {
+     "isin": "BRRBRDCTF008",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.58,
+     "ref": "NOVEMBRO/2026"
+    },
     {
      "isin": "BRRBRDCTF008",
      "tipo": "RENDIMENTO",
@@ -40321,15 +39895,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.66,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRRBRDCTF008",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.55,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -40337,6 +39902,15 @@
   },
   "RBRL": {
    "dinheiro": [
+    {
+     "isin": "BRRBRLCTF001",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.6,
+     "ref": "novembro/2026"
+    },
     {
      "isin": "BRRBRLCTF001",
      "tipo": "RENDIMENTO",
@@ -40674,11 +40248,28 @@
      "ref": "Novembro-2025/2025"
     }
    ],
-   "acoes": [],
+   "acoes": [
+    {
+     "isin": "BRRBRRCTF008",
+     "tipo": "RESG TOTAL RV",
+     "data_com": "2026-12-02",
+     "fator": 100.0,
+     "obs": ""
+    }
+   ],
    "segmento": "BOLSA"
   },
   "RBRS": {
    "dinheiro": [
+    {
+     "isin": "BRRBRSCTF006",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-15",
+     "aprovado": "2026-11-30",
+     "valor": 0.2,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRRBRSCTF006",
      "tipo": "RENDIMENTO",
@@ -40777,15 +40368,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.17,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRRBRSCTF006",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-15",
-     "aprovado": "2025-11-28",
-     "valor": 0.15,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -41032,6 +40614,15 @@
     {
      "isin": "BRRBVACTF006",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-15",
+     "aprovado": "2026-11-30",
+     "valor": 0.09,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRRBVACTF006",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-13",
      "aprovado": "2026-10-30",
@@ -41172,15 +40763,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.09,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRRBVACTF006",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-15",
-     "aprovado": "2025-11-28",
-     "valor": 0.09,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [
@@ -41210,6 +40792,15 @@
   },
   "RCRB": {
    "dinheiro": [
+    {
+     "isin": "BRRCRBCTF000",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-15",
+     "aprovado": "2026-11-30",
+     "valor": 1.3,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRRCRBCTF000",
      "tipo": "RENDIMENTO",
@@ -41308,15 +40899,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.95,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRRCRBCTF000",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-15",
-     "aprovado": "2025-11-28",
-     "valor": 0.94,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -41439,6 +41021,26 @@
      "tipo": "RESG TOTAL RV",
      "data_com": "2021-12-10",
      "fator": 100.0,
+     "obs": ""
+    }
+   ],
+   "segmento": "BOLSA"
+  },
+  "REAL": {
+   "dinheiro": [],
+   "acoes": [
+    {
+     "isin": "BRREALACNOR8",
+     "tipo": "BONIFICACAO",
+     "data_com": "1989-08-28",
+     "fator": 200.0,
+     "obs": ""
+    },
+    {
+     "isin": "BRREALACNPR5",
+     "tipo": "BONIFICACAO",
+     "data_com": "1989-08-28",
+     "fator": 200.0,
      "obs": ""
     }
    ],
@@ -41809,6 +41411,15 @@
     {
      "isin": "BRRENVCTF003",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-12-04",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-12-04",
+     "valor": 0.08,
+     "ref": "11/2026/2026"
+    },
+    {
+     "isin": "BRRENVCTF003",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-11-05",
      "pagamento": "2026-11-16",
      "aprovado": "2026-11-05",
@@ -41930,6 +41541,15 @@
    "dinheiro": [
     {
      "isin": "BRRIFFCTF003",
+     "tipo": "AMORTIZACAO RF",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.08935177313,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRRIFFCTF003",
      "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
@@ -42044,15 +41664,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.0463756795,
      "ref": "Dezembro/2025/2025"
-    },
-    {
-     "isin": "BRRIFFCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.09513325535,
-     "ref": "Novembro/2025/2025"
     }
    ],
    "acoes": [],
@@ -42213,6 +41824,15 @@
     {
      "isin": "BRRNGOCTF003",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.52,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRRNGOCTF003",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -42308,15 +41928,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.29,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRRNGOCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.29,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -42357,6 +41968,15 @@
   },
   "RPRI": {
    "dinheiro": [
+    {
+     "isin": "BRRPRICTF007",
+     "tipo": "AMORTIZACAO RF",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-10",
+     "aprovado": "2026-11-30",
+     "valor": 4.0990535,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRRPRICTF007",
      "tipo": "RENDIMENTO",
@@ -42446,22 +42066,30 @@
      "aprovado": "2025-12-30",
      "valor": 1.235,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRRPRICTF007",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 0.9,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
-   "acoes": [],
+   "acoes": [
+    {
+     "isin": "BRRPRICTF007",
+     "tipo": "RESG TOTAL RV",
+     "data_com": "2026-12-02",
+     "fator": 100.0,
+     "obs": ""
+    }
+   ],
    "segmento": "BOLSA"
   },
   "RURA": {
    "dinheiro": [
+    {
+     "isin": "BRRURACTF004",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 0.1,
+     "ref": "NOVEMBRO 2026/2026"
+    },
     {
      "isin": "BRRURACTF004",
      "tipo": "RENDIMENTO",
@@ -42560,15 +42188,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.11,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRRURACTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.11,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [],
@@ -42581,6 +42200,15 @@
   },
   "RZAG": {
    "dinheiro": [
+    {
+     "isin": "BRRZAGCTF006",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.125,
+     "ref": "novembro/2026"
+    },
     {
      "isin": "BRRZAGCTF006",
      "tipo": "RENDIMENTO",
@@ -42679,15 +42307,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.15,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRRZAGCTF006",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.125,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -42926,6 +42545,24 @@
     {
      "isin": "BRRZLCCTF002",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-12-03",
+     "pagamento": "2026-12-10",
+     "aprovado": "2026-12-03",
+     "valor": 10.4709321,
+     "ref": "Novembro-2026/2026"
+    },
+    {
+     "isin": "BRRZLCCTF010",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-12-03",
+     "pagamento": "2026-12-10",
+     "aprovado": "2026-12-03",
+     "valor": 12.0,
+     "ref": "Novembro-2026/2026"
+    },
+    {
+     "isin": "BRRZLCCTF002",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-11-05",
      "pagamento": "2026-11-12",
      "aprovado": "2026-11-05",
@@ -43102,24 +42739,6 @@
      "aprovado": "2026-01-06",
      "valor": 13.099221366,
      "ref": "Dezembro-2025/2026"
-    },
-    {
-     "isin": "BRRZLCCTF002",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-12-03",
-     "pagamento": "2025-12-10",
-     "aprovado": "2025-12-03",
-     "valor": 11.31,
-     "ref": "Novembro-2025/2025"
-    },
-    {
-     "isin": "BRRZLCCTF010",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-12-03",
-     "pagamento": "2025-12-10",
-     "aprovado": "2025-12-03",
-     "valor": 66.666666666,
-     "ref": "Novembro-2025/2025"
     }
    ],
    "acoes": [],
@@ -43127,6 +42746,15 @@
   },
   "RZTR": {
    "dinheiro": [
+    {
+     "isin": "BRRZTRCTF003",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 0.85,
+     "ref": "novembro/2026"
+    },
     {
      "isin": "BRRZTRCTF003",
      "tipo": "RENDIMENTO",
@@ -43225,15 +42853,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.0,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRRZTRCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 1.0,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -43363,6 +42982,15 @@
     {
      "isin": "BRSAPICTF001",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.1,
+     "ref": "Novembro/2026/2026"
+    },
+    {
+     "isin": "BRSAPICTF001",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -43458,15 +43086,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.2073,
      "ref": "Dezembro/2025/2025"
-    },
-    {
-     "isin": "BRSAPICTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.11,
-     "ref": "Novembro/2025/2025"
     }
    ],
    "acoes": [
@@ -43604,6 +43223,15 @@
     {
      "isin": "BRSHPHCTF008",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-15",
+     "aprovado": "2026-11-30",
+     "valor": 4.5,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRSHPHCTF008",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-13",
      "aprovado": "2026-10-30",
@@ -43699,15 +43327,6 @@
      "aprovado": "2025-12-30",
      "valor": 3.5,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRSHPHCTF008",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-15",
-     "aprovado": "2025-11-28",
-     "valor": 4.0,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -43856,6 +43475,15 @@
     {
      "isin": "BRSMRECTF001",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-10",
+     "aprovado": "2026-11-25",
+     "valor": 1.0,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRSMRECTF001",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-10",
      "aprovado": "2026-10-28",
@@ -43951,15 +43579,6 @@
      "aprovado": "2025-12-22",
      "valor": 1.05854129,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRSMRECTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-10",
-     "aprovado": "2025-11-25",
-     "valor": 1.01718168016,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -45107,15 +44726,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.6,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRSPTWCTF002",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.45,
-     "ref": "NOVEMBRO/2025"
     }
    ],
    "acoes": [],
@@ -45405,6 +45015,15 @@
     {
      "isin": "BRSUINCTF004",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.82031749,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRSUINCTF004",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -45500,15 +45119,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.404974181,
      "ref": "dezembro 2025/2025"
-    },
-    {
-     "isin": "BRSUINCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.021984459,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [],
@@ -45531,6 +45141,15 @@
   },
   "TEPP": {
    "dinheiro": [
+    {
+     "isin": "BRTEPPCTF006",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.068,
+     "ref": "Outubro-2026/2026"
+    },
     {
      "isin": "BRTEPPCTF006",
      "tipo": "RENDIMENTO",
@@ -45629,15 +45248,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.075,
      "ref": "Novembro-2025/2025"
-    },
-    {
-     "isin": "BRTEPPCTF006",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.074,
-     "ref": "Outubro-2025/2025"
     }
    ],
    "acoes": [
@@ -45653,6 +45263,15 @@
   },
   "TGAR": {
    "dinheiro": [
+    {
+     "isin": "BRTGARCTF009",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.48,
+     "ref": "11-2026/2026"
+    },
     {
      "isin": "BRTGARCTF009",
      "tipo": "RENDIMENTO",
@@ -45751,15 +45370,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.0,
      "ref": "12-2025/2025"
-    },
-    {
-     "isin": "BRTGARCTF009",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.0,
-     "ref": "11-2025/2025"
     }
    ],
    "acoes": [],
@@ -45965,6 +45575,15 @@
     {
      "isin": "BRTMPSCTF003",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-10",
+     "aprovado": "2026-11-30",
+     "valor": 0.62,
+     "ref": "NOVEMBRO 2026/2026"
+    },
+    {
+     "isin": "BRTMPSCTF003",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-12",
      "aprovado": "2026-10-30",
@@ -46078,15 +45697,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.88,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRTMPSCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-10",
-     "aprovado": "2025-11-28",
-     "valor": 0.85,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [],
@@ -46211,6 +45821,15 @@
     {
      "isin": "BRTRBLCTF007",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.44,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRTRBLCTF007",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -46306,15 +45925,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.53,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRTRBLCTF007",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.6,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -46385,6 +45995,15 @@
   },
   "TRXB": {
    "dinheiro": [
+    {
+     "isin": "BRTRXBCTF002",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 1.0,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRTRXBCTF002",
      "tipo": "RENDIMENTO",
@@ -46510,15 +46129,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.26805095941,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRTRXBCTF002",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 6.5,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -46526,6 +46136,15 @@
   },
   "TRXF": {
    "dinheiro": [
+    {
+     "isin": "BRTRXFCTF003",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.93,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRTRXFCTF003",
      "tipo": "RENDIMENTO",
@@ -46678,33 +46297,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.2655,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRTRXFCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.93,
-     "ref": "Novembro/2025"
-    },
-    {
-     "isin": "BRTRXFR69M15",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.8378,
-     "ref": "Novembro/2025"
-    },
-    {
-     "isin": "BRTRXFR70M12",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.6155,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -46712,6 +46304,15 @@
   },
   "TRXY": {
    "dinheiro": [
+    {
+     "isin": "BRTRXYCTF004",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.11,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRTRXYCTF004",
      "tipo": "RENDIMENTO",
@@ -46819,15 +46420,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.13,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRTRXYCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.11,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -46835,6 +46427,60 @@
   },
   "TVRI": {
    "dinheiro": [
+    {
+     "isin": "BRTVRICTF001",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 1.05,
+     "ref": "NOVEMBRO/2026"
+    },
+    {
+     "isin": "BRTVRIR01M15",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 1.05,
+     "ref": "NOVEMBRO/2026"
+    },
+    {
+     "isin": "BRTVRIR02M14",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 1.05,
+     "ref": "NOVEMBRO/2026"
+    },
+    {
+     "isin": "BRTVRIR03M13",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 1.05,
+     "ref": "NOVEMBRO/2026"
+    },
+    {
+     "isin": "BRTVRIR04M12",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 1.05,
+     "ref": "NOVEMBRO/2026"
+    },
+    {
+     "isin": "BRTVRIR05M11",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 1.05,
+     "ref": "NOVEMBRO/2026"
+    },
     {
      "isin": "BRTVRICTF001",
      "tipo": "RENDIMENTO",
@@ -46987,129 +46633,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.05,
      "ref": "DEZEMBRO/2025"
-    },
-    {
-     "isin": "BRTVRICTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.05,
-     "ref": "NOVEMBRO/2025"
-    }
-   ],
-   "acoes": [],
-   "segmento": "BOLSA"
-  },
-  "URHF": {
-   "dinheiro": [
-    {
-     "isin": "BRURHFCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-10-30",
-     "pagamento": "2026-11-16",
-     "aprovado": "2026-10-30",
-     "valor": 1.0,
-     "ref": "OUTUBRO/2026"
-    },
-    {
-     "isin": "BRURHFCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-09-30",
-     "pagamento": "2026-10-14",
-     "aprovado": "2026-09-30",
-     "valor": 0.97,
-     "ref": "SETEMBRO/2026"
-    },
-    {
-     "isin": "BRURHFCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-08-31",
-     "pagamento": "2026-09-15",
-     "aprovado": "2026-08-31",
-     "valor": 1.0,
-     "ref": "AGOSTO/2026"
-    },
-    {
-     "isin": "BRURHFCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-07-31",
-     "pagamento": "2026-08-14",
-     "aprovado": "2026-07-31",
-     "valor": 0.95,
-     "ref": "Julho/2026"
-    },
-    {
-     "isin": "BRURHFCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-06-30",
-     "pagamento": "2026-07-14",
-     "aprovado": "2026-06-30",
-     "valor": 1.0,
-     "ref": "Junho/2026"
-    },
-    {
-     "isin": "BRURHFCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-05-29",
-     "pagamento": "2026-06-15",
-     "aprovado": "2026-05-29",
-     "valor": 1.0,
-     "ref": "Maio/2026"
-    },
-    {
-     "isin": "BRURHFCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-04-30",
-     "pagamento": "2026-05-15",
-     "aprovado": "2026-04-30",
-     "valor": 0.95,
-     "ref": "Abril/2026"
-    },
-    {
-     "isin": "BRURHFCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-03-31",
-     "pagamento": "2026-04-15",
-     "aprovado": "2026-03-31",
-     "valor": 1.05,
-     "ref": "Março/2026"
-    },
-    {
-     "isin": "BRURHFCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-02-27",
-     "pagamento": "2026-03-13",
-     "aprovado": "2026-02-27",
-     "valor": 1.0,
-     "ref": "Fevereiro/2026"
-    },
-    {
-     "isin": "BRURHFCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2026-01-30",
-     "pagamento": "2026-02-13",
-     "aprovado": "2026-01-30",
-     "valor": 1.05,
-     "ref": "Janeiro/2026"
-    },
-    {
-     "isin": "BRURHFCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-12-30",
-     "pagamento": "2026-01-15",
-     "aprovado": "2025-12-30",
-     "valor": 1.07,
-     "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRURHFCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.15,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -47117,6 +46640,24 @@
   },
   "URPR": {
    "dinheiro": [
+    {
+     "isin": "BRURPRCTF002",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.3,
+     "ref": "11-2026/2026"
+    },
+    {
+     "isin": "BRURPRR26M10",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.068,
+     "ref": "11-2026/2026"
+    },
     {
      "isin": "BRURPRCTF002",
      "tipo": "RENDIMENTO",
@@ -47242,15 +46783,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.35,
      "ref": "12-2025/2025"
-    },
-    {
-     "isin": "BRURPRCTF002",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.35,
-     "ref": "11-2025/2025"
     }
    ],
    "acoes": [],
@@ -47322,15 +46854,6 @@
      "aprovado": "2026-01-02",
      "valor": 0.648994,
      "ref": "Janeiro-2026/2026"
-    },
-    {
-     "isin": "BRUTLLCTF000",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-12-01",
-     "pagamento": "2025-12-08",
-     "aprovado": "2025-12-01",
-     "valor": 0.375677,
-     "ref": "Novembro-2025/2025"
     }
    ],
    "acoes": [],
@@ -47338,6 +46861,15 @@
   },
   "VCJR": {
    "dinheiro": [
+    {
+     "isin": "BRVCJRCTF005",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-10",
+     "aprovado": "2026-11-30",
+     "valor": 2.43167674,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRVCJRCTF005",
      "tipo": "RENDIMENTO",
@@ -47436,22 +46968,30 @@
      "aprovado": "2025-12-30",
      "valor": 0.77,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRVCJRCTF005",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 0.77,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
-   "acoes": [],
+   "acoes": [
+    {
+     "isin": "BRVCJRCTF005",
+     "tipo": "RESG TOTAL RV",
+     "data_com": "2026-12-02",
+     "fator": 100.0,
+     "obs": ""
+    }
+   ],
    "segmento": "BOLSA"
   },
   "VCRA": {
    "dinheiro": [
+    {
+     "isin": "BRVCRACTF004",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-11",
+     "aprovado": "2026-11-30",
+     "valor": 0.85,
+     "ref": "NOVEMBRO 2026/2026"
+    },
     {
      "isin": "BRVCRACTF004",
      "tipo": "RENDIMENTO",
@@ -47550,15 +47090,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.95,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRVCRACTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-11",
-     "aprovado": "2025-11-28",
-     "valor": 0.9,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [],
@@ -47566,6 +47097,15 @@
   },
   "VCRI": {
    "dinheiro": [
+    {
+     "isin": "BRVCRICTF007",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.09,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRVCRICTF007",
      "tipo": "RENDIMENTO",
@@ -47664,15 +47204,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.095,
      "ref": "dezembro/2024"
-    },
-    {
-     "isin": "BRVCRICTF007",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.09,
-     "ref": "novembro/2025"
     }
    ],
    "acoes": [],
@@ -47680,6 +47211,15 @@
   },
   "VCRR": {
    "dinheiro": [
+    {
+     "isin": "BRVCRRCTF008",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.44,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRVCRRCTF008",
      "tipo": "RENDIMENTO",
@@ -47778,15 +47318,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.5,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRVCRRCTF008",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.5,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -47794,6 +47325,15 @@
   },
   "VGHF": {
    "dinheiro": [
+    {
+     "isin": "BRVGHFCTF005",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 0.055,
+     "ref": "NOVEMBRO/2026"
+    },
     {
      "isin": "BRVGHFCTF005",
      "tipo": "RENDIMENTO",
@@ -47892,15 +47432,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.07,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRVGHFCTF005",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.07,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -48279,6 +47810,15 @@
     {
      "isin": "BRVGRICTF008",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 0.075,
+     "ref": "NOVEMBRO/2026"
+    },
+    {
+     "isin": "BRVGRICTF008",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-09",
      "aprovado": "2026-10-30",
@@ -48374,15 +47914,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.12,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRVGRICTF008",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.12,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -48390,6 +47921,15 @@
   },
   "VIGT": {
    "dinheiro": [
+    {
+     "isin": "BRVIGTCTF004",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 0.29,
+     "ref": "11/2026/2026"
+    },
     {
      "isin": "BRVIGTCTF004",
      "tipo": "RENDIMENTO",
@@ -48488,15 +48028,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.24,
      "ref": "01/12/2025 a 31/12/2/2025"
-    },
-    {
-     "isin": "BRVIGTCTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-05",
-     "aprovado": "2025-11-28",
-     "valor": 0.22,
-     "ref": "03/11/25 a 28/11/25/2025"
     }
    ],
    "acoes": [],
@@ -48504,6 +48035,15 @@
   },
   "VILG": {
    "dinheiro": [
+    {
+     "isin": "BRVILGCTF001",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.82,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRVILGCTF001",
      "tipo": "RENDIMENTO",
@@ -48602,15 +48142,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.74,
      "ref": "dezembro/2024"
-    },
-    {
-     "isin": "BRVILGCTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.72,
-     "ref": "novembro/2025"
     }
    ],
    "acoes": [
@@ -48626,6 +48157,15 @@
   },
   "VINF": {
    "dinheiro": [
+    {
+     "isin": "BRVINFCTF017",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 1.02,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRVINFCTF017",
      "tipo": "RENDIMENTO",
@@ -48724,15 +48264,6 @@
      "aprovado": "2025-12-30",
      "valor": 1.28,
      "ref": "DEZEMBRO 2025/2025"
-    },
-    {
-     "isin": "BRVINFCTF017",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.1,
-     "ref": "NOVEMBRO 2025/2025"
     }
    ],
    "acoes": [],
@@ -48740,6 +48271,15 @@
   },
   "VINO": {
    "dinheiro": [
+    {
+     "isin": "BRVINOCTF001",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.045,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRVINOCTF001",
      "tipo": "RENDIMENTO",
@@ -48838,15 +48378,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.05,
      "ref": "dezembro/2024"
-    },
-    {
-     "isin": "BRVINOCTF001",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.05,
-     "ref": "novembro/2025"
     }
    ],
    "acoes": [
@@ -48862,6 +48393,15 @@
   },
   "VISC": {
    "dinheiro": [
+    {
+     "isin": "BRVISCCTF005",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.84,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRVISCCTF005",
      "tipo": "RENDIMENTO",
@@ -48960,15 +48500,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.81,
      "ref": "dezembro/2024"
-    },
-    {
-     "isin": "BRVISCCTF005",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.81,
-     "ref": "novembro/2025"
     }
    ],
    "acoes": [],
@@ -49002,15 +48533,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.089,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRVIURCTF009",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.067,
-     "ref": "novembro/2025"
     }
    ],
    "acoes": [
@@ -49031,6 +48553,15 @@
   },
   "VRTA": {
    "dinheiro": [
+    {
+     "isin": "BRVRTACTF008",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-15",
+     "aprovado": "2026-11-30",
+     "valor": 0.85,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRVRTACTF008",
      "tipo": "RENDIMENTO",
@@ -49129,15 +48660,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.85,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRVRTACTF008",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-15",
-     "aprovado": "2025-11-28",
-     "valor": 0.85,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [
@@ -49153,6 +48675,15 @@
   },
   "VRTM": {
    "dinheiro": [
+    {
+     "isin": "BRVRTMCTF003",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-15",
+     "aprovado": "2026-11-30",
+     "valor": 0.08,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRVRTMCTF003",
      "tipo": "RENDIMENTO",
@@ -49251,15 +48782,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.09,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRVRTMCTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-15",
-     "aprovado": "2025-11-28",
-     "valor": 0.09,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -49267,6 +48789,15 @@
   },
   "VSHO": {
    "dinheiro": [
+    {
+     "isin": "BRVSHOCTF002",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-08",
+     "aprovado": "2026-11-30",
+     "valor": 1.5,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRVSHOCTF002",
      "tipo": "RENDIMENTO",
@@ -49365,15 +48896,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.95,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRVSHOCTF002",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-08",
-     "aprovado": "2025-11-28",
-     "valor": 0.8,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -49798,15 +49320,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.2,
      "ref": "Dezembro/2025"
-    },
-    {
-     "isin": "BRVVMRCTF009",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.2,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -49940,6 +49453,15 @@
     {
      "isin": "BRWHGRCTF008",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.1,
+     "ref": "11/2026/2026"
+    },
+    {
+     "isin": "BRWHGRCTF008",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -50035,15 +49557,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.1,
      "ref": "12/2025/2025"
-    },
-    {
-     "isin": "BRWHGRCTF008",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.1,
-     "ref": "11/2025/2025"
     }
    ],
    "acoes": [],
@@ -50173,6 +49686,15 @@
     {
      "isin": "BRXBCICTF007",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-12-01",
+     "pagamento": "2026-12-17",
+     "aprovado": "2026-12-01",
+     "valor": 1.73969964,
+     "ref": "Dezembro/2026"
+    },
+    {
+     "isin": "BRXBCICTF007",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-11-03",
      "pagamento": "2026-11-19",
      "aprovado": "2026-11-03",
@@ -50273,6 +49795,15 @@
   },
   "XLPR": {
    "dinheiro": [
+    {
+     "isin": "BRXLPRCTF009",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.3897278279,
+     "ref": "NOVEMBRO/2026"
+    },
     {
      "isin": "BRXLPRCTF009",
      "tipo": "RENDIMENTO",
@@ -50381,6 +49912,15 @@
     {
      "isin": "BRXPCACTF004",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.09,
+     "ref": "11/2026/2026"
+    },
+    {
+     "isin": "BRXPCACTF004",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -50476,15 +50016,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.11,
      "ref": "12/2025/2025"
-    },
-    {
-     "isin": "BRXPCACTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.11,
-     "ref": "11/2025/2025"
     }
    ],
    "acoes": [],
@@ -50492,6 +50023,15 @@
   },
   "XPCI": {
    "dinheiro": [
+    {
+     "isin": "BRXPCICTF007",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.85,
+     "ref": "11/2026/2026"
+    },
     {
      "isin": "BRXPCICTF007",
      "tipo": "RENDIMENTO",
@@ -50590,15 +50130,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.88,
      "ref": "12/2025/2025"
-    },
-    {
-     "isin": "BRXPCICTF007",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.9,
-     "ref": "11/2025/2025"
     }
    ],
    "acoes": [],
@@ -50606,6 +50137,15 @@
   },
   "XPID": {
    "dinheiro": [
+    {
+     "isin": "BRXPIDCTF005",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-07",
+     "aprovado": "2026-11-30",
+     "valor": 0.75,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRXPIDCTF005",
      "tipo": "RENDIMENTO",
@@ -50704,15 +50244,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.5,
      "ref": "dezembro/2025"
-    },
-    {
-     "isin": "BRXPIDCTF005",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.5,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -50720,6 +50251,24 @@
   },
   "XPIE": {
    "dinheiro": [
+    {
+     "isin": "BRXPIECTF003",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-08",
+     "aprovado": "2026-11-30",
+     "valor": 0.24,
+     "ref": "Novembro/2026"
+    },
+    {
+     "isin": "BRXPIECTF003",
+     "tipo": "AMORTIZACAO RF",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-08",
+     "aprovado": "2026-11-30",
+     "valor": 0.76,
+     "ref": "Novembro/2026"
+    },
     {
      "isin": "BRXPIECTF003",
      "tipo": "RENDIMENTO",
@@ -50863,24 +50412,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.97,
      "ref": "dezembro/2025"
-    },
-    {
-     "isin": "BRXPIECTF003",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-08",
-     "aprovado": "2025-11-28",
-     "valor": 0.25,
-     "ref": "Novembro/2025"
-    },
-    {
-     "isin": "BRXPIECTF003",
-     "tipo": "AMORTIZACAO RF",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-08",
-     "aprovado": "2025-11-28",
-     "valor": 0.75,
-     "ref": "Novembro/2025"
     }
    ],
    "acoes": [],
@@ -50888,6 +50419,15 @@
   },
   "XPLG": {
    "dinheiro": [
+    {
+     "isin": "BRXPLGCTF002",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.82,
+     "ref": "11/2026/2026"
+    },
     {
      "isin": "BRXPLGCTF002",
      "tipo": "RENDIMENTO",
@@ -51004,15 +50544,6 @@
      "aprovado": "2025-12-30",
      "valor": 2.03,
      "ref": "12-2025/2025"
-    },
-    {
-     "isin": "BRXPLGCTF002",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.82,
-     "ref": "11-2025/2025"
     }
    ],
    "acoes": [
@@ -51172,6 +50703,15 @@
     {
      "isin": "BRXPSFCTF009",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-14",
+     "aprovado": "2026-11-30",
+     "valor": 0.07,
+     "ref": "11/2026/2026"
+    },
+    {
+     "isin": "BRXPSFCTF009",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-16",
      "aprovado": "2026-10-30",
@@ -51267,15 +50807,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.07,
      "ref": "12/2025/2025"
-    },
-    {
-     "isin": "BRXPSFCTF009",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 0.07,
-     "ref": "11/2025/2025"
     }
    ],
    "acoes": [
@@ -51296,6 +50827,15 @@
   },
   "XSPI": {
    "dinheiro": [
+    {
+     "isin": "BRXSPICTF003",
+     "tipo": "RENDIMENTO",
+     "data_com": "2026-12-01",
+     "pagamento": "2026-12-17",
+     "aprovado": "2026-12-01",
+     "valor": 1.32564027,
+     "ref": "Dezembro/2026"
+    },
     {
      "isin": "BRXSPICTF003",
      "tipo": "RENDIMENTO",
@@ -51513,6 +51053,15 @@
     {
      "isin": "BRZAVICTF004",
      "tipo": "RENDIMENTO",
+     "data_com": "2026-11-30",
+     "pagamento": "2026-12-11",
+     "aprovado": "2026-11-30",
+     "valor": 0.11,
+     "ref": "11-2026/2026"
+    },
+    {
+     "isin": "BRZAVICTF004",
+     "tipo": "RENDIMENTO",
      "data_com": "2026-10-30",
      "pagamento": "2026-11-13",
      "aprovado": "2026-10-30",
@@ -51608,15 +51157,6 @@
      "aprovado": "2025-12-30",
      "valor": 0.11,
      "ref": "12-2025/2025"
-    },
-    {
-     "isin": "BRZAVICTF004",
-     "tipo": "RENDIMENTO",
-     "data_com": "2025-11-28",
-     "pagamento": "2025-12-12",
-     "aprovado": "2025-11-28",
-     "valor": 1.1,
-     "ref": "11-2025/2025"
     }
    ],
    "acoes": [
@@ -51631,8 +51171,6 @@
    "segmento": "BOLSA"
   }
  },
- "sem_resposta": [
-  "RIAA"
- ],
+ "sem_resposta": [],
  "versao": 2
 }
