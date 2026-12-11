@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11T07:50:03",
+ "gerado_em": "2026-12-11T15:44:32",
  "itens": [
   {
    "fonte": "Cotações (B3)",
@@ -27,16 +27,16 @@
   },
   {
    "fonte": "IPCA (Banco Central)",
-   "referencia": "01/10/2026",
-   "dias": 71,
+   "referencia": "01/11/2026",
+   "dias": 40,
    "limite_dias": 75,
    "situacao": "em dia",
    "essencial": false
   },
   {
    "fonte": "Tesouro IPCA+ (Tesouro Transparente)",
-   "referencia": "09/12/2026",
-   "dias": 2,
+   "referencia": "10/12/2026",
+   "dias": 1,
    "limite_dias": 10,
    "situacao": "em dia",
    "essencial": false

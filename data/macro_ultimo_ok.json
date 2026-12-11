@@ -8,14 +8,14 @@
   },
   "ipca_12m": {
    "nome": "IPCA acumulado 12 meses (%)",
-   "valor": 4.63,
-   "data": "01/10/2026",
+   "valor": 4.82,
+   "data": "01/11/2026",
    "serie_sgs": 13522
   },
   "ipca_mes": {
    "nome": "IPCA do mês (%)",
-   "valor": 0.14,
-   "data": "01/10/2026",
+   "valor": 0.36,
+   "data": "01/11/2026",
    "serie_sgs": 433
   },
   "dolar": {
@@ -49,12 +49,12 @@
   "valor": 14.0,
   "ate": "16/09/2026"
  },
- "juro_real": 8.716429322374065,
+ "juro_real": 8.519366533104368,
  "juro_real_tesouro": {
-  "valor": 7.18,
+  "valor": 7.19,
   "titulo": "Tesouro IPCA+ 2050",
-  "data": "09/12/2026",
+  "data": "10/12/2026",
   "fonte": "Tesouro Transparente - taxas dos títulos ofertados pelo Tesouro Direto"
  },
- "_coletado_em": "2026-12-11T07:49:50"
+ "_coletado_em": "2026-12-11T15:44:23"
 }
