@@ -3,7 +3,7 @@
   "selic": {
    "nome": "Meta Selic (% a.a.)",
    "valor": 13.75,
-   "data": "12/12/2026",
+   "data": "13/12/2026",
    "serie_sgs": 432
   },
   "ipca_12m": {
@@ -51,10 +51,10 @@
  },
  "juro_real": 8.519366533104368,
  "juro_real_tesouro": {
-  "valor": 7.19,
+  "valor": 7.14,
   "titulo": "Tesouro IPCA+ 2050",
-  "data": "10/12/2026",
+  "data": "11/12/2026",
   "fonte": "Tesouro Transparente - taxas dos títulos ofertados pelo Tesouro Direto"
  },
- "_coletado_em": "2026-12-12T02:28:34"
+ "_coletado_em": "2026-12-13T06:06:49"
 }
