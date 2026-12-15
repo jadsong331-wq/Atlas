@@ -50,10 +50,10 @@
  },
  "juro_real": 8.519366533104368,
  "juro_real_tesouro": {
-  "valor": 7.14,
+  "valor": 7.15,
   "titulo": "Tesouro IPCA+ 2050",
-  "data": "11/12/2026",
+  "data": "14/12/2026",
   "fonte": "Tesouro Transparente - taxas dos títulos ofertados pelo Tesouro Direto"
  },
- "_coletado_em": "2026-12-15T06:44:58"
+ "_coletado_em": "2026-12-15T12:13:41"
 }
