@@ -15,7 +15,7 @@ MACRO
 - Meta Selic (% a.a.): 13,75 (15/12/2026)
 - IPCA acumulado 12 meses (%): 4,82 (01/11/2026)
 - IPCA do mês (%): 0,36 (01/11/2026)
-- Dólar comercial venda (R$): 5,7686 (14/12/2026)
+- Dólar comercial venda (R$): 5,7868 (15/12/2026)
 - Tendência recente da Selic: queda
 - Juro real aproximado (Selic vs IPCA 12m): 8,52%
 
