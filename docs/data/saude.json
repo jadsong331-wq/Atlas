@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17T06:34:46",
+ "gerado_em": "2026-12-17T15:49:25",
  "itens": [
   {
    "fonte": "Cotações (B3)",
@@ -35,8 +35,8 @@
   },
   {
    "fonte": "Tesouro IPCA+ (Tesouro Transparente)",
-   "referencia": "15/12/2026",
-   "dias": 2,
+   "referencia": "16/12/2026",
+   "dias": 1,
    "limite_dias": 10,
    "situacao": "em dia",
    "essencial": false
