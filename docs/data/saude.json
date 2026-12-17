@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17T15:49:25",
+ "gerado_em": "2026-12-17T20:06:37",
  "itens": [
   {
    "fonte": "Cotações (B3)",
@@ -127,5 +127,5 @@
   "ZAVI11:vp_var_12m=-90.17"
  ],
  "problemas": [],
- "aviso_macro": null
+ "aviso_macro": "Uma fonte oficial (Banco Central ou Tesouro) não respondeu nesta coleta; juro_real_tesouro repetem a coleta de 17/12/2026."
 }
