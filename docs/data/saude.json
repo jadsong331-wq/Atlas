@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-16T22:48:31",
+ "gerado_em": "2026-12-17T06:34:46",
  "itens": [
   {
    "fonte": "Cotações (B3)",
-   "referencia": "2026-12-15",
+   "referencia": "2026-12-16",
    "dias": 1,
    "limite_dias": 5,
    "situacao": "em dia",
@@ -12,14 +12,14 @@
   {
    "fonte": "Balanços (CVM, DFP e ITR)",
    "referencia": "2026-12-15",
-   "dias": 1,
+   "dias": 2,
    "limite_dias": 10,
    "situacao": "em dia",
    "essencial": true
   },
   {
    "fonte": "Selic (Banco Central)",
-   "referencia": "16/12/2026",
+   "referencia": "17/12/2026",
    "dias": 0,
    "limite_dias": 10,
    "situacao": "em dia",
@@ -28,7 +28,7 @@
   {
    "fonte": "IPCA (Banco Central)",
    "referencia": "01/11/2026",
-   "dias": 45,
+   "dias": 46,
    "limite_dias": 75,
    "situacao": "em dia",
    "essencial": false
@@ -36,7 +36,7 @@
   {
    "fonte": "Tesouro IPCA+ (Tesouro Transparente)",
    "referencia": "15/12/2026",
-   "dias": 1,
+   "dias": 2,
    "limite_dias": 10,
    "situacao": "em dia",
    "essencial": false
@@ -44,7 +44,7 @@
   {
    "fonte": "Boletim Focus (Banco Central)",
    "referencia": "2026-12-11",
-   "dias": 5,
+   "dias": 6,
    "limite_dias": 14,
    "situacao": "em dia",
    "essencial": false
@@ -52,7 +52,7 @@
   {
    "fonte": "Informe mensal de FIIs (CVM)",
    "referencia": "2026-11-01",
-   "dias": 45,
+   "dias": 46,
    "limite_dias": 75,
    "situacao": "em dia",
    "essencial": true
@@ -60,7 +60,7 @@
   {
    "fonte": "Proventos (B3)",
    "referencia": "2026-12-15",
-   "dias": 1,
+   "dias": 2,
    "limite_dias": 10,
    "situacao": "em dia",
    "essencial": false
@@ -68,14 +68,14 @@
   {
    "fonte": "Bancos (IF.data, Banco Central)",
    "referencia": "2026-09",
-   "dias": 106,
+   "dias": 107,
    "limite_dias": 200,
    "situacao": "em dia",
    "essencial": false
   },
   {
    "fonte": "Ofertas públicas (CVM)",
-   "referencia": "2026-12-16",
+   "referencia": "2026-12-17",
    "dias": 0,
    "limite_dias": 5,
    "situacao": "em dia",
@@ -86,33 +86,31 @@
   "VALE3:conversao_caixa=2278",
   "ECOR3:conversao_caixa=1064",
   "PSSA3:roic=325.2",
-  "CSNA3:dy_medio5=84.66",
+  "CSNA3:dy_medio5=80.54",
   "MBRF3:conversao_caixa=2173",
-  "SIMH3:fcf_yield=-119.2",
+  "SIMH3:fcf_yield=-120.8",
   "SIMH3:conversao_caixa=-2564",
   "YDUQ3:conversao_caixa=1042",
-  "LOGG3:dy=40.18",
-  "PCAR3:dy_medio5=1.143e+04",
-  "GRND3:dy=40.51",
+  "PCAR3:dy_medio5=1.119e+04",
   "MYPK3:conversao_caixa=2482",
-  "AMER3:fcf_yield=-301.3",
-  "HBRE3:dy=79.82",
+  "AMER3:fcf_yield=-267.4",
+  "HBRE3:dy=80.93",
   "CSED3:conversao_caixa=1267",
   "AZUL3:conversao_caixa=1070",
   "HBOR3:conversao_caixa=-2857",
-  "SYNE3:dy_medio5=94.14",
-  "VVEO3:fcf_yield=-109.2",
+  "SYNE3:dy_medio5=95.95",
+  "VVEO3:fcf_yield=-111.4",
   "VVEO3:conversao_caixa=1309",
   "AMOB3:conversao_caixa=1624",
   "TPIS3:dy_medio5=906.3",
-  "PTBL3:dy_medio5=2.823e+04",
+  "PTBL3:dy_medio5=2.87e+04",
   "BRST3:conversao_caixa=1045",
   "ESPA3:conversao_caixa=1428",
   "LOGN3:conversao_caixa=1249",
-  "SEQL3:ev_ebitda=1154",
+  "SEQL3:ev_ebitda=1185",
   "PDGR3:fcf_yield=-4.305e+06",
   "PDTC3:cagr_receita=-71.99",
-  "INEP3:fcf_yield=7.265e+04",
+  "INEP3:fcf_yield=7.066e+04",
   "TEPP11:p_vp",
   "TEPP11:vp_var_12m=-90.61",
   "RBFM11:p_vp",
@@ -129,5 +127,5 @@
   "ZAVI11:vp_var_12m=-90.17"
  ],
  "problemas": [],
- "aviso_macro": "Uma fonte oficial (Banco Central ou Tesouro) não respondeu nesta coleta; ipca_12m, juro_real repetem a coleta de 16/12/2026."
+ "aviso_macro": null
 }
