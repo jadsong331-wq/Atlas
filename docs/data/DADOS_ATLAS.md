@@ -1,6 +1,6 @@
 DADOS ATLAS — BASE QUANTITATIVA (FONTES OFICIAIS)
 
-GERADO EM: 19/12/2026 | PREGÃO: 18/12/2026 | BALANÇOS COLETADOS EM: 15/12/2026
+GERADO EM: 21/12/2026 | PREGÃO: 18/12/2026 | BALANÇOS COLETADOS EM: 15/12/2026
 Gerado automaticamente pelo coletor ATLAS, sem IA e sem estimativas. "n/d" = não disponível na fonte.
 
 FONTES: B3 (COTAHIST), CVM Dados Abertos (DFP, ITR, FCA, informe mensal de FII), Banco Central (SGS, Focus).
@@ -12,22 +12,22 @@ P/L lucro médio 5a = valor de mercado ÷ lucro médio dos 5 últimos anos (Grah
 
 MACRO
 
-- Meta Selic (% a.a.): 13,75 (19/12/2026)
+- Meta Selic (% a.a.): 13,75 (21/12/2026)
 - IPCA acumulado 12 meses (%): 4,82 (01/11/2026)
 - IPCA do mês (%): 0,36 (01/11/2026)
-- Dólar comercial venda (R$): 5,6807 (18/12/2026)
+- Dólar comercial venda (R$): 5,6759 (21/12/2026)
 - Tendência recente da Selic: queda
 - Juro real aproximado (Selic vs IPCA 12m): 8,52%
 
-Boletim Focus de 11/12/2026 (medianas):
+Boletim Focus de 18/12/2026 (medianas):
 | Indicador | 2026 | 2027 |
 | --- | --- | --- |
-| IPCA | 5,20% | 5,32% |
-| Selic fim de ano | n/d | 13,00% |
-| PIB | 1,70% | 0,70% |
-| Câmbio | 5,60 | 5,50 |
+| IPCA | 5,20% | 5,38% |
+| Selic fim de ano | n/d | 12,75% |
+| PIB | 1,69% | 0,60% |
+| Câmbio | 5,68 | 5,55 |
 
-UNIVERSO: 31 ativos da lista curada (Universo ATLAS) + 412 do mercado com volume médio diário acima de R$ 20.000 (ações) e R$ 20.000 (FIIs) nos últimos 63 pregões.
+UNIVERSO: 31 ativos da lista curada (Universo ATLAS) + 413 do mercado com volume médio diário acima de R$ 20.000 (ações) e R$ 20.000 (FIIs) nos últimos 63 pregões.
 
 ---
 
@@ -66,11 +66,11 @@ FIIs — UNIVERSO ATLAS (lista curada)
 
 | Ticker | Segmento | Preço | P/VP | VP da cota | DY 12m (CVM) | Meses c/ rendimento | Patrimônio | Cotistas | Informe |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| KNRI11 | FII Híbrido | 146,10 | 0,90 | 163,18 | 9,18% | 12 | R$ 4,6 bi | 311.413 | 01/10/2026 |
-| HGLG11 | FII Logístico | 143,75 | 0,87 | 165,02 | 9,43% | 12 | R$ 7,7 bi | 633.787 | 01/10/2026 |
-| MXRF11 | FII Papel | 8,44 | 0,92 | 9,16 | 14,04% | 12 | R$ 5,2 bi | 1.617.116 | 01/10/2026 |
-| XPLG11 | FII Logístico | 81,34 | 0,78 | 104,28 | 12,10% | 12 | R$ 5,4 bi | 360.162 | 01/10/2026 |
-| BTLG11 | FII Logístico | 94,50 | 0,89 | 106,14 | 9,39% | 12 | R$ 7,5 bi | 547.067 | 01/10/2026 |
+| KNRI11 | FII Híbrido | 146,10 | 0,89 | 163,67 | 9,18% | 12 | R$ 4,6 bi | 310.174 | 01/11/2026 |
+| HGLG11 | FII Logístico | 143,75 | 0,86 | 166,91 | 9,43% | 12 | R$ 7,8 bi | 631.025 | 01/11/2026 |
+| MXRF11 | FII Papel | 8,44 | 0,91 | 9,29 | 14,04% | 12 | R$ 5,3 bi | 1.636.540 | 01/11/2026 |
+| XPLG11 | FII Logístico | 81,34 | 0,78 | 104,10 | 12,10% | 12 | R$ 5,3 bi | 358.521 | 01/11/2026 |
+| BTLG11 | FII Logístico | 94,50 | 0,89 | 106,20 | 9,39% | 11 | R$ 8,3 bi | 552.780 | 01/11/2026 |
 
 ---
 
@@ -115,7 +115,7 @@ MERCADO COMPLETO — AÇÕES (seleção automática por liquidez; perfis sugerid
 | BRBI11 | Bancos e financeiro | 9,02 | n/d | n/d | 5,32% | 35,78% | 16,95% | n/d | 14,56% | - |
 | BRSR6 | Bancos e financeiro | 11,35 | 3,97 | 0,47 | 11,83% | 39,10% | 11,96% | banco | n/d | Barsi |
 | BRST3 | Tecnologia e telecom | 2,40 | 16,30 | 0,65 | 0,00% | 0,00% | 3,97% | 2,19 | -51,34% | - |
-| BSLI3 | Bancos e financeiro | 1,89 | n/d | 0,24 | 0,00% | n/d | n/d | banco | n/d | - |
+| BSLI3 | Bancos e financeiro | n/d | n/d | n/d | n/d | n/d | n/d | banco | n/d | - |
 | CAMB3 | Consumo e varejo | 6,15 | prejuízo | 0,81 | 14,34% | n/d | -3,34% | -0,88 | n/d | - |
 | CAML3 | Consumo e varejo | 5,25 | n/d | 0,59 | 7,82% | n/d | n/d | n/d | n/d | - |
 | CASH3 | Tecnologia e telecom | 3,49 | prejuízo | 0,72 | 0,00% | n/d | -0,47% | -12,95 | n/d | - |
@@ -292,17 +292,17 @@ MERCADO COMPLETO — FIIs
 | Ticker | Tipo | Preço | P/VP | DY 12m (CVM) | Meses c/ rendimento | Patrimônio | Perfis |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ABCP11 | FII Shopping | 69,20 | 0,62 | 10,12% | 12 | R$ 0,5 bi | Baroni |
-| ADSH11 | FII Shopping | 10,85 | 1,08 | 2,08% | 4 | R$ 0,5 bi | - |
+| ADSH11 | FII Shopping | 10,85 | 1,08 | 2,08% | 5 | R$ 0,5 bi | - |
 | AFHI11 | FII Papel | 91,18 | 0,94 | 12,05% | 0 | R$ 0,5 bi | - |
-| AIEC11 | FII Lajes | 71,50 | 0,94 | 6,04% | 12 | R$ 0,4 bi | - |
+| AIEC11 | FII Lajes | 71,50 | 0,95 | 6,04% | 12 | R$ 0,4 bi | - |
 | AJFI11 | FII Shopping | 8,25 | 0,79 | 7,37% | 12 | R$ 0,4 bi | - |
 | ALMI11 | FII Lajes | 596,66 | 0,29 | 8,25% | 1 | R$ 0,2 bi | - |
-| ALZC11 | FII Papel | 6,15 | 0,71 | 17,67% | 2 | R$ 0,2 bi | - |
+| ALZC11 | FII Papel | 6,15 | 0,71 | 17,67% | 1 | R$ 0,2 bi | - |
 | ALZR11 | FII Híbrido | 9,41 | 0,89 | 9,81% | 11 | R$ 1,7 bi | - |
-| APTO11 | FII Híbrido | 5,91 | 0,60 | 17,34% | 12 | R$ 0,0 bi | Baroni |
+| APTO11 | FII Híbrido | 5,91 | 0,59 | 17,34% | 12 | R$ 0,0 bi | Baroni |
 | ARRI11 | FII Papel | 2,77 | 0,33 | 29,60% | 11 | R$ 0,2 bi | - |
 | ARTE11 | FII Papel | 5,45 | 0,52 | 21,77% | 0 | R$ 0,1 bi | - |
-| ARXD11 | FII Papel | 7,12 | 0,78 | 15,45% | 12 | R$ 0,1 bi | Baroni |
+| ARXD11 | FII Papel | 7,12 | 0,77 | 15,45% | 12 | R$ 0,1 bi | Baroni |
 | AZPL11 | FII Híbrido | 7,58 | 0,88 | 12,07% | 12 | R$ 0,4 bi | Baroni |
 | BBFO11 | FII Híbrido | 56,60 | 0,87 | 18,62% | 12 | R$ 0,3 bi | Baroni |
 | BBIG11 | FII Shopping | 4,96 | 0,51 | 12,90% | 12 | R$ 1,0 bi | Baroni |
@@ -310,37 +310,38 @@ MERCADO COMPLETO — FIIs
 | BCIA11 | FII Híbrido | 78,71 | 0,84 | 13,25% | 12 | R$ 0,4 bi | Baroni |
 | BCRI11 | FII Papel | 48,52 | 0,58 | 18,45% | 12 | R$ 0,5 bi | Baroni |
 | BLCA11 | FII Lajes | 86,00 | 0,72 | 11,45% | 7 | R$ 0,2 bi | - |
-| BLMG11 | FII Híbrido | 24,70 | 0,59 | 19,17% | 12 | R$ 0,2 bi | Baroni |
+| BLMG11 | FII Híbrido | 24,70 | 0,57 | 19,17% | 12 | R$ 0,2 bi | Baroni |
 | BMLC11 | FII Lajes | 100,00 | 0,91 | 9,05% | 1 | R$ 0,1 bi | - |
 | BNFS11 | FII Outros | 32,20 | 0,47 | 19,25% | 12 | R$ 0,0 bi | Baroni |
 | BPML11 | FII Shopping | 80,01 | 0,67 | 12,65% | 12 | R$ 0,9 bi | Baroni |
-| BRCO11 | FII Logístico | 103,45 | 0,90 | 10,71% | 11 | R$ 2,1 bi | - |
+| BRCO11 | FII Logístico | 103,45 | 0,91 | 10,71% | 11 | R$ 2,1 bi | - |
 | BRCR11 | FII Híbrido | 39,27 | 0,50 | 12,53% | 12 | R$ 2,1 bi | Baroni |
 | BROF11 | FII Lajes | 55,83 | 0,51 | 11,12% | 12 | R$ 1,3 bi | Baroni |
+| BSLT11 | FII Híbrido | 69,99 | 0,57 | 0,00% | 0 | R$ 0,2 bi | - |
 | BTCI11 | FII Papel | 7,44 | 0,74 | 15,52% | 0 | R$ 1,0 bi | - |
 | BTHF11 | FII Híbrido | 7,46 | 0,80 | 16,31% | 4 | R$ 1,9 bi | - |
 | BTHI11 | FII Outros | 43,49 | 0,67 | 11,44% | 1 | R$ 0,6 bi | - |
 | BTRU11 | FII Outros | 90,00 | 1,06 | 3,78% | 7 | R$ 0,8 bi | - |
-| CACR11 | FII Papel | 7,85 | n/d | n/d | 7 | R$ 0,4 bi | - |
+| CACR11 | FII Papel | 7,85 | n/d | n/d | 6 | R$ 0,4 bi | - |
 | CCME11 | FII Papel | 8,44 | 0,80 | 12,30% | 4 | R$ 0,7 bi | - |
 | CEOC11 | FII Lajes | 38,70 | 0,56 | 14,76% | 1 | R$ 0,1 bi | - |
-| CLIN11 | FII Papel | 78,00 | 0,80 | 15,38% | 0 | R$ 0,4 bi | - |
+| CLIN11 | FII Papel | 78,00 | 0,78 | 15,38% | 0 | R$ 0,4 bi | - |
 | CNES11 | FII Lajes | 1,69 | 0,26 | 2,92% | 1 | R$ 0,2 bi | - |
-| CPLG11 | FII Logístico | 10,75 | 1,02 | 16,39% | 12 | R$ 0,6 bi | Baroni |
+| CPLG11 | FII Híbrido | 10,75 | 0,96 | 15,73% | 12 | R$ 0,8 bi | Baroni |
 | CPOF11 | FII Lajes | 122,00 | 0,97 | 11,92% | 5 | R$ 0,8 bi | - |
-| CPSH11 | FII Híbrido | 9,10 | 0,79 | 17,50% | 12 | R$ 1,4 bi | Baroni |
+| CPSH11 | FII Híbrido | 9,10 | 0,81 | 15,93% | 11 | R$ 1,4 bi | - |
 | CPTS11 | FII Híbrido | 6,38 | 0,77 | 15,52% | 11 | R$ 3,0 bi | - |
 | CPUR11 | FII Híbrido | 10,22 | 1,04 | 10,02% | 10 | R$ 0,7 bi | - |
 | CXAG11 | FII Outros | 71,18 | 0,69 | 13,22% | 12 | R$ 0,2 bi | Baroni |
 | CXCE11 | FII Lajes | 39,34 | 0,62 | 14,60% | 12 | R$ 0,1 bi | Baroni |
 | CXCI11 | FII Híbrido | 60,01 | 0,83 | 15,25% | 11 | R$ 0,1 bi | - |
 | CXCO11 | FII Híbrido | 69,65 | 0,72 | 13,15% | 12 | R$ 0,4 bi | Baroni |
-| CXRI11 | FII Híbrido | 56,30 | 0,73 | 13,53% | 12 | R$ 0,1 bi | Baroni |
-| CYCR11 | FII Papel | 8,13 | 0,86 | 15,65% | 12 | R$ 0,3 bi | Baroni |
+| CXRI11 | FII Híbrido | 56,30 | 0,72 | 13,53% | 12 | R$ 0,1 bi | Baroni |
+| CYCR11 | FII Papel | 8,13 | 0,85 | 15,65% | 12 | R$ 0,3 bi | Baroni |
 | DEVA11 | FII Papel | 12,99 | 0,14 | 27,87% | 12 | R$ 1,3 bi | Baroni |
-| DVFF11 | FII Híbrido | 5,09 | 0,66 | 20,83% | 7 | R$ 0,1 bi | - |
+| DVFF11 | FII Híbrido | 5,09 | 0,67 | 20,83% | 8 | R$ 0,1 bi | - |
 | EGDB11 | FII Lajes | 1.329,95 | 0,94 | n/d | 0 | R$ 0,2 bi | - |
-| EMET11 | FII Híbrido | 9,24 | 1,01 | 13,52% | 12 | R$ 0,0 bi | Baroni |
+| EMET11 | FII Híbrido | 9,24 | 0,98 | 13,52% | 12 | R$ 0,0 bi | Baroni |
 | EQIR11 | FII Papel | 7,52 | 0,77 | 14,64% | 0 | R$ 0,1 bi | - |
 | ERPA11 | FII Híbrido | 125,33 | 0,76 | 8,96% | 12 | R$ 0,1 bi | Baroni |
 | EURO11 | FII Logístico | 293,00 | 0,74 | 8,98% | 11 | R$ 0,2 bi | - |
@@ -350,73 +351,73 @@ MERCADO COMPLETO — FIIs
 | FCFL11 | FII Híbrido | 119,83 | 0,96 | 8,51% | 1 | R$ 0,4 bi | - |
 | FIGS11 | FII Shopping | 45,78 | 0,65 | 12,63% | 11 | R$ 0,2 bi | - |
 | FIIB11 | FII Logístico | 414,26 | 0,70 | 8,80% | 12 | R$ 0,4 bi | Baroni |
-| FLCR11 | FII Papel | 89,98 | 0,96 | 14,56% | 10 | R$ 0,1 bi | - |
+| FLCR11 | FII Papel | 89,98 | 0,97 | 14,56% | 10 | R$ 0,1 bi | - |
 | FLMA11 | FII Lajes | 149,97 | 0,60 | 9,53% | 12 | R$ 0,3 bi | Baroni |
 | FVPQ11 | FII Shopping | 39,83 | 0,43 | 10,67% | 11 | R$ 0,3 bi | - |
 | FYTO11 | FII Papel | 7,13 | 0,70 | 16,82% | 0 | R$ 0,2 bi | - |
-| GAME11 | FII Híbrido | 7,79 | 0,84 | 15,34% | 11 | R$ 0,3 bi | - |
-| GARE11 | FII Híbrido | 7,83 | 0,87 | 12,72% | 11 | R$ 2,6 bi | - |
+| GAME11 | FII Híbrido | 7,79 | 0,83 | 15,34% | 11 | R$ 0,3 bi | - |
+| GARE11 | FII Híbrido | 7,83 | 0,80 | 12,72% | 11 | R$ 2,8 bi | - |
 | GCRI11 | FII Papel | 55,82 | 0,60 | 18,42% | 1 | R$ 0,1 bi | - |
-| GGRC11 | FII Híbrido | 8,02 | 0,71 | 14,96% | 8 | R$ 3,9 bi | - |
-| GLPF11 | FII Híbrido | 112,05 | 1,11 | 7,95% | 11 | R$ 0,2 bi | - |
+| GGRC11 | FII Híbrido | 8,02 | 0,73 | 14,96% | 9 | R$ 3,8 bi | - |
+| GLPF11 | FII Híbrido | 112,05 | 1,08 | 7,95% | 11 | R$ 0,2 bi | - |
 | GRUL11 | FII Logístico | 7,53 | 0,78 | 12,75% | 12 | R$ 0,2 bi | Baroni |
 | GSFI11 | FII Shopping | 11,21 | 0,88 | 2,94% | 0 | R$ 1,3 bi | - |
 | GTWR11 | FII Lajes | 75,04 | 0,74 | 14,39% | 11 | R$ 1,2 bi | - |
 | GZIT11 | FII Shopping | 30,99 | 0,36 | 15,30% | 12 | R$ 2,0 bi | Baroni |
-| HABT11 | FII Papel | 57,44 | 0,62 | 19,78% | 12 | R$ 0,8 bi | Baroni |
+| HABT11 | FII Papel | 57,44 | 0,61 | 19,78% | 12 | R$ 0,8 bi | Baroni |
 | HCRI11 | FII Outros | 272,21 | 0,83 | 11,46% | 1 | R$ 0,1 bi | - |
-| HCTR11 | FII Papel | 9,18 | n/d | 33,12% | 12 | R$ 2,2 bi | - |
+| HCTR11 | FII Papel | 9,18 | n/d | 33,12% | 12 | R$ 2,3 bi | - |
 | HFOF11 | FII Híbrido | 5,46 | 0,75 | 13,11% | 12 | R$ 1,6 bi | Baroni |
-| HGBL11 | FII Híbrido | 8,41 | 0,91 | 10,42% | 12 | R$ 0,2 bi | Baroni |
+| HGBL11 | FII Híbrido | 8,41 | 0,90 | 10,42% | 12 | R$ 0,2 bi | Baroni |
 | HGBS11 | FII Shopping | 16,74 | 0,81 | 12,01% | 12 | R$ 3,2 bi | Baroni |
-| HGCR11 | FII Papel | 83,90 | 0,86 | 13,95% | 12 | R$ 1,5 bi | Baroni |
-| HGRE11 | FII Lajes | 100,40 | 0,67 | 11,45% | 12 | R$ 1,8 bi | Baroni |
-| HGRU11 | FII Outros | 111,08 | 0,85 | 10,71% | 12 | R$ 3,2 bi | Baroni |
-| HLOG11 | FII Logístico | 8,88 | 0,74 | 10,75% | 12 | R$ 0,5 bi | Baroni |
-| HOFC11 | FII Híbrido | 30,58 | 0,50 | 0,00% | 0 | R$ 0,2 bi | - |
-| HOMS11 | FII Híbrido | 138,84 | 1,25 | 0,00% | 0 | R$ 0,1 bi | - |
-| HREC11 | FII Papel | 8,16 | 0,91 | 13,36% | 12 | R$ 0,5 bi | Baroni |
-| HSAF11 | FII Híbrido | 66,39 | n/d | 17,17% | 3 | R$ 0,6 bi | - |
+| HGCR11 | FII Papel | 83,90 | 0,85 | 13,95% | 12 | R$ 1,5 bi | Baroni |
+| HGRE11 | FII Lajes | 100,40 | 0,67 | 11,45% | 12 | R$ 2,2 bi | Baroni |
+| HGRU11 | FII Outros | 111,08 | 0,87 | 10,71% | 12 | R$ 3,2 bi | Baroni |
+| HLOG11 | FII Logístico | 8,88 | 0,75 | 10,75% | 12 | R$ 0,5 bi | Baroni |
+| HOFC11 | FII Híbrido | 30,58 | 0,53 | 0,00% | 0 | R$ 0,2 bi | - |
+| HOMS11 | FII Híbrido | 138,84 | 1,29 | 0,00% | 0 | R$ 0,1 bi | - |
+| HREC11 | FII Papel | 8,16 | 0,87 | 13,36% | 12 | R$ 0,5 bi | Baroni |
+| HSAF11 | FII Híbrido | 66,39 | n/d | 17,17% | 4 | R$ 0,6 bi | - |
 | HSLG11 | FII Logístico | 75,55 | 0,69 | 11,44% | 12 | R$ 1,4 bi | Baroni |
-| HSML11 | FII Shopping | 77,85 | 0,78 | 11,25% | 12 | R$ 2,1 bi | Baroni |
+| HSML11 | FII Shopping | 77,85 | 0,79 | 11,25% | 12 | R$ 2,1 bi | Baroni |
 | HTMX11 | FII Outros | 128,88 | 0,89 | 12,41% | 9 | R$ 0,4 bi | - |
-| IBBP11 | FII Logístico | 6,29 | 0,71 | 15,08% | 12 | R$ 1,3 bi | Baroni |
+| IBBP11 | FII Logístico | 6,29 | 0,79 | 15,08% | 12 | R$ 1,3 bi | Baroni |
 | IBCR11 | FII Papel | 34,14 | 0,39 | 21,24% | 0 | R$ 0,1 bi | - |
-| ICDI11 | FII Papel | 88,70 | 0,89 | 10,29% | 8 | R$ 0,7 bi | - |
-| ICRI11 | FII Papel | 78,82 | 0,79 | 15,80% | 12 | R$ 0,4 bi | Baroni |
+| ICDI11 | FII Papel | 88,70 | 0,89 | 10,29% | 9 | R$ 0,7 bi | - |
+| ICRI11 | FII Papel | 78,82 | 0,78 | 15,80% | 12 | R$ 0,4 bi | Baroni |
 | INLG11 | FII Logístico | 56,01 | 0,53 | 13,14% | 12 | R$ 0,5 bi | Baroni |
 | IRIM11 | FII Papel | 53,40 | 0,65 | 18,60% | 0 | R$ 2,9 bi | - |
 | ITIT11 | FII Híbrido | 56,78 | 0,79 | 13,05% | 12 | R$ 0,1 bi | Baroni |
-| ITRI11 | FII Híbrido | 64,42 | 0,78 | 15,99% | 12 | R$ 0,5 bi | Baroni |
+| ITRI11 | FII Híbrido | 64,42 | 0,77 | 15,99% | 12 | R$ 0,5 bi | Baroni |
 | JCCJ11 | FII Híbrido | 140,90 | 0,71 | 14,98% | 12 | R$ 1,0 bi | Baroni |
 | JFLL11 | FII Híbrido | 41,64 | 0,40 | 7,56% | 12 | R$ 0,2 bi | - |
-| JSAF11 | FII Híbrido | 6,19 | 0,72 | 15,51% | 12 | R$ 0,7 bi | Baroni |
-| JSCR11 | FII Híbrido | 7,19 | 0,76 | 16,09% | 12 | R$ 0,2 bi | Baroni |
+| JSAF11 | FII Híbrido | 6,19 | 0,71 | 15,51% | 12 | R$ 0,7 bi | Baroni |
+| JSCR11 | FII Híbrido | 7,19 | 0,75 | 16,09% | 12 | R$ 0,2 bi | Baroni |
 | JSRE11 | FII Híbrido | 56,68 | 0,56 | 10,34% | 12 | R$ 2,1 bi | Baroni |
-| KCRE11 | FII Papel | 7,79 | 0,82 | 14,51% | 12 | R$ 0,3 bi | Baroni |
-| KFOF11 | FII Híbrido | 72,98 | 0,88 | 13,15% | 12 | R$ 0,6 bi | Baroni |
-| KIVO11 | FII Papel | 50,66 | 0,61 | 21,28% | 12 | R$ 0,2 bi | Baroni |
-| KNCR11 | FII Papel | 101,65 | 0,99 | 13,36% | 12 | R$ 12,6 bi | Baroni |
+| KCRE11 | FII Papel | 7,79 | 0,80 | 14,51% | 12 | R$ 0,3 bi | Baroni |
+| KFOF11 | FII Híbrido | 72,98 | 0,86 | 13,15% | 12 | R$ 0,6 bi | Baroni |
+| KIVO11 | FII Papel | 50,66 | 0,60 | 21,28% | 12 | R$ 0,2 bi | Baroni |
+| KNCR11 | FII Papel | 101,65 | 0,99 | 13,36% | 12 | R$ 12,7 bi | Baroni |
 | KNHF11 | FII Híbrido | 84,70 | 0,86 | 14,17% | 12 | R$ 1,9 bi | Baroni |
-| KNHY11 | FII Papel | 89,47 | 0,90 | 13,77% | 12 | R$ 3,1 bi | Baroni |
-| KNIP11 | FII Papel | 86,78 | 0,92 | 12,08% | 12 | R$ 7,5 bi | Baroni |
-| KNSC11 | FII Papel | 7,80 | 0,89 | 14,23% | 12 | R$ 2,1 bi | Baroni |
-| KNUQ11 | FII Papel | 93,97 | 0,94 | 15,10% | 12 | R$ 2,6 bi | Baroni |
+| KNHY11 | FII Papel | 89,47 | 0,89 | 13,77% | 12 | R$ 3,1 bi | Baroni |
+| KNIP11 | FII Papel | 86,78 | 0,90 | 12,08% | 12 | R$ 7,7 bi | Baroni |
+| KNSC11 | FII Papel | 7,80 | 0,88 | 14,23% | 12 | R$ 2,2 bi | Baroni |
+| KNUQ11 | FII Papel | 93,97 | 0,93 | 15,10% | 12 | R$ 2,6 bi | Baroni |
 | KORE11 | FII Outros | 62,71 | 0,58 | 12,52% | 12 | R$ 1,0 bi | Baroni |
 | LASC11 | FII Shopping | 106,39 | 0,81 | 7,51% | 12 | R$ 0,4 bi | - |
-| LIFE11 | FII Híbrido | 5,85 | 0,62 | 24,19% | 12 | R$ 0,4 bi | Baroni |
+| LIFE11 | FII Híbrido | 5,85 | 0,63 | 24,19% | 12 | R$ 0,4 bi | Baroni |
 | LVBI11 | FII Logístico | 102,50 | 0,84 | 9,17% | 10 | R$ 2,0 bi | - |
-| MANA11 | FII Papel | 7,96 | 0,88 | 17,27% | 12 | R$ 0,3 bi | Baroni |
+| MANA11 | FII Papel | 7,96 | 0,87 | 17,27% | 12 | R$ 0,3 bi | Baroni |
 | MAXR11 | FII Híbrido | 55,18 | 0,59 | 7,61% | 8 | R$ 0,1 bi | - |
 | MCCI11 | FII Papel | 82,63 | 0,87 | 14,52% | 1 | R$ 1,6 bi | - |
-| MCLO11 | FII Logístico | 10,21 | 0,74 | 8,81% | 12 | R$ 1,7 bi | Baroni |
+| MCLO11 | FII Logístico | 10,21 | 0,73 | 8,81% | 12 | R$ 1,7 bi | Baroni |
 | MCRE11 | FII Híbrido | 6,55 | 0,68 | 17,86% | 1 | R$ 1,1 bi | - |
 | MFII11 | FII Híbrido | 25,27 | 0,26 | 33,48% | 12 | R$ 0,7 bi | Baroni |
-| NCRI11 | FII Papel | 6,55 | 0,66 | 19,39% | 0 | R$ 0,0 bi | - |
+| NCRI11 | FII Papel | 6,55 | 0,76 | 19,39% | 0 | R$ 0,0 bi | - |
 | NEWL11 | FII Logístico | 98,00 | 0,74 | 12,33% | 12 | R$ 0,4 bi | Baroni |
-| NEWU11 | FII Híbrido | 109,87 | 1,18 | 6,14% | 12 | R$ 0,1 bi | - |
+| NEWU11 | FII Híbrido | 109,87 | 1,15 | 6,14% | 12 | R$ 0,1 bi | - |
 | NSLU11 | FII Outros | 187,99 | 0,75 | 13,26% | 1 | R$ 0,3 bi | - |
-| OUJP11 | FII Papel | 53,00 | 0,53 | 27,32% | 12 | R$ 0,3 bi | Baroni |
+| OUJP11 | FII Híbrido | 53,00 | 0,55 | 27,32% | 12 | R$ 0,3 bi | Baroni |
 | PATC11 | FII Outros | 31,69 | 0,93 | 2,52% | 12 | R$ 0,1 bi | - |
 | PLAG11 | FII Outros | 60,50 | 0,91 | 12,53% | 9 | R$ 0,4 bi | - |
 | PMIS11 | FII Papel | 6,71 | 0,72 | 16,90% | 12 | R$ 0,1 bi | Baroni |
@@ -424,28 +425,28 @@ MERCADO COMPLETO — FIIs
 | PQDP11 | FII Shopping | 2.263,02 | 0,87 | 9,22% | 12 | R$ 0,7 bi | Baroni |
 | PVBI11 | FII Lajes | 58,49 | 0,56 | 8,26% | 11 | R$ 2,8 bi | - |
 | RBFM11 | FII Híbrido | 8,59 | n/d | 13,81% | 12 | R$ 0,2 bi | Baroni |
-| RBHG11 | FII Papel | 56,50 | 0,65 | 16,88% | 12 | R$ 0,2 bi | Baroni |
-| RBHY11 | FII Papel | 48,50 | 0,52 | 24,76% | 12 | R$ 0,2 bi | Baroni |
-| RBIR11 | FII Outros | 61,95 | 0,89 | 12,64% | 6 | R$ 0,1 bi | - |
+| RBHG11 | FII Papel | 56,50 | 0,64 | 16,88% | 12 | R$ 0,2 bi | Baroni |
+| RBHY11 | FII Papel | 48,50 | 0,51 | 24,76% | 12 | R$ 0,2 bi | Baroni |
+| RBIR11 | FII Outros | 61,95 | 0,89 | 12,64% | 5 | R$ 0,1 bi | - |
 | RBRD11 | FII Híbrido | 36,10 | 0,50 | 18,75% | 11 | R$ 0,1 bi | - |
-| RBRL11 | FII Híbrido | 65,60 | 0,71 | 11,89% | 10 | R$ 0,6 bi | - |
-| RBRP11 | FII Outros | 43,65 | 0,56 | 10,42% | 11 | R$ 1,0 bi | - |
+| RBRL11 | FII Híbrido | 65,60 | 0,70 | 11,89% | 10 | R$ 0,6 bi | - |
+| RBRP11 | FII Outros | 43,65 | 0,53 | 10,42% | 11 | R$ 1,0 bi | - |
 | RBRS11 | FII Outros | 44,98 | 0,47 | 4,36% | 12 | R$ 0,1 bi | - |
 | RBRX11 | FII Híbrido | 5,94 | 0,65 | 16,50% | 4 | R$ 1,3 bi | - |
 | RBRY11 | FII Papel | 70,22 | 0,71 | 17,87% | 0 | R$ 1,3 bi | - |
-| RBVA11 | FII Outros | 7,43 | 0,70 | 14,54% | 12 | R$ 1,8 bi | Baroni |
+| RBVA11 | FII Outros | 7,43 | 0,70 | 14,54% | 12 | R$ 1,7 bi | Baroni |
 | RCRB11 | FII Lajes | 129,38 | 0,68 | 10,73% | 12 | R$ 0,7 bi | Baroni |
 | RCRI11 | FII Híbrido | 92,50 | 0,97 | 14,92% | 1 | R$ 0,0 bi | - |
-| RECM11 | FII Híbrido | 5,59 | 0,64 | 21,06% | 12 | R$ 0,2 bi | Baroni |
-| RECR11 | FII Papel | 50,42 | 0,57 | 21,43% | 12 | R$ 2,3 bi | Baroni |
+| RECM11 | FII Híbrido | 5,59 | 0,65 | 21,06% | 12 | R$ 0,2 bi | Baroni |
+| RECR11 | FII Papel | 50,42 | 0,57 | 21,43% | 12 | R$ 2,4 bi | Baroni |
 | RECT11 | FII Híbrido | 30,49 | 0,34 | 17,71% | 12 | R$ 0,8 bi | Baroni |
 | RENV11 | FII Híbrido | 5,35 | 0,37 | 17,94% | 12 | R$ 0,0 bi | Baroni |
-| RINV11 | FII Híbrido | 94,56 | 0,99 | 14,38% | 2 | R$ 0,5 bi | - |
+| RINV11 | FII Híbrido | 94,56 | 0,97 | 14,38% | 1 | R$ 0,5 bi | - |
 | RNGO11 | FII Lajes | 55,87 | 0,66 | 10,45% | 12 | R$ 0,2 bi | Baroni |
 | RZAK11 | FII Papel | 63,90 | 0,72 | 18,39% | 4 | R$ 0,8 bi | - |
 | RZAT11 | FII Híbrido | 68,50 | 0,67 | 19,56% | 10 | R$ 0,4 bi | - |
 | RZLC11 | FII Híbrido | 1.007,71 | 0,97 | 14,22% | 4 | R$ 0,2 bi | - |
-| RZTR11 | FII Outros | 65,00 | 0,65 | 17,23% | 12 | R$ 1,9 bi | Baroni |
+| RZTR11 | FII Outros | 65,00 | 0,64 | 17,23% | 12 | R$ 1,9 bi | Baroni |
 | RZZR11 | FII Logístico | 128,58 | 0,70 | 11,50% | 9 | R$ 1,0 bi | - |
 | SAPI11 | FII Papel | 7,44 | 0,74 | 18,79% | 12 | R$ 0,3 bi | Baroni |
 | SEQR11 | FII Logístico | 37,00 | 0,38 | 19,06% | 12 | R$ 0,2 bi | Baroni |
@@ -453,45 +454,45 @@ MERCADO COMPLETO — FIIs
 | SHPP11 | FII Híbrido | 10,79 | 1,11 | 5,50% | 12 | R$ 0,5 bi | - |
 | SMRE11 | FII Híbrido | 57,59 | 0,56 | 21,11% | 0 | R$ 0,1 bi | - |
 | SNCI11 | FII Papel | 70,90 | 0,74 | 15,51% | 0 | R$ 0,4 bi | - |
-| SNEL11 | FII Híbrido | 6,33 | 0,78 | 17,38% | 9 | R$ 1,8 bi | - |
+| SNEL11 | FII Híbrido | 6,33 | 0,80 | 17,38% | 10 | R$ 1,8 bi | - |
 | SNME11 | FII Híbrido | 8,10 | 0,84 | 16,30% | 1 | R$ 1,5 bi | - |
 | SPTW11 | FII Lajes | 21,70 | n/d | 23,27% | 0 | R$ 0,6 bi | - |
 | SPXS11 | FII Papel | 7,16 | 0,78 | 16,45% | 0 | R$ 0,2 bi | - |
 | TEPP11 | FII Outros | 6,58 | n/d | 17,49% | 10 | R$ 0,5 bi | - |
 | TGAR11 | FII Híbrido | 28,03 | 0,26 | 29,86% | 12 | R$ 2,5 bi | Baroni |
 | TJKB11 | FII Outros | 249,00 | 0,89 | 12,65% | 8 | R$ 0,6 bi | - |
-| TMPS11 | FII Híbrido | 59,53 | 0,89 | 17,40% | 12 | R$ 0,1 bi | Baroni |
-| TOPP11 | FII Outros | 58,47 | 0,58 | 14,76% | 12 | R$ 0,5 bi | Baroni |
-| TRBL11 | FII Logístico | 41,60 | 0,54 | 22,50% | 12 | R$ 0,6 bi | Baroni |
+| TMPS11 | FII Híbrido | 59,53 | 0,88 | 17,40% | 12 | R$ 0,1 bi | Baroni |
+| TOPP11 | FII Outros | 58,47 | 0,57 | 14,76% | 11 | R$ 0,5 bi | - |
+| TRBL11 | FII Logístico | 41,60 | 0,56 | 22,50% | 12 | R$ 0,6 bi | Baroni |
 | TRNT11 | FII Lajes | 115,00 | 0,59 | n/d | 6 | R$ 0,8 bi | - |
-| TRPL11 | FII Híbrido | 1,15 | 0,93 | n/d | 0 | R$ 0,1 bi | - |
+| TRPL11 | FII Híbrido | 1,15 | 0,78 | 0,00% | 0 | R$ 0,1 bi | - |
 | TRXB11 | FII Híbrido | 198,00 | 1,85 | 14,42% | 12 | R$ 0,5 bi | - |
 | TRXF11 | FII Híbrido | 47,00 | n/d | 25,11% | 0 | R$ 0,2 bi | - |
-| TRXY11 | FII Híbrido | 6,38 | 0,74 | 21,32% | 12 | R$ 0,3 bi | Baroni |
+| TRXY11 | FII Híbrido | 6,38 | 0,75 | 21,32% | 12 | R$ 0,3 bi | Baroni |
 | URPR11 | FII Papel | 14,00 | 0,16 | 27,07% | 12 | R$ 1,0 bi | Baroni |
 | VCRI11 | FII Papel | 6,58 | 0,69 | 16,79% | 12 | R$ 0,2 bi | Baroni |
-| VCRR11 | FII Logístico | 50,11 | 0,49 | 4,96% | 12 | R$ 0,2 bi | - |
-| VGHF11 | FII Híbrido | 3,70 | 0,47 | 20,95% | 12 | R$ 1,3 bi | Baroni |
+| VCRR11 | FII Logístico | 50,11 | 0,49 | 4,99% | 12 | R$ 0,2 bi | - |
+| VGHF11 | FII Híbrido | 3,70 | 0,46 | 20,95% | 12 | R$ 1,3 bi | Baroni |
 | VGIP11 | FII Papel | 60,00 | 0,65 | 17,11% | 0 | R$ 1,1 bi | - |
 | VGIR11 | FII Papel | 7,59 | 0,78 | 19,35% | 0 | R$ 1,4 bi | - |
-| VGRI11 | FII Outros | 4,10 | 0,49 | 25,24% | 12 | R$ 0,3 bi | Baroni |
+| VGRI11 | FII Outros | 4,10 | 0,50 | 25,24% | 12 | R$ 0,3 bi | Baroni |
 | VILG11 | FII Logístico | 89,80 | 0,83 | 10,85% | 12 | R$ 1,6 bi | Baroni |
 | VINO11 | FII Lajes | 3,76 | 0,38 | 13,64% | 12 | R$ 0,8 bi | Baroni |
-| VISC11 | FII Shopping | 98,65 | 0,84 | 10,19% | 12 | R$ 3,4 bi | Baroni |
-| VIUR11 | FII Outros | 2,35 | n/d | 12,58% | 3 | R$ 0,1 bi | - |
+| VISC11 | FII Shopping | 98,65 | 0,85 | 10,19% | 12 | R$ 3,4 bi | Baroni |
+| VIUR11 | FII Outros | 2,35 | n/d | 12,58% | 2 | R$ 0,1 bi | - |
 | VPPR11 | FII Lajes | 28,12 | 0,90 | 0,00% | 0 | R$ 0,5 bi | - |
-| VRTA11 | FII Papel | 61,69 | 0,74 | 16,53% | 12 | R$ 1,3 bi | Baroni |
-| VRTM11 | FII Híbrido | 4,71 | 0,52 | 22,72% | 12 | R$ 0,4 bi | Baroni |
+| VRTA11 | FII Papel | 61,69 | 0,73 | 16,53% | 12 | R$ 1,3 bi | Baroni |
+| VRTM11 | FII Híbrido | 4,71 | 0,51 | 22,72% | 12 | R$ 0,4 bi | Baroni |
 | VSHO11 | FII Shopping | 72,78 | 0,60 | 15,16% | 10 | R$ 0,3 bi | - |
 | VSLH11 | FII Papel | 1,23 | 0,11 | 24,63% | 12 | R$ 0,3 bi | Baroni |
 | VTOT11 | FII Híbrido | 54,50 | 0,68 | 4,68% | 4 | R$ 0,0 bi | - |
 | VVCO11 | FII Híbrido | 10,94 | 0,90 | 2,86% | 4 | R$ 0,1 bi | - |
 | VVCR11 | FII Papel | 7,31 | 0,71 | 15,43% | 0 | R$ 0,2 bi | - |
 | VVRI11 | FII Híbrido | 6,73 | n/d | 27,18% | 9 | R$ 0,3 bi | - |
-| WHGR11 | FII Papel | 7,69 | 0,86 | 15,60% | 12 | R$ 0,3 bi | Baroni |
+| WHGR11 | FII Papel | 7,69 | 0,85 | 15,60% | 12 | R$ 0,3 bi | Baroni |
 | WTSP11 | FII Híbrido | 60,00 | 0,63 | 9,67% | 0 | R$ 0,1 bi | - |
-| XPCI11 | FII Papel | 73,15 | 0,83 | 14,44% | 12 | R$ 0,8 bi | Baroni |
-| XPML11 | FII Shopping | 84,90 | 0,81 | 11,78% | 10 | R$ 7,1 bi | - |
+| XPCI11 | FII Papel | 73,15 | 0,82 | 14,44% | 12 | R$ 0,8 bi | Baroni |
+| XPML11 | FII Shopping | 84,90 | 0,81 | 11,78% | 9 | R$ 7,1 bi | - |
 | XPSF11 | FII Híbrido | 5,78 | 0,80 | 14,53% | 12 | R$ 0,3 bi | Baroni |
 | ZAGH11 | FII Híbrido | 5,89 | n/d | 10,51% | 0 | R$ 0,0 bi | - |
 | ZAVI11 | FII Híbrido | 8,60 | n/d | 16,16% | 12 | R$ 0,2 bi | Baroni |
@@ -539,6 +540,7 @@ ALERTAS AUTOMÁTICOS — UNIVERSO ATLAS (regras numéricas, não são recomenda�
 - GMAT3: Lucro operacional cobre só 1,4 vez(es) as despesas financeiras.
 - FRAS3: Lucro operacional cobre só 1,1 vez(es) as despesas financeiras; Diluição: o número de ações cresce 5,0% ao ano (a fatia de cada sócio diminui).
 - TUPY3: Prejuízo nos últimos 12 meses; Endividamento elevado (Dív.Líq/EBITDA 10,1); Lucro operacional cobre só -0,5 vez(es) as despesas financeiras.
+- BTLG11: Distribuiu rendimento em 11 de 12 meses.
 
 PENDÊNCIAS
 
