@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T16:46:10",
+ "gerado_em": "2026-12-22T21:04:58",
  "itens": [
   {
    "fonte": "Cotações (B3)",
@@ -127,5 +127,5 @@
   "ZAVI11:vp_var_12m=-89.73"
  ],
  "problemas": [],
- "aviso_macro": null
+ "aviso_macro": "Uma fonte oficial (Banco Central ou Tesouro) não respondeu nesta coleta; ipca_mes repetem a coleta de 22/12/2026."
 }
