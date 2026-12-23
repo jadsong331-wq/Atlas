@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T06:37:03",
+ "gerado_em": "2026-12-23T16:39:04",
  "itens": [
   {
    "fonte": "Cotações (B3)",
@@ -35,8 +35,8 @@
   },
   {
    "fonte": "Tesouro IPCA+ (Tesouro Transparente)",
-   "referencia": "21/12/2026",
-   "dias": 2,
+   "referencia": "22/12/2026",
+   "dias": 1,
    "limite_dias": 10,
    "situacao": "em dia",
    "essencial": false
@@ -127,5 +127,5 @@
   "ZAVI11:vp_var_12m=-89.73"
  ],
  "problemas": [],
- "aviso_macro": "Uma fonte oficial (Banco Central ou Tesouro) não respondeu nesta coleta; juro_real_tesouro repetem a coleta de 22/12/2026."
+ "aviso_macro": null
 }
