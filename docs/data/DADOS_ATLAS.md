@@ -1,6 +1,6 @@
 DADOS ATLAS — BASE QUANTITATIVA (FONTES OFICIAIS)
 
-GERADO EM: 24/12/2026 | PREGÃO: 23/12/2026 | BALANÇOS COLETADOS EM: 22/12/2026
+GERADO EM: 25/12/2026 | PREGÃO: 23/12/2026 | BALANÇOS COLETADOS EM: 22/12/2026
 Gerado automaticamente pelo coletor ATLAS, sem IA e sem estimativas. "n/d" = não disponível na fonte.
 
 FONTES: B3 (COTAHIST), CVM Dados Abertos (DFP, ITR, FCA, informe mensal de FII), Banco Central (SGS, Focus).
@@ -12,7 +12,7 @@ P/L lucro médio 5a = valor de mercado ÷ lucro médio dos 5 últimos anos (Grah
 
 MACRO
 
-- Meta Selic (% a.a.): 13,75 (24/12/2026)
+- Meta Selic (% a.a.): 13,75 (25/12/2026)
 - IPCA acumulado 12 meses (%): 4,82 (01/11/2026)
 - IPCA do mês (%): 0,36 (01/11/2026)
 - Dólar comercial venda (R$): 5,6779 (24/12/2026)
