@@ -1,6 +1,6 @@
 DADOS ATLAS — BASE QUANTITATIVA (FONTES OFICIAIS)
 
-GERADO EM: 25/12/2026 | PREGÃO: 23/12/2026 | BALANÇOS COLETADOS EM: 22/12/2026
+GERADO EM: 26/12/2026 | PREGÃO: 23/12/2026 | BALANÇOS COLETADOS EM: 22/12/2026
 Gerado automaticamente pelo coletor ATLAS, sem IA e sem estimativas. "n/d" = não disponível na fonte.
 
 FONTES: B3 (COTAHIST), CVM Dados Abertos (DFP, ITR, FCA, informe mensal de FII), Banco Central (SGS, Focus).
@@ -12,7 +12,7 @@ P/L lucro médio 5a = valor de mercado ÷ lucro médio dos 5 últimos anos (Grah
 
 MACRO
 
-- Meta Selic (% a.a.): 13,75 (25/12/2026)
+- Meta Selic (% a.a.): 13,75 (26/12/2026)
 - IPCA acumulado 12 meses (%): 4,82 (01/11/2026)
 - IPCA do mês (%): 0,36 (01/11/2026)
 - Dólar comercial venda (R$): 5,6779 (24/12/2026)
@@ -85,7 +85,7 @@ MERCADO COMPLETO — AÇÕES (seleção automática por liquidez; perfis sugerid
 | ALOS3 | Consumo e varejo | 27,25 | 12,39 | 1,07 | 12,86% | 159,36% | 8,65% | -1,21 | 37,61% | Graham, Lynch |
 | ALPA4 | Consumo e varejo | 9,79 | 8,72 | 1,61 | 0,00% | 0,00% | 18,49% | 0,36 | 32,33% | - |
 | ALPK3 | Transporte e logística | 3,85 | 33,42 | 2,20 | 0,20% | 6,65% | 6,59% | n/d | n/d | - |
-| ALUP11 | Energia e saneamento | 32,64 | 10,92 | 1,16 | 3,03% | 31,66% | 10,66% | 3,06 | 5,23% | Graham, Dalio |
+| ALUP11 | Energia e saneamento | 32,64 | 10,92 | 1,16 | 2,02% | 21,11% | 10,66% | 3,06 | 5,23% | Graham, Dalio |
 | AMER3 | Consumo e varejo | 3,48 | prejuízo | 0,18 | 0,00% | n/d | -26,26% | 3,81 | n/d | - |
 | AMOB3 | Transporte e logística | 9,10 | 15,69 | 0,19 | 0,00% | 0,00% | 1,21% | 4,92 | n/d | - |
 | ANIM3 | Consumo e varejo | 2,81 | 4,80 | 0,40 | 2,77% | 13,29% | 8,26% | 2,63 | n/d | - |
@@ -113,7 +113,7 @@ MERCADO COMPLETO — AÇÕES (seleção automática por liquidez; perfis sugerid
 | BRAP4 | Commodities | 14,96 | 18,56 | 0,70 | 5,64% | 103,68% | 3,76% | n/d | -17,91% | Dalio |
 | BRAV3 | Commodities | 10,75 | prejuízo | 0,41 | 1,15% | n/d | -1,83% | 1,83 | n/d | Dalio |
 | BRBI11 | Bancos e financeiro | 9,11 | n/d | n/d | 5,27% | 35,78% | 16,95% | n/d | 14,56% | - |
-| BRSR6 | Bancos e financeiro | 12,09 | 4,14 | 0,49 | 11,10% | 39,10% | 11,96% | banco | n/d | Barsi |
+| BRSR6 | Bancos e financeiro | 12,09 | 4,14 | 0,49 | 7,46% | 26,13% | 11,96% | banco | n/d | Barsi |
 | BRST3 | Tecnologia e telecom | 2,41 | 16,37 | 0,65 | 0,00% | 0,00% | 3,97% | 2,19 | -51,34% | - |
 | BSLI3 | Bancos e financeiro | n/d | n/d | n/d | n/d | n/d | n/d | banco | n/d | - |
 | CAMB3 | Consumo e varejo | 6,26 | prejuízo | 0,82 | 14,09% | n/d | -3,34% | -0,88 | n/d | - |
@@ -167,11 +167,11 @@ MERCADO COMPLETO — AÇÕES (seleção automática por liquidez; perfis sugerid
 | GFSA3 | Construção e imóveis | 0,19 | prejuízo | n/d | 0,00% | n/d | -39,87% | n/d | n/d | - |
 | GGPS3 | Outros | 10,85 | 8,86 | 1,76 | 0,00% | 0,00% | 19,85% | 0,90 | 19,33% | Graham, Lynch, Bartunek |
 | GOAU4 | Commodities | 11,16 | 14,55 | 0,72 | 3,58% | 54,65% | 4,92% | 0,78 | -11,40% | Graham, Dalio |
-| GRND3 | Consumo e varejo | 3,53 | 5,66 | 0,97 | 38,67% | 218,87% | 17,10% | -0,29 | 9,74% | Graham, Buffett |
+| GRND3 | Consumo e varejo | 3,53 | 5,66 | 0,97 | 7,90% | 44,71% | 17,10% | -0,29 | 9,74% | Graham, Buffett |
 | HBOR3 | Construção e imóveis | 1,13 | 29,53 | 0,10 | 11,79% | 348,06% | 0,35% | 11,43 | -15,74% | - |
 | HBRE3 | Construção e imóveis | 1,42 | 3,89 | 0,08 | n/d | 319,24% | 2,14% | 4,37 | n/d | Graham |
 | HBSA3 | Transporte e logística | 3,47 | prejuízo | 2,17 | 0,00% | n/d | 0,00% | 2,67 | n/d | - |
-| HYPE3 | Saúde | 22,34 | 8,68 | 1,06 | 4,84% | 42,03% | 12,27% | 1,95 | -1,59% | Graham |
+| HYPE3 | Saúde | 22,34 | 8,68 | 1,06 | 3,53% | 30,66% | 12,27% | 1,95 | -1,59% | Graham |
 | IFCM3 | Consumo e varejo | 0,72 | prejuízo | 0,15 | 0,00% | n/d | 0,00% | n/d | n/d | - |
 | IGTI11 | Consumo e varejo | 22,94 | 4,04 | 0,72 | 2,94% | 20,98% | 17,75% | 1,06 | 50,08% | Graham, Buffett, Lynch, Bartunek |
 | INEP3 | Indústria | 0,79 | prejuízo | n/d | 0,00% | n/d | n/d | n/d | n/d | - |
@@ -226,7 +226,7 @@ MERCADO COMPLETO — AÇÕES (seleção automática por liquidez; perfis sugerid
 | POMO4 | Indústria | 3,11 | 3,55 | 0,89 | 6,91% | 25,02% | 24,98% | 1,34 | 63,76% | Barsi, Graham, Buffett, Lynch, Bartunek |
 | POSI3 | Tecnologia e telecom | 3,33 | 24,03 | 0,30 | 5,39% | 129,61% | 1,23% | 2,11 | -46,16% | - |
 | PRNR3 | Construção e imóveis | 10,67 | 12,51 | 1,26 | 0,00% | 0,00% | 10,11% | 1,98 | n/d | - |
-| PSSA3 | Bancos e financeiro | 40,32 | 6,93 | 1,53 | 8,76% | 60,66% | 22,09% | -4,89 | 14,90% | Barsi, Graham, Bartunek |
+| PSSA3 | Bancos e financeiro | 40,32 | 6,93 | 1,53 | 7,42% | 51,42% | 22,09% | -4,89 | 14,90% | Barsi, Graham, Bartunek |
 | PTBL3 | Construção e imóveis | 1,17 | prejuízo | n/d | 0,00% | n/d | n/d | 4,56 | n/d | - |
 | QUAL3 | Bancos e financeiro | 1,68 | prejuízo | 0,36 | 0,53% | n/d | -1,91% | 1,44 | -51,37% | - |
 | RADL3 | Consumo e varejo | 16,03 | 21,62 | 3,71 | 2,42% | 52,30% | 17,17% | 0,56 | 21,77% | Lynch, Bartunek |
@@ -246,7 +246,7 @@ MERCADO COMPLETO — AÇÕES (seleção automática por liquidez; perfis sugerid
 | SCAR3 | Outros | 10,18 | prejuízo | 0,62 | 0,00% | n/d | -2,84% | 0,39 | -5,92% | - |
 | SEER3 | Consumo e varejo | 11,89 | 19,30 | 1,01 | 7,43% | 143,37% | 5,23% | 0,47 | n/d | - |
 | SEQL3 | Transporte e logística | 4,91 | prejuízo | n/d | 0,00% | n/d | n/d | 12,28 | n/d | - |
-| SHUL4 | Commodities | 3,95 | 5,75 | 0,88 | 15,98% | 88,29% | 15,34% | -0,56 | 15,30% | Barsi, Graham, Buffett, Lynch, Bartunek, Dalio |
+| SHUL4 | Commodities | 3,95 | 5,75 | 0,88 | 8,59% | 64,00% | 15,34% | -0,56 | 15,30% | Barsi, Graham, Buffett, Lynch, Bartunek, Dalio |
 | SIMH3 | Transporte e logística | 5,69 | 33,53 | 0,56 | 3,01% | 100,94% | 1,68% | 3,18 | -32,23% | - |
 | SLCE3 | Agronegócio | 17,10 | 14,22 | 1,52 | 0,00% | 0,00% | 10,70% | 2,57 | 2,60% | Graham, Dalio |
 | SMFT3 | Consumo e varejo | 19,87 | 16,12 | 2,00 | 5,47% | 88,11% | 12,39% | 1,17 | n/d | - |
@@ -263,7 +263,7 @@ MERCADO COMPLETO — AÇÕES (seleção automática por liquidez; perfis sugerid
 | TGMA3 | Transporte e logística | 30,97 | 42,38 | 1,97 | 7,14% | 302,41% | 4,65% | 0,01 | n/d | - |
 | TIMS3 | Tecnologia e telecom | 21,83 | 18,68 | 2,06 | 2,51% | 46,84% | 11,00% | -0,31 | n/d | - |
 | TPIS3 | Transporte e logística | 16,30 | prejuízo | n/d | 3,37% | n/d | n/d | n/d | n/d | - |
-| TRIS3 | Construção e imóveis | 4,70 | 6,00 | 0,70 | 9,11% | 54,63% | 11,66% | 1,41 | 3,68% | Barsi, Graham |
+| TRIS3 | Construção e imóveis | 4,70 | 6,00 | 0,70 | 0,00% | 0,00% | 11,66% | 1,41 | 3,68% | Graham |
 | TTEN3 | Agronegócio | 11,46 | 9,72 | 1,10 | 1,59% | 15,45% | 11,32% | 3,13 | 27,06% | Graham, Lynch, Dalio |
 | UCAS3 | Construção e imóveis | 0,91 | prejuízo | 0,36 | 0,00% | n/d | -6,94% | n/d | n/d | - |
 | UGPA3 | Commodities | 31,72 | 6,42 | 1,78 | 6,31% | 40,47% | 27,74% | 1,15 | 22,39% | Barsi, Graham, Lynch, Bartunek, Dalio |
@@ -281,9 +281,9 @@ MERCADO COMPLETO — AÇÕES (seleção automática por liquidez; perfis sugerid
 | VVEO3 | Consumo e varejo | 0,50 | 8,66 | 0,07 | 0,00% | 0,00% | 0,78% | 2,78 | -31,59% | - |
 | WEST3 | Consumo e varejo | 3,36 | prejuízo | 0,26 | 0,00% | n/d | -10,32% | n/d | n/d | - |
 | WHRL4 | Indústria | 2,67 | 29,10 | 1,87 | 1,59% | 47,94% | 6,43% | 1,15 | -8,84% | - |
-| WIZC3 | Bancos e financeiro | 5,59 | 4,53 | 1,12 | 11,25% | 51,00% | 24,79% | -0,12 | 0,64% | Barsi, Graham, Buffett, Bartunek |
-| WLMM4 | Indústria | 16,12 | 6,77 | 0,70 | 13,95% | 90,56% | 10,37% | 2,32 | 9,71% | Barsi, Graham |
-| YDUQ3 | Consumo e varejo | 9,96 | 19,06 | 0,83 | 13,21% | 251,73% | 4,38% | 2,42 | 13,07% | - |
+| WIZC3 | Bancos e financeiro | 5,59 | 4,53 | 1,12 | 5,59% | 25,36% | 24,79% | -0,12 | 0,64% | Graham, Buffett, Bartunek |
+| WLMM4 | Indústria | 16,12 | 6,77 | 0,70 | 7,55% | 49,03% | 10,37% | 2,32 | 9,71% | Barsi, Graham |
+| YDUQ3 | Consumo e varejo | 9,96 | 19,06 | 0,83 | 7,49% | 142,80% | 4,38% | 2,42 | 13,07% | - |
 
 MERCADO COMPLETO — FIIs
 

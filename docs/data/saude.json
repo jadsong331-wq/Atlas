@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-12-25T20:55:22",
+ "gerado_em": "2026-12-26T06:37:25",
  "itens": [
   {
    "fonte": "Cotações (B3)",
    "referencia": "2026-12-23",
-   "dias": 2,
+   "dias": 3,
    "limite_dias": 5,
    "situacao": "em dia",
    "essencial": true
@@ -12,14 +12,14 @@
   {
    "fonte": "Balanços (CVM, DFP e ITR)",
    "referencia": "2026-12-22",
-   "dias": 3,
+   "dias": 4,
    "limite_dias": 10,
    "situacao": "em dia",
    "essencial": true
   },
   {
    "fonte": "Selic (Banco Central)",
-   "referencia": "25/12/2026",
+   "referencia": "26/12/2026",
    "dias": 0,
    "limite_dias": 10,
    "situacao": "em dia",
@@ -28,7 +28,7 @@
   {
    "fonte": "IPCA (Banco Central)",
    "referencia": "01/11/2026",
-   "dias": 54,
+   "dias": 55,
    "limite_dias": 75,
    "situacao": "em dia",
    "essencial": false
@@ -36,7 +36,7 @@
   {
    "fonte": "Tesouro IPCA+ (Tesouro Transparente)",
    "referencia": "23/12/2026",
-   "dias": 2,
+   "dias": 3,
    "limite_dias": 10,
    "situacao": "em dia",
    "essencial": false
@@ -44,7 +44,7 @@
   {
    "fonte": "Boletim Focus (Banco Central)",
    "referencia": "2026-12-18",
-   "dias": 7,
+   "dias": 8,
    "limite_dias": 14,
    "situacao": "em dia",
    "essencial": false
@@ -52,7 +52,7 @@
   {
    "fonte": "Informe mensal de FIIs (CVM)",
    "referencia": "2026-11-01",
-   "dias": 54,
+   "dias": 55,
    "limite_dias": 75,
    "situacao": "em dia",
    "essencial": true
@@ -60,7 +60,7 @@
   {
    "fonte": "Proventos (B3)",
    "referencia": "2026-12-22",
-   "dias": 3,
+   "dias": 4,
    "limite_dias": 10,
    "situacao": "em dia",
    "essencial": false
@@ -68,14 +68,14 @@
   {
    "fonte": "Bancos (IF.data, Banco Central)",
    "referencia": "2026-09",
-   "dias": 115,
+   "dias": 116,
    "limite_dias": 200,
    "situacao": "em dia",
    "essencial": false
   },
   {
    "fonte": "Ofertas públicas (CVM)",
-   "referencia": "2026-12-25",
+   "referencia": "2026-12-26",
    "dias": 0,
    "limite_dias": 5,
    "situacao": "em dia",
@@ -127,5 +127,5 @@
   "ZAVI11:vp_var_12m=-89.73"
  ],
  "problemas": [],
- "aviso_macro": "Uma fonte oficial (Banco Central ou Tesouro) não respondeu nesta coleta; ipca_12m, juro_real repetem a coleta de 25/12/2026."
+ "aviso_macro": null
 }
