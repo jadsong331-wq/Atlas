@@ -1,6 +1,6 @@
 DADOS ATLAS — BASE QUANTITATIVA (FONTES OFICIAIS)
 
-GERADO EM: 26/12/2026 | PREGÃO: 23/12/2026 | BALANÇOS COLETADOS EM: 22/12/2026
+GERADO EM: 28/12/2026 | PREGÃO: 23/12/2026 | BALANÇOS COLETADOS EM: 22/12/2026
 Gerado automaticamente pelo coletor ATLAS, sem IA e sem estimativas. "n/d" = não disponível na fonte.
 
 FONTES: B3 (COTAHIST), CVM Dados Abertos (DFP, ITR, FCA, informe mensal de FII), Banco Central (SGS, Focus).
@@ -12,20 +12,20 @@ P/L lucro médio 5a = valor de mercado ÷ lucro médio dos 5 últimos anos (Grah
 
 MACRO
 
-- Meta Selic (% a.a.): 13,75 (26/12/2026)
+- Meta Selic (% a.a.): 13,75 (28/12/2026)
 - IPCA acumulado 12 meses (%): 4,82 (01/11/2026)
 - IPCA do mês (%): 0,36 (01/11/2026)
-- Dólar comercial venda (R$): 5,6779 (24/12/2026)
+- Dólar comercial venda (R$): 5,6691 (28/12/2026)
 - Tendência recente da Selic: queda
 - Juro real aproximado (Selic vs IPCA 12m): 8,52%
 
-Boletim Focus de 18/12/2026 (medianas):
+Boletim Focus de 24/12/2026 (medianas):
 | Indicador | 2026 | 2027 |
 | --- | --- | --- |
-| IPCA | 5,20% | 5,38% |
+| IPCA | 5,21% | 5,38% |
 | Selic fim de ano | n/d | 12,75% |
-| PIB | 1,69% | 0,60% |
-| Câmbio | 5,68 | 5,55 |
+| PIB | 1,67% | 0,60% |
+| Câmbio | 5,67 | 5,55 |
 
 UNIVERSO: 31 ativos da lista curada (Universo ATLAS) + 414 do mercado com volume médio diário acima de R$ 20.000 (ações) e R$ 20.000 (FIIs) nos últimos 63 pregões.
 
@@ -493,7 +493,7 @@ MERCADO COMPLETO — FIIs
 | WHGR11 | FII Papel | 8,03 | 0,88 | 14,94% | 12 | R$ 0,3 bi | Baroni |
 | WTSP11 | FII Híbrido | 60,00 | 0,63 | 11,00% | 0 | R$ 0,1 bi | - |
 | XPCI11 | FII Papel | 74,80 | 0,84 | 14,12% | 12 | R$ 0,8 bi | Baroni |
-| XPML11 | FII Shopping | 91,03 | 0,87 | 11,86% | 9 | R$ 7,1 bi | - |
+| XPML11 | FII Shopping | 91,03 | 0,86 | 11,86% | 10 | R$ 7,1 bi | - |
 | XPSF11 | FII Híbrido | 5,86 | 0,81 | 14,33% | 12 | R$ 0,3 bi | Baroni |
 | ZAGH11 | FII Híbrido | 6,47 | n/d | 9,57% | 0 | R$ 0,0 bi | - |
 | ZAVI11 | FII Híbrido | 8,59 | n/d | 16,18% | 12 | R$ 0,2 bi | Baroni |

@@ -3,7 +3,7 @@
   "selic": {
    "nome": "Meta Selic (% a.a.)",
    "valor": 13.75,
-   "data": "26/12/2026",
+   "data": "28/12/2026",
    "serie_sgs": 432
   },
   "ipca_12m": {
@@ -20,29 +20,29 @@
   },
   "dolar": {
    "nome": "Dólar comercial venda (R$)",
-   "valor": 5.6779,
-   "data": "24/12/2026",
+   "valor": 5.6691,
+   "data": "28/12/2026",
    "serie_sgs": 1
   }
  },
  "focus": {
   "ipca": {
-   "2026": 5.2028,
-   "2027": 5.3765
+   "2026": 5.2133,
+   "2027": 5.3818
   },
   "selic": {
    "2027": 12.75
   },
   "pib": {
-   "2026": 1.6949,
+   "2026": 1.6725,
    "2027": 0.6
   },
   "cambio": {
-   "2026": 5.68,
+   "2026": 5.675,
    "2027": 5.55
   }
  },
- "focus_data": "2026-12-18",
+ "focus_data": "2026-12-24",
  "selic_tendencia": "queda",
  "selic_anterior": {
   "valor": 14.0,
@@ -55,5 +55,5 @@
   "data": "23/12/2026",
   "fonte": "Tesouro Transparente - taxas dos títulos ofertados pelo Tesouro Direto"
  },
- "_coletado_em": "2026-12-26T19:44:58"
+ "_coletado_em": "2026-12-28T20:01:23"
 }
