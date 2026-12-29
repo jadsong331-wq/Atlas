@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T00:36:19",
+ "gerado_em": "2026-12-29T07:39:42",
  "itens": [
   {
    "fonte": "Cotações (B3)",
@@ -127,5 +127,5 @@
   "ZAVI11:vp_var_12m=-89.73"
  ],
  "problemas": [],
- "aviso_macro": "Uma fonte oficial (Banco Central ou Tesouro) não respondeu nesta coleta; dolar repetem a coleta de 28/12/2026."
+ "aviso_macro": null
 }
