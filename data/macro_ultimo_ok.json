@@ -20,8 +20,8 @@
   },
   "dolar": {
    "nome": "Dólar comercial venda (R$)",
-   "valor": 5.6797,
-   "data": "29/12/2026",
+   "valor": 5.6768,
+   "data": "30/12/2026",
    "serie_sgs": 1
   }
  },
@@ -50,10 +50,10 @@
  },
  "juro_real": 8.519366533104368,
  "juro_real_tesouro": {
-  "valor": 7.21,
+  "valor": 7.25,
   "titulo": "Tesouro IPCA+ 2050",
-  "data": "28/12/2026",
+  "data": "29/12/2026",
   "fonte": "Tesouro Transparente - taxas dos títulos ofertados pelo Tesouro Direto"
  },
- "_coletado_em": "2026-12-30T07:13:29"
+ "_coletado_em": "2026-12-30T17:00:04"
 }
