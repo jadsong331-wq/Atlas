@@ -1,113 +1,112 @@
-[2027-01-01 07:36:46] === Início da coleta ATLAS ===
-[2027-01-01 07:36:47] FALHA https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_D01012027.ZIP -> HTTP Error 404: Not Found
-[2027-01-01 07:36:48] FALHA https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_D31122026.ZIP -> HTTP Error 404: Not Found
-[2027-01-01 07:36:50] OK https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_D30122026.ZIP (0.3 MB)
-[2027-01-01 07:36:50] B3: 1396 cotações do pregão de 2026-12-30
-[2027-01-01 07:36:50] Universo: usando seleção de 3 dia(s) (212 ações e 220 FIIs além da lista curada)
-[2027-01-01 07:36:50] Sem negócio no último pregão (usado o último preço até 30 dias): ['CPOF11', 'CTKA4', 'EGDB11', 'GFDL11', 'GLPF11', 'GSRF11', 'HOMS11', 'LVBI11', 'MIDW11', 'OUJP11', 'RZLC11', 'SEQR11', 'VCRR11', 'WEST3']
-[2027-01-01 07:36:50] Fundamentos: usando cache de 3 dia(s)
-[2027-01-01 07:36:50] OK https://dados.cvm.gov.br/dados/OFERTA/DISTRIB/DADOS/oferta_distribuicao.zip (6.0 MB)
-[2027-01-01 07:36:51] Ofertas CVM: 15847 do rito automático e 48944 das demais lidas; na lista: 440 ({('FII', 'aberta'): 149, ('FIAGRO', 'aberta'): 75, ('FI-Infra', 'aberta'): 3, ('FIAGRO', 'encerrada'): 48, ('Debênture', 'encerrada'): 1, ('FII', 'encerrada'): 156, ('CRI', 'encerrada'): 1, ('FI-Infra', 'encerrada'): 7})
-[2027-01-01 07:36:51] OK https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip (1.5 MB)
-[2027-01-01 07:36:53] FALHA https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2027.zip -> HTTP Error 404: Not Found
-[2027-01-01 07:36:53] FII: 433 de 225 fundos com informe mensal (10 ligados pelo emissor do ISIN: ['ARXD11', 'BTCI11', 'EMET11', 'FATN11', 'GSRF11', 'JCCJ11', 'MCLO11', 'RZLC11', 'SMRE11', 'TRPL11'])
-[2027-01-01 07:36:53] FII sem informe mensal (fora do cadastro de FII da CVM ou ISIN diferente): ['AFHF11', 'FIIP11', 'INHF11', 'PCIP11', 'PMLL11', 'PSEC11', 'RBIC11', 'TRUE11', 'TVRI11', 'VVCO11', 'VVMR11', 'XLPR11']
-[2027-01-01 07:36:54] FII informe trimestral: 116 de 213 fundos; 114 com vacância por imóvel
-[2027-01-01 07:36:54] OK https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?formato=json (0.0 MB)
-[2027-01-01 07:36:55] OK https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?formato=json (0.0 MB)
-[2027-01-01 07:36:56] OK https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/1?formato=json (0.0 MB)
-[2027-01-01 07:36:56] OK https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/1?formato=json (0.0 MB)
-[2027-01-01 07:36:57] OK https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=27/11/2025&dataFinal=01/01/2027 (0.0 MB)
-[2027-01-01 07:36:58] OK https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?%24top=60&%24filter=Indicador%20eq%20%27IPCA%27%20and%20baseCalculo%20eq%200&%24orderby=Data%20desc&%24format=json&%24select=Indicador%2CData%2CDataReferencia%2CMediana (0.0 MB)
-[2027-01-01 07:36:59] OK https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?%24top=60&%24filter=Indicador%20eq%20%27Selic%27%20and%20baseCalculo%20eq%200&%24orderby=Data%20desc&%24format=json&%24select=Indicador%2CData%2CDataReferencia%2CMediana (0.0 MB)
-[2027-01-01 07:37:00] OK https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?%24top=60&%24filter=Indicador%20eq%20%27PIB%20Total%27%20and%20baseCalculo%20eq%200&%24orderby=Data%20desc&%24format=json&%24select=Indicador%2CData%2CDataReferencia%2CMediana (0.0 MB)
-[2027-01-01 07:37:00] OK https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?%24top=60&%24filter=Indicador%20eq%20%27C%C3%A2mbio%27%20and%20baseCalculo%20eq%200&%24orderby=Data%20desc&%24format=json&%24select=Indicador%2CData%2CDataReferencia%2CMediana (0.0 MB)
-[2027-01-01 07:37:00] Macro coletado
-[2027-01-01 07:37:25] OK https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/precotaxatesourodireto.csv (14.8 MB)
-[2027-01-01 07:37:26] Tesouro: Tesouro IPCA+ 2050 paga IPCA + 7.16% (base 2026-12-30)
-[2027-01-01 07:37:26] FIAGRO 202611: arquivo inf_mensal_fiagro_202611.csv colunas ['CNPJ_Classe', 'Nome_Classe', 'Data_Referencia', 'Data_Entrega', 'Versao', 'Classe_Unica', 'CNPJ_Administrador', 'Nome_Administrador', 'Data_Registro', 'Publico_Alvo', 'Codigo_ISIN', 'Cotistas_Vinculo_Familiar', 'Regra_Anexo', 'Classificacao_Autorregulada', 'Prazo_Duracao', 'Encerramento_Exercicio_Social', 'Mercado_Negociacao', 'Entidade_Administradora', 'Email_Administrador', 'Servico_Atendimento_Cotista', 'Site', 'Nome_Gestor', 'CNPJ_Gestor', 'Numero_Cotistas', 'Numero_Cotistas_Pessoa_Natural', 'Numero_Cotistas_Pessoa_Juridica_Nao_Financeira', 'Numero_Cotistas_Pessoa_Juridica_Financeira', 'Numero_Cotistas_Investidor_Nao_Residente', 'Numero_Cotistas_Entidade_Previdencia_Complementar_Exceto_RPPS', 'Numero_Cotistas_Entidade_RPPS', 'Numero_Cotistas_Sociedade_Seguradora_Resseguradora', 'Numero_Cotistas_Fundos_Investimento', 'Numero_Cotistas_Distribuidos_Conta_Ordem', 'Numero_Cotistas_Outros_Tipos', 'Valor_Ativo', 'Patrimonio_Liquido', 'Cotas_Emitidas', 'Valor_Patrimonial_Cotas', 'Percentual_Despesas_Taxa_Administracao', 'Percentual_Despesas_Taxa_Gestao']
-[2027-01-01 07:37:27] FIAGRO: 13 informes mensais lidos; 339 fundos; 224 com ISIN
-[2027-01-01 07:37:27] B3 proventos: usando cache de 3 dia(s)
-[2027-01-01 07:37:27] ITUB4: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] SANB11: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] TAEE11: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] AXIA3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] VALE3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] FRAS3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] TUPY3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] KNRI11: CVM informa segmento 'Multicategoria', mandato '' -> regra automática daria 'FII Híbrido' (lista curada usa 'FII Híbrido'); composição: {'papel': 0.08, 'imoveis': 0.92, 'fof': 0.0}
-[2027-01-01 07:37:27] HGLG11: CVM informa segmento 'Multicategoria', mandato '' -> regra automática daria 'FII Híbrido' (lista curada usa 'FII Logístico'); composição: {'papel': 0.0, 'imoveis': 0.98, 'fof': 0.01}
-[2027-01-01 07:37:27] MXRF11: CVM informa segmento 'Logística', mandato '' -> regra automática daria 'FII Papel' (lista curada usa 'FII Papel'); composição: {'papel': 0.75, 'imoveis': 0.11, 'fof': 0.14}
-[2027-01-01 07:37:27] XPLG11: CVM informa segmento 'Logística', mandato '' -> regra automática daria 'FII Logístico' (lista curada usa 'FII Logístico'); composição: {'papel': 0.0, 'imoveis': 0.94, 'fof': 0.06}
-[2027-01-01 07:37:27] BTLG11: CVM informa segmento 'Multicategoria', mandato '' -> regra automática daria 'FII Logístico' (lista curada usa 'FII Logístico'); composição: {'papel': 0.08, 'imoveis': 0.88, 'fof': 0.09}
-[2027-01-01 07:37:27] EMBJ3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] ABEV3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] ITSA4: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] VBBR3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] ENEV3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] CSMG3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] LREN3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] CYRE3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] ASAI3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] CMIG4: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] CXSE3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] ECOR3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] TEND3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] MRVE3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] BRAP4: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] NATU3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] AURE3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] YDUQ3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] CBAV3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] BRSR6: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] VULC3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] DXCO3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] RAPT4: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] LOGG3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] MILS3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] MYPK3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] GRND3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] ALLD3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] LJQQ3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] RANI3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] HBSA3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:27] POSI3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] CLSC4: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] HBOR3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] TRIS3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] SYNE3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] PFRM3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] BMEB4: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] EUCA4: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] ENJU3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] CSUD3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] ETER3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] LAND3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] LPSB3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] SCAR3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] DMVF3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] TCSA3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] EALT4: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] VSTE3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] MNPR3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] CEEB3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] WHRL4: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] BNBR3: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:28] CTKA4: quantidade de ações informada em milhares; ajustada (x1000)
-[2027-01-01 07:37:53] IF.data: o Banco Central não respondeu; ficam os dados da última coleta
-[2027-01-01 07:37:53] Qualidade: 29 valor(es) fora do intervalo plausível descartados: ['VALE3:conversao_caixa=2278', 'ECOR3:conversao_caixa=1064', 'PSSA3:roic=325.2', 'MBRF3:conversao_caixa=2173', 'CSNA3:dy_medio5=67.41', 'SIMH3:fcf_yield=-116.6', 'SIMH3:conversao_caixa=-2564', 'YDUQ3:conversao_caixa=1042', 'PCAR3:dy_medio5=1.132e+04', 'MYPK3:conversao_caixa=2482', 'AMER3:fcf_yield=-317.8', 'CSED3:conversao_caixa=1267', 'AZUL3:conversao_caixa=1070', 'HBOR3:conversao_caixa=-2857', 'SYNE3:dy_medio5=94.49', 'TPIS3:dy_medio5=767.7', 'VVEO3:fcf_yield=-118.7', 'VVEO3:conversao_caixa=1309', 'AMOB3:conversao_caixa=1624', 'BRST3:conversao_caixa=1045', 'PTBL3:dy_medio5=2.754e+04', 'ESPA3:conversao_caixa=1428', 'LOGN3:conversao_caixa=1249', 'PDGR3:fcf_yield=-4.305e+06', 'SEQL3:ev_ebitda=1209', 'PDTC3:cagr_receita=-71.99', 'INEP3:fcf_yield=7.845e+04', 'CACR11:dy=64.62', 'CACR11:dy_recorrente=64.62']
-[2027-01-01 07:37:53] Setores da CVM sem correspondência (ficaram em 'Outros'): ['Emp. Adm. Part. - Sem Setor Principal']
-[2027-01-01 07:37:53] 18 ativo(s) do mercado sem dados oficiais suficientes ficaram de fora: ['AFHF11', 'AMAR3', 'EQPA3', 'FIIP11', 'HAGA4', 'IBOV11', 'INHF11', 'OBTC3', 'PCIP11', 'PMLL11', 'PSEC11', 'RBIC11', 'TRUE11', 'TVRI11', 'VVCO11', 'VVMR11', 'WDCN3', 'XLPR11']
-[2027-01-01 07:37:54] Outros fundos listados: 201 ({'FIAGRO': 22, 'ETF': 154, 'FII sem informe CVM': 11, 'FI-Infra': 14})
-[2027-01-01 07:37:54] Ofertas: 440 gravadas; 310 com informe mensal; 39 de fundos já negociados na bolsa
-[2027-01-01 07:37:56] Derivativos: 4601 opções com negócio em 25 ativos; 187 sem ativo-objeto identificado
-[2027-01-01 07:40:55] OK https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_A2026.ZIP (115.4 MB)
-[2027-01-01 07:41:00] Histórico: ano 2026 guardado (1162 ativos)
-[2027-01-01 07:41:01] OK https://api.bcb.gov.br/dados/serie/bcdata.sgs.4391/dados?formato=json&dataInicial=01/01/2017&dataFinal=01/01/2027 (0.0 MB)
-[2027-01-01 07:41:02] OK https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01/01/2017&dataFinal=01/01/2027 (0.0 MB)
-[2027-01-01 07:41:03] OK https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados?formato=json&dataInicial=28/12/2025&dataFinal=01/01/2027 (0.0 MB)
-[2027-01-01 07:41:03] Histórico: CDI e IPCA ok
-[2027-01-01 07:41:03] Validação da régua: 8 período(s); acumulado {'ret_top': 67.16, 'ret_piores': 26.76, 'ret_todas': 87.9, 'ret_ibov': 121.3, 'ret_cdi': 99.45}
-[2027-01-01 07:41:03] Histórico comparativo: 445 ativos com preço mensal, 201 com desdobramento/grupamento ajustado, referências ['CDI', 'IBOV', 'IFIX', 'IPCA']
-[2027-01-01 07:41:04] Saúde das fontes: tudo em dia
-[2027-01-01 07:41:04] === Fim: 445 de 445 ativos com indicadores (31 de 31 curados); pendências: 0 ===
+[2027-01-01 17:24:15] === Início da coleta ATLAS ===
+[2027-01-01 17:24:15] FALHA https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_D01012027.ZIP -> HTTP Error 404: Not Found
+[2027-01-01 17:24:15] FALHA https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_D31122026.ZIP -> HTTP Error 404: Not Found
+[2027-01-01 17:24:16] OK https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_D30122026.ZIP (0.3 MB)
+[2027-01-01 17:24:16] B3: 1396 cotações do pregão de 2026-12-30
+[2027-01-01 17:24:16] Universo: usando seleção de 3 dia(s) (212 ações e 220 FIIs além da lista curada)
+[2027-01-01 17:24:17] Sem negócio no último pregão (usado o último preço até 30 dias): ['CPOF11', 'CTKA4', 'EGDB11', 'GFDL11', 'GLPF11', 'GSRF11', 'HOMS11', 'LVBI11', 'MIDW11', 'OUJP11', 'RZLC11', 'SEQR11', 'VCRR11', 'WEST3']
+[2027-01-01 17:24:17] Fundamentos: usando cache de 3 dia(s)
+[2027-01-01 17:24:17] OK https://dados.cvm.gov.br/dados/OFERTA/DISTRIB/DADOS/oferta_distribuicao.zip (6.0 MB)
+[2027-01-01 17:24:18] Ofertas CVM: 15847 do rito automático e 48944 das demais lidas; na lista: 440 ({('FII', 'aberta'): 149, ('FIAGRO', 'aberta'): 75, ('FI-Infra', 'aberta'): 3, ('FIAGRO', 'encerrada'): 48, ('Debênture', 'encerrada'): 1, ('FII', 'encerrada'): 156, ('CRI', 'encerrada'): 1, ('FI-Infra', 'encerrada'): 7})
+[2027-01-01 17:24:18] OK https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip (1.5 MB)
+[2027-01-01 17:24:18] FALHA https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2027.zip -> HTTP Error 404: Not Found
+[2027-01-01 17:24:18] FII: 433 de 225 fundos com informe mensal (10 ligados pelo emissor do ISIN: ['ARXD11', 'BTCI11', 'EMET11', 'FATN11', 'GSRF11', 'JCCJ11', 'MCLO11', 'RZLC11', 'SMRE11', 'TRPL11'])
+[2027-01-01 17:24:18] FII sem informe mensal (fora do cadastro de FII da CVM ou ISIN diferente): ['AFHF11', 'FIIP11', 'INHF11', 'PCIP11', 'PMLL11', 'PSEC11', 'RBIC11', 'TRUE11', 'TVRI11', 'VVCO11', 'VVMR11', 'XLPR11']
+[2027-01-01 17:24:19] FII informe trimestral: 116 de 213 fundos; 114 com vacância por imóvel
+[2027-01-01 17:24:19] OK https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?formato=json (0.0 MB)
+[2027-01-01 17:24:39] FALHA https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?formato=json -> HTTP Error 304: Not Modified
+[2027-01-01 17:24:39] OK https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/1?formato=json (0.0 MB)
+[2027-01-01 17:24:40] OK https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/1?formato=json (0.0 MB)
+[2027-01-01 17:24:40] OK https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=27/11/2025&dataFinal=01/01/2027 (0.0 MB)
+[2027-01-01 17:24:41] OK https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?%24top=60&%24filter=Indicador%20eq%20%27IPCA%27%20and%20baseCalculo%20eq%200&%24orderby=Data%20desc&%24format=json&%24select=Indicador%2CData%2CDataReferencia%2CMediana (0.0 MB)
+[2027-01-01 17:24:41] OK https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?%24top=60&%24filter=Indicador%20eq%20%27Selic%27%20and%20baseCalculo%20eq%200&%24orderby=Data%20desc&%24format=json&%24select=Indicador%2CData%2CDataReferencia%2CMediana (0.0 MB)
+[2027-01-01 17:24:42] OK https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?%24top=60&%24filter=Indicador%20eq%20%27PIB%20Total%27%20and%20baseCalculo%20eq%200&%24orderby=Data%20desc&%24format=json&%24select=Indicador%2CData%2CDataReferencia%2CMediana (0.0 MB)
+[2027-01-01 17:24:43] OK https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?%24top=60&%24filter=Indicador%20eq%20%27C%C3%A2mbio%27%20and%20baseCalculo%20eq%200&%24orderby=Data%20desc&%24format=json&%24select=Indicador%2CData%2CDataReferencia%2CMediana (0.0 MB)
+[2027-01-01 17:24:43] Macro coletado
+[2027-01-01 17:25:05] OK https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/precotaxatesourodireto.csv (14.8 MB)
+[2027-01-01 17:25:05] Tesouro: Tesouro IPCA+ 2050 paga IPCA + 7.16% (base 2026-12-30)
+[2027-01-01 17:25:05] Macro: Uma fonte oficial (Banco Central ou Tesouro) não respondeu nesta coleta; ipca_12m, juro_real repetem a coleta de 01/01/2027.
+[2027-01-01 17:25:05] FIAGRO 202611: arquivo inf_mensal_fiagro_202611.csv colunas ['CNPJ_Classe', 'Nome_Classe', 'Data_Referencia', 'Data_Entrega', 'Versao', 'Classe_Unica', 'CNPJ_Administrador', 'Nome_Administrador', 'Data_Registro', 'Publico_Alvo', 'Codigo_ISIN', 'Cotistas_Vinculo_Familiar', 'Regra_Anexo', 'Classificacao_Autorregulada', 'Prazo_Duracao', 'Encerramento_Exercicio_Social', 'Mercado_Negociacao', 'Entidade_Administradora', 'Email_Administrador', 'Servico_Atendimento_Cotista', 'Site', 'Nome_Gestor', 'CNPJ_Gestor', 'Numero_Cotistas', 'Numero_Cotistas_Pessoa_Natural', 'Numero_Cotistas_Pessoa_Juridica_Nao_Financeira', 'Numero_Cotistas_Pessoa_Juridica_Financeira', 'Numero_Cotistas_Investidor_Nao_Residente', 'Numero_Cotistas_Entidade_Previdencia_Complementar_Exceto_RPPS', 'Numero_Cotistas_Entidade_RPPS', 'Numero_Cotistas_Sociedade_Seguradora_Resseguradora', 'Numero_Cotistas_Fundos_Investimento', 'Numero_Cotistas_Distribuidos_Conta_Ordem', 'Numero_Cotistas_Outros_Tipos', 'Valor_Ativo', 'Patrimonio_Liquido', 'Cotas_Emitidas', 'Valor_Patrimonial_Cotas', 'Percentual_Despesas_Taxa_Administracao', 'Percentual_Despesas_Taxa_Gestao']
+[2027-01-01 17:25:06] FIAGRO: 13 informes mensais lidos; 339 fundos; 224 com ISIN
+[2027-01-01 17:25:06] B3 proventos: usando cache de 3 dia(s)
+[2027-01-01 17:25:06] ITUB4: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] SANB11: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] TAEE11: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] AXIA3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] VALE3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] FRAS3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] TUPY3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] KNRI11: CVM informa segmento 'Multicategoria', mandato '' -> regra automática daria 'FII Híbrido' (lista curada usa 'FII Híbrido'); composição: {'papel': 0.08, 'imoveis': 0.92, 'fof': 0.0}
+[2027-01-01 17:25:06] HGLG11: CVM informa segmento 'Multicategoria', mandato '' -> regra automática daria 'FII Híbrido' (lista curada usa 'FII Logístico'); composição: {'papel': 0.0, 'imoveis': 0.98, 'fof': 0.01}
+[2027-01-01 17:25:06] MXRF11: CVM informa segmento 'Logística', mandato '' -> regra automática daria 'FII Papel' (lista curada usa 'FII Papel'); composição: {'papel': 0.75, 'imoveis': 0.11, 'fof': 0.14}
+[2027-01-01 17:25:06] XPLG11: CVM informa segmento 'Logística', mandato '' -> regra automática daria 'FII Logístico' (lista curada usa 'FII Logístico'); composição: {'papel': 0.0, 'imoveis': 0.94, 'fof': 0.06}
+[2027-01-01 17:25:06] BTLG11: CVM informa segmento 'Multicategoria', mandato '' -> regra automática daria 'FII Logístico' (lista curada usa 'FII Logístico'); composição: {'papel': 0.08, 'imoveis': 0.88, 'fof': 0.09}
+[2027-01-01 17:25:06] EMBJ3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] ABEV3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] ITSA4: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] VBBR3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] ENEV3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] CSMG3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] LREN3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] CYRE3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] ASAI3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] CMIG4: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] CXSE3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] ECOR3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] TEND3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] MRVE3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] BRAP4: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] NATU3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] AURE3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] YDUQ3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] CBAV3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] BRSR6: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] VULC3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] DXCO3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] RAPT4: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] LOGG3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:06] MILS3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] MYPK3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] GRND3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] ALLD3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] LJQQ3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] RANI3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] HBSA3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] POSI3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] CLSC4: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] HBOR3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] TRIS3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] SYNE3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] PFRM3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] BMEB4: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] EUCA4: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] ENJU3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] CSUD3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] ETER3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] LAND3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] LPSB3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] SCAR3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] DMVF3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] TCSA3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] EALT4: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] VSTE3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] MNPR3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] CEEB3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] WHRL4: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] BNBR3: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:07] CTKA4: quantidade de ações informada em milhares; ajustada (x1000)
+[2027-01-01 17:25:32] IF.data: o Banco Central não respondeu; ficam os dados da última coleta
+[2027-01-01 17:25:32] Qualidade: 29 valor(es) fora do intervalo plausível descartados: ['VALE3:conversao_caixa=2278', 'ECOR3:conversao_caixa=1064', 'PSSA3:roic=325.2', 'MBRF3:conversao_caixa=2173', 'CSNA3:dy_medio5=67.41', 'SIMH3:fcf_yield=-116.6', 'SIMH3:conversao_caixa=-2564', 'YDUQ3:conversao_caixa=1042', 'PCAR3:dy_medio5=1.132e+04', 'MYPK3:conversao_caixa=2482', 'AMER3:fcf_yield=-317.8', 'CSED3:conversao_caixa=1267', 'AZUL3:conversao_caixa=1070', 'HBOR3:conversao_caixa=-2857', 'SYNE3:dy_medio5=94.49', 'TPIS3:dy_medio5=767.7', 'VVEO3:fcf_yield=-118.7', 'VVEO3:conversao_caixa=1309', 'AMOB3:conversao_caixa=1624', 'BRST3:conversao_caixa=1045', 'PTBL3:dy_medio5=2.754e+04', 'ESPA3:conversao_caixa=1428', 'LOGN3:conversao_caixa=1249', 'PDGR3:fcf_yield=-4.305e+06', 'SEQL3:ev_ebitda=1209', 'PDTC3:cagr_receita=-71.99', 'INEP3:fcf_yield=7.845e+04', 'CACR11:dy=64.62', 'CACR11:dy_recorrente=64.62']
+[2027-01-01 17:25:32] Setores da CVM sem correspondência (ficaram em 'Outros'): ['Emp. Adm. Part. - Sem Setor Principal']
+[2027-01-01 17:25:32] 18 ativo(s) do mercado sem dados oficiais suficientes ficaram de fora: ['AFHF11', 'AMAR3', 'EQPA3', 'FIIP11', 'HAGA4', 'IBOV11', 'INHF11', 'OBTC3', 'PCIP11', 'PMLL11', 'PSEC11', 'RBIC11', 'TRUE11', 'TVRI11', 'VVCO11', 'VVMR11', 'WDCN3', 'XLPR11']
+[2027-01-01 17:25:33] Outros fundos listados: 201 ({'FIAGRO': 22, 'ETF': 154, 'FII sem informe CVM': 11, 'FI-Infra': 14})
+[2027-01-01 17:25:33] Ofertas: 440 gravadas; 310 com informe mensal; 39 de fundos já negociados na bolsa
+[2027-01-01 17:25:34] Derivativos: 4601 opções com negócio em 25 ativos; 187 sem ativo-objeto identificado
+[2027-01-01 17:25:36] OK https://api.bcb.gov.br/dados/serie/bcdata.sgs.4391/dados?formato=json&dataInicial=01/01/2017&dataFinal=01/01/2027 (0.0 MB)
+[2027-01-01 17:25:36] OK https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01/01/2017&dataFinal=01/01/2027 (0.0 MB)
+[2027-01-01 17:25:38] OK https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados?formato=json&dataInicial=28/12/2025&dataFinal=01/01/2027 (0.0 MB)
+[2027-01-01 17:25:38] Histórico: CDI e IPCA ok
+[2027-01-01 17:25:38] Validação da régua: 8 período(s); acumulado {'ret_top': 67.16, 'ret_piores': 26.76, 'ret_todas': 87.9, 'ret_ibov': 121.3, 'ret_cdi': 99.45}
+[2027-01-01 17:25:38] Histórico comparativo: 445 ativos com preço mensal, 201 com desdobramento/grupamento ajustado, referências ['CDI', 'IBOV', 'IFIX', 'IPCA']
+[2027-01-01 17:25:38] Saúde das fontes: tudo em dia
+[2027-01-01 17:25:38] === Fim: 445 de 445 ativos com indicadores (31 de 31 curados); pendências: 0 ===

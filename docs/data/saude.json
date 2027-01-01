@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T07:41:04",
+ "gerado_em": "2027-01-01T17:25:38",
  "itens": [
   {
    "fonte": "Cotações (B3)",
@@ -114,5 +114,5 @@
   "CACR11:dy_recorrente=64.62"
  ],
  "problemas": [],
- "aviso_macro": null
+ "aviso_macro": "Uma fonte oficial (Banco Central ou Tesouro) não respondeu nesta coleta; ipca_12m, juro_real repetem a coleta de 01/01/2027."
 }
