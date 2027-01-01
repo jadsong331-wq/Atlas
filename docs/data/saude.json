@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-12-31T21:34:56",
+ "gerado_em": "2027-01-01T07:41:04",
  "itens": [
   {
    "fonte": "Cotações (B3)",
    "referencia": "2026-12-30",
-   "dias": 1,
+   "dias": 2,
    "limite_dias": 5,
    "situacao": "em dia",
    "essencial": true
@@ -12,14 +12,14 @@
   {
    "fonte": "Balanços (CVM, DFP e ITR)",
    "referencia": "2026-12-29",
-   "dias": 2,
+   "dias": 3,
    "limite_dias": 10,
    "situacao": "em dia",
    "essencial": true
   },
   {
    "fonte": "Selic (Banco Central)",
-   "referencia": "31/12/2026",
+   "referencia": "01/01/2027",
    "dias": 0,
    "limite_dias": 10,
    "situacao": "em dia",
@@ -28,7 +28,7 @@
   {
    "fonte": "IPCA (Banco Central)",
    "referencia": "01/11/2026",
-   "dias": 60,
+   "dias": 61,
    "limite_dias": 75,
    "situacao": "em dia",
    "essencial": false
@@ -36,7 +36,7 @@
   {
    "fonte": "Tesouro IPCA+ (Tesouro Transparente)",
    "referencia": "30/12/2026",
-   "dias": 1,
+   "dias": 2,
    "limite_dias": 10,
    "situacao": "em dia",
    "essencial": false
@@ -44,7 +44,7 @@
   {
    "fonte": "Boletim Focus (Banco Central)",
    "referencia": "2026-12-24",
-   "dias": 7,
+   "dias": 8,
    "limite_dias": 14,
    "situacao": "em dia",
    "essencial": false
@@ -52,7 +52,7 @@
   {
    "fonte": "Informe mensal de FIIs (CVM)",
    "referencia": "2026-11-01",
-   "dias": 60,
+   "dias": 61,
    "limite_dias": 75,
    "situacao": "em dia",
    "essencial": true
@@ -60,7 +60,7 @@
   {
    "fonte": "Proventos (B3)",
    "referencia": "2026-12-29",
-   "dias": 2,
+   "dias": 3,
    "limite_dias": 10,
    "situacao": "em dia",
    "essencial": false
@@ -68,14 +68,14 @@
   {
    "fonte": "Bancos (IF.data, Banco Central)",
    "referencia": "2026-09",
-   "dias": 121,
+   "dias": 122,
    "limite_dias": 200,
    "situacao": "em dia",
    "essencial": false
   },
   {
    "fonte": "Ofertas públicas (CVM)",
-   "referencia": "2026-12-31",
+   "referencia": "2027-01-01",
    "dias": 0,
    "limite_dias": 5,
    "situacao": "em dia",
@@ -94,7 +94,6 @@
   "PCAR3:dy_medio5=1.132e+04",
   "MYPK3:conversao_caixa=2482",
   "AMER3:fcf_yield=-317.8",
-  "HBRE3:dy=78.75",
   "CSED3:conversao_caixa=1267",
   "AZUL3:conversao_caixa=1070",
   "HBOR3:conversao_caixa=-2857",
@@ -111,20 +110,8 @@
   "SEQL3:ev_ebitda=1209",
   "PDTC3:cagr_receita=-71.99",
   "INEP3:fcf_yield=7.845e+04",
-  "TEPP11:p_vp",
-  "TEPP11:vp_var_12m=-90.61",
-  "RBFM11:p_vp",
-  "RBFM11:vp_var_12m=-81.24",
-  "CACR11:dy=81.92",
-  "CACR11:dy_recorrente=81.92",
-  "VVRI11:p_vp",
-  "VVRI11:vp_var_12m=-91.56",
-  "VIUR11:p_vp",
-  "VIUR11:vp_var_12m=-56.47",
-  "TRNT11:dy=-0.1853",
-  "TRNT11:dy_recorrente=-0.1853",
-  "ZAVI11:p_vp",
-  "ZAVI11:vp_var_12m=-89.73"
+  "CACR11:dy=64.62",
+  "CACR11:dy_recorrente=64.62"
  ],
  "problemas": [],
  "aviso_macro": null
