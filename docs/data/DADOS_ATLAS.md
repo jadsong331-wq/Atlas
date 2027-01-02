@@ -1,6 +1,6 @@
 DADOS ATLAS — BASE QUANTITATIVA (FONTES OFICIAIS)
 
-GERADO EM: 01/01/2027 | PREGÃO: 30/12/2026 | BALANÇOS COLETADOS EM: 29/12/2026
+GERADO EM: 02/01/2027 | PREGÃO: 30/12/2026 | BALANÇOS COLETADOS EM: 29/12/2026
 Gerado automaticamente pelo coletor ATLAS, sem IA e sem estimativas. "n/d" = não disponível na fonte.
 
 FONTES: B3 (COTAHIST), CVM Dados Abertos (DFP, ITR, FCA, informe mensal de FII), Banco Central (SGS, Focus).
@@ -12,7 +12,7 @@ P/L lucro médio 5a = valor de mercado ÷ lucro médio dos 5 últimos anos (Grah
 
 MACRO
 
-- Meta Selic (% a.a.): 13,75 (01/01/2027)
+- Meta Selic (% a.a.): 13,75 (02/01/2027)
 - IPCA acumulado 12 meses (%): 4,82 (01/11/2026)
 - IPCA do mês (%): 0,36 (01/11/2026)
 - Dólar comercial venda (R$): 5,6768 (31/12/2026)
@@ -37,8 +37,8 @@ AÇÕES — UNIVERSO ATLAS (lista curada)
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | BBAS3 | Bancos e financeiro | 14,82 | 5,98 | 3,29 | 1,25 | 0,45 | banco | 3,86% | 3,86% | 12,46% | 23,11% | 7,60% | banco | 4,31% | banco | 26,49% | 4,77% | 5/5 | 58,30% | -47,02% | R$ 84,6 bi | 30/09/2026 |
 | ITUB4 | Bancos e financeiro | 39,47 | 9,64 | 13,12 | 0,51 | 2,01 | banco | 2,31% | 2,31% | 4,04% | 21,02% | 20,83% | banco | 11,97% | banco | 17,38% | 18,88% | 5/5 | 38,35% | -23,94% | R$ 460,5 bi | 30/09/2026 |
-| BBDC4 | Bancos e financeiro | 14,01 | 5,39 | 7,09 | 0,65 | 0,73 | banco | 8,77% | 8,77% | 5,74% | 46,84% | 13,56% | banco | 8,59% | banco | 22,38% | 8,33% | 5/5 | 52,20% | -36,72% | R$ 142,5 bi | 30/09/2026 |
-| SANB11 | Bancos e financeiro | 27,40 | 7,62 | 7,74 | n/d | 0,79 | banco | 7,93% | 7,93% | 4,57% | 60,82% | 10,41% | banco | 8,05% | banco | 20,95% | -0,69% | 4/5 | 31,89% | -34,77% | R$ 101,8 bi | 30/09/2026 |
+| BBDC4 | Bancos e financeiro | 14,01 | 5,39 | 7,09 | 0,65 | 0,73 | banco | 8,63% | 8,63% | 5,74% | 46,12% | 13,56% | banco | 8,59% | banco | 22,38% | 8,33% | 5/5 | 52,20% | -36,72% | R$ 142,5 bi | 30/09/2026 |
+| SANB11 | Bancos e financeiro | 27,40 | 7,62 | 7,74 | n/d | 0,79 | banco | 7,32% | 7,32% | 4,57% | 56,17% | 10,41% | banco | 8,05% | banco | 20,95% | -0,69% | 4/5 | 31,89% | -34,77% | R$ 101,8 bi | 30/09/2026 |
 | B3SA3 | Bancos e financeiro | 15,45 | 13,46 | 17,29 | 6,72 | 4,07 | 9,54 | 3,38% | 3,38% | 3,86% | 45,50% | 30,24% | 30,30% | 46,39% | -0,36 | 3,58% | 2,01% | 5/5 | 70,95% | -43,21% | R$ 76,9 bi | 30/09/2026 |
 | TAEE11 | Energia e saneamento | 39,11 | 37,14 | 8,14 | n/d | 1,64 | 8,70 | 7,99% | 7,99% | 9,25% | 295,62% | 4,43% | 9,19% | 9,04% | 4,32 | 5,36% | -6,93% | 5/5 | 27,97% | -17,44% | R$ 13,5 bi | 30/09/2026 |
 | EGIE3 | Energia e saneamento | 26,34 | 9,48 | 12,85 | n/d | 1,75 | 7,61 | 4,19% | 4,19% | 6,08% | 39,76% | 18,46% | 9,37% | 28,10% | 3,08 | 0,96% | -1,58% | 5/5 | 31,53% | -32,68% | R$ 37,3 bi | 30/09/2026 |
@@ -48,7 +48,7 @@ AÇÕES — UNIVERSO ATLAS (lista curada)
 | PETR4 | Commodities | 41,80 | 4,12 | 5,11 | n/d | 1,15 | 3,03 | 12,22% | 12,22% | 17,63% | 46,90% | 27,82% | 16,54% | 23,80% | 1,03 | 12,83% | 72,99% | 5/5 | 36,44% | -33,33% | R$ 578,4 bi | 30/09/2026 |
 | VALE3 | Commodities | 54,06 | 100,62 | 3,64 | n/d | 1,13 | 6,60 | 3,76% | 3,76% | 15,99% | 377,96% | 1,12% | 6,33% | 1,01% | 1,55 | 0,48% | -12,36% | 5/5 | 28,65% | -39,77% | R$ 220,2 bi | 30/09/2026 |
 | PRIO3 | Commodities | 59,91 | 7,71 | 10,55 | n/d | 1,54 | 3,96 | 0,00% | 0,00% | 0,03% | 0,00% | 19,95% | 12,69% | 23,53% | 1,11 | 52,26% | 37,82% | 1/5 | 42,45% | -25,38% | R$ 47,5 bi | 30/09/2026 |
-| CMIN3 | Commodities | 4,91 | 15,98 | 16,43 | n/d | 3,96 | 7,40 | 4,47% | 4,47% | 14,81% | 71,42% | 24,80% | 17,66% | 10,60% | 0,65 | 5,50% | -16,36% | 5/5 | 41,54% | -30,95% | R$ 26,4 bi | 30/09/2026 |
+| CMIN3 | Commodities | 4,91 | 15,98 | 16,43 | n/d | 3,96 | 7,40 | 2,88% | 2,88% | 14,81% | 46,04% | 24,80% | 17,66% | 10,60% | 0,65 | 5,50% | -16,36% | 5/5 | 41,54% | -30,95% | R$ 26,4 bi | 30/09/2026 |
 | GGBR4 | Commodities | 25,41 | 17,48 | 5,87 | n/d | 0,87 | 5,63 | 3,35% | 3,35% | 7,11% | 61,49% | 4,96% | 6,45% | 3,86% | 0,79 | 9,78% | -10,13% | 5/5 | 31,63% | -24,95% | R$ 47,4 bi | 30/09/2026 |
 | WEGE3 | Indústria | 47,27 | 31,64 | 38,22 | 1,43 | 9,94 | 21,87 | 0,84% | 0,84% | 1,43% | 26,73% | 31,41% | 29,96% | 15,40% | -0,29 | 18,49% | 22,19% | 5/5 | 31,58% | -21,08% | R$ 198,3 bi | 30/09/2026 |
 | RAIL3 | Transporte e logística | 16,07 | 23,92 | 117,19 | n/d | 2,00 | 6,66 | 0,67% | 0,67% | 1,24% | 16,14% | 8,38% | 10,05% | 8,59% | 2,57 | 14,73% | 23,31% | 5/5 | 48,39% | -26,90% | R$ 29,8 bi | 30/09/2026 |
@@ -101,7 +101,7 @@ MERCADO COMPLETO — AÇÕES (seleção automática por liquidez; perfis sugerid
 | BAZA3 | Bancos e financeiro | 61,85 | 5,69 | 0,47 | 19,37% | 110,16% | 8,34% | banco | 33,01% | Graham, Lynch |
 | BBSE3 | Bancos e financeiro | 37,52 | 7,93 | 5,40 | 12,23% | 96,98% | 68,17% | n/d | 18,55% | Barsi |
 | BEEF3 | Consumo e varejo | 3,79 | prejuízo | 5,20 | 0,82% | n/d | -52,37% | 3,21 | 3,06% | - |
-| BEES3 | Bancos e financeiro | 9,52 | 7,63 | 1,28 | 6,75% | 51,55% | 16,83% | banco | 8,93% | Barsi, Graham, Buffett, Bartunek |
+| BEES3 | Bancos e financeiro | 9,52 | 7,63 | 1,28 | 6,45% | 49,24% | 16,83% | banco | 8,93% | Barsi, Graham, Buffett, Bartunek |
 | BGIP4 | Bancos e financeiro | 33,45 | 4,03 | 0,73 | 5,81% | 22,39% | 18,19% | banco | 22,76% | Graham, Buffett, Lynch, Bartunek |
 | BIOM3 | Saúde | 4,87 | prejuízo | 1,92 | 0,00% | n/d | -1,93% | 1,77 | n/d | - |
 | BLAU3 | Saúde | 11,08 | 12,74 | 1,06 | 2,05% | 26,14% | 8,33% | -0,17 | 3,01% | Graham |
@@ -139,7 +139,7 @@ MERCADO COMPLETO — AÇÕES (seleção automática por liquidez; perfis sugerid
 | CTKA4 | Consumo e varejo | 29,49 | prejuízo | 1,62 | 0,00% | n/d | -10,11% | 3,69 | n/d | - |
 | CURY3 | Construção e imóveis | 26,76 | 7,12 | 4,63 | 8,37% | 59,62% | 65,06% | -0,20 | 43,41% | Barsi, Buffett, Lynch, Bartunek |
 | CVCB3 | Consumo e varejo | 0,62 | prejuízo | 1,07 | 0,00% | n/d | -13,56% | 0,49 | n/d | - |
-| CXSE3 | Bancos e financeiro | 19,15 | 12,59 | 4,10 | 7,22% | 90,90% | 32,56% | -0,21 | 19,39% | Barsi |
+| CXSE3 | Bancos e financeiro | 19,15 | 12,59 | 4,10 | 5,38% | 67,74% | 32,56% | -0,21 | 19,39% | - |
 | CYRE3 | Construção e imóveis | 20,14 | 4,48 | 0,74 | 0,00% | 0,00% | 16,60% | 2,15 | 2,66% | Graham, Bartunek |
 | DASA3 | Saúde | 2,84 | prejuízo | 0,50 | 0,00% | n/d | -11,75% | 3,26 | n/d | - |
 | DESK3 | Tecnologia e telecom | 20,67 | 30,73 | 1,72 | 0,40% | 12,40% | 5,59% | 1,92 | 21,66% | Lynch |
@@ -334,7 +334,7 @@ MERCADO COMPLETO — FIIs
 | CXCE11 | FII Lajes | 39,27 | 0,62 | 13,41% | 11 | R$ 0,1 bi | - |
 | CXCI11 | FII Híbrido | 62,68 | 0,86 | 14,60% | 10 | R$ 0,1 bi | - |
 | CXCO11 | FII Híbrido | 68,79 | 0,71 | 11,99% | 11 | R$ 0,4 bi | - |
-| CXRI11 | FII Híbrido | 70,00 | 0,90 | 10,89% | 11 | R$ 0,1 bi | - |
+| CXRI11 | FII Híbrido | 70,00 | 0,90 | 10,03% | 11 | R$ 0,1 bi | - |
 | CXTL11 | FII Logístico | 320,89 | 0,76 | 2,49% | 8 | R$ 0,0 bi | - |
 | CYCR11 | FII Papel | 7,87 | 0,82 | 14,82% | 11 | R$ 0,3 bi | - |
 | DEVA11 | FII Papel | 13,04 | 0,14 | 27,76% | 11 | R$ 1,3 bi | - |
@@ -358,7 +358,7 @@ MERCADO COMPLETO — FIIs
 | GARE11 | FII Híbrido | 8,08 | 0,82 | 11,30% | 11 | R$ 2,8 bi | - |
 | GCRI11 | FII Papel | 58,05 | 0,63 | 17,71% | 0 | R$ 0,1 bi | - |
 | GFDL11 | FII Híbrido | 124,45 | 1,20 | n/d | 0 | R$ 0,0 bi | - |
-| GGRC11 | FII Híbrido | 8,33 | 0,76 | 14,41% | 9 | R$ 3,8 bi | - |
+| GGRC11 | FII Híbrido | 8,33 | 0,76 | 13,21% | 9 | R$ 3,8 bi | - |
 | GLPF11 | FII Híbrido | 112,60 | 1,08 | 7,91% | 10 | R$ 0,2 bi | - |
 | GRUL11 | FII Logístico | 7,85 | 0,81 | 11,21% | 11 | R$ 0,2 bi | - |
 | GSFI11 | FII Shopping | 11,40 | 0,90 | 2,89% | 0 | R$ 1,3 bi | - |
